@@ -114,6 +114,25 @@ class _GameScreenState extends ConsumerState<GameScreen> {
     _demarrerQuestion();
   }
 
+  /// Pastille de points dans l'en-tete : verte si bonne reponse, rose sinon.
+  Widget _pastillePoints() {
+    final ok = retour!['correcte'] == true;
+    final points = retour!['points'] as int;
+    final texte = ok ? '+$points pts' : (retour!['hors_temps'] == true ? 'Temps écoulé' : '0 pt');
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+      decoration: BoxDecoration(color: ok ? C.lime : C.coral, borderRadius: BorderRadius.circular(99), border: Border.all(color: C.ink, width: 2.5)),
+      child: Text(texte, style: ts(12)),
+    );
+  }
+
+  /// « Bien joué, en 6 s » apres une bonne reponse, « Pourquoi ? » sinon.
+  String _libelleExplication() {
+    if (retour!['correcte'] != true) return 'Pourquoi ?';
+    final secondes = (chrono.elapsedMilliseconds / 1000).round();
+    return 'Bien joué, en $secondes s';
+  }
+
   Color _couleurChoix(int id) {
     final r = retour;
     if (r == null) return C.white;
@@ -132,7 +151,11 @@ class _GameScreenState extends ConsumerState<GameScreen> {
         child: ListView(padding: const EdgeInsets.all(24), children: [
           Row(children: [
             Expanded(child: Text('${(q['categorie'] ?? '').toString().toUpperCase()} · ${index + 1}/${questions.length}', style: ts(12, color: C.white, spacing: 1))),
-            if (vies != null) Row(children: [for (var i = 0; i < 3; i++) Icon(Icons.favorite, color: i < vies! ? C.coral : C.white.withValues(alpha: .3), size: 24)]),
+            if (retour != null) _pastillePoints(),
+            if (vies != null) ...[
+              const SizedBox(width: 10),
+              Row(children: [for (var i = 0; i < 3; i++) Icon(Icons.favorite, color: i < vies! ? C.coral : C.white.withValues(alpha: .3), size: 24)]),
+            ],
           ]),
           const SizedBox(height: 14),
           ClipRRect(
@@ -205,7 +228,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
             ChunkyCard(
               padding: const EdgeInsets.all(16),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(retour!['correcte'] == true ? '+${retour!['points']} pts' : (retour!['hors_temps'] == true ? 'Temps écoulé' : '0 pt · mauvaise réponse'), style: ts(12, color: C.violet, spacing: 1)),
+                Text(_libelleExplication().toUpperCase(), style: ts(12, color: C.violet, spacing: 1.2)),
                 const SizedBox(height: 6),
                 Text((retour!['explication'] as String?) ?? '', style: ts(14, w: FontWeight.w600)),
               ]),

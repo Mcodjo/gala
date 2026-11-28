@@ -1,1 +1,86 @@
-# gala
+# Codly
+
+*Code. Joue. Progresse.*
+
+Codly est un jeu mobile pour apprendre à coder en jouant. Le joueur suit un parcours par langage (HTML, CSS, JavaScript, PHP, SQL, Python). Chaque notion se joue en quelques questions chronométrées (QCM et code à trous), rapporte de 1 à 3 étoiles et débloque la suivante. Un défi final récompense le parcours par un badge, et un classement hebdomadaire, mensuel et global met les joueurs en compétition.
+
+Codly est le premier jeu d'une gamme de jeux éducatifs tech (Scalup, Hackr, Rushd à venir). Le moteur (questions, sessions, scores, étoiles, classement, profil) est conçu pour être réutilisé.
+
+## État du projet
+
+| Partie | État |
+|---|---|
+| Identité visuelle (logo Level Rings, charte, icônes) | Faite, dans `branding/` |
+| Maquettes | Dans Calque : https://calque.hoddglobal.com/c/8G8zEEuF_r |
+| Backend Laravel (API, moteur de jeu, parcours HTML, tests) | Fait, 9 tests qui passent |
+| Application Flutter | Code écrit dans `app/`, non compilé ni testé (SDK Flutter absent de l'environnement de développement) |
+| Parcours CSS, JavaScript, PHP, SQL, Python | À faire |
+
+## Règles du jeu
+
+- **Parcours** : une liste de niveaux (notions) par langage. Le niveau suivant se débloque dès que le précédent a au moins 1 étoile.
+- **Questions** : QCM ou trou à remplir, 4 choix, une seule bonne réponse. Ordre des choix mélangé à chaque partie, pas de retour arrière.
+- **Chrono** : 20 secondes par question. Au-delà, la réponse est comptée fausse.
+- **Points** : bonne réponse = 100 points + jusqu'à 100 points de bonus de vitesse. Un indice (deux mauvais choix éliminés) divise les points de la question par deux.
+- **Étoiles** : moins de 60 % de bonnes réponses = 0 étoile (niveau à rejouer). À partir de 60 % : 1 étoile. À partir de 80 % sans indice : 2 étoiles. 100 % sans indice et en moyenne 10 secondes ou moins par question : 3 étoiles. Avec un indice, 1 étoile maximum. Le meilleur résultat est conservé.
+- **Défi final** : débloqué quand tous les niveaux ont au moins 1 étoile. 10 questions tirées sur tout le parcours, 3 vies. Une mauvaise réponse coûte une vie, un indice aussi. À zéro vie, le défi est perdu. Réussite = badge du langage.
+- **Classement** : le score d'un joueur est la somme, par niveau, de son meilleur score sur la période (semaine, mois, tout temps), global ou par langage. L'e-mail n'est jamais affiché.
+
+## Architecture
+
+```
+app/        Application mobile Flutter (Riverpod)
+backend/    API Laravel 13 + Sanctum, base SQLite par défaut
+branding/   Logo, charte, icônes, guide d'usage
+```
+
+Les scores, les étoiles, les vies et le chrono sont calculés uniquement côté serveur. Le serveur ne renvoie jamais la bonne réponse avant que le joueur ait répondu. Le temps retenu pour une réponse n'est jamais inférieur au temps mesuré par le serveur (moins 2 secondes de tolérance réseau), ce qui empêche de tricher sur le chrono.
+
+### API
+
+Toutes les routes, sauf l'inscription et la connexion, demandent un jeton Sanctum (`Authorization: Bearer ...`).
+
+| Méthode | Route | Rôle |
+|---|---|---|
+| POST | `/api/register` | Inscription (pseudo, e-mail, mot de passe) |
+| POST | `/api/login` | Connexion, renvoie un jeton |
+| POST | `/api/logout` | Déconnexion |
+| GET | `/api/parcours` | Liste des parcours |
+| GET | `/api/parcours/{slug}` | Niveaux, étoiles, déblocage |
+| POST | `/api/niveaux/{id}/sessions` | Démarre une partie, renvoie les questions |
+| POST | `/api/sessions/{id}/reponses` | Envoie `{question_id, choix_id, temps_ms}` |
+| POST | `/api/sessions/{id}/indice` | Prend un indice sur la question courante |
+| GET | `/api/classement?periode=semaine\|mois\|tout&parcours=html` | Classement et rang du joueur |
+| GET | `/api/joueurs/me/progression` | Étoiles, score total, badges, temps moyen |
+| GET | `/api/joueurs/me/export` | Export des données du joueur |
+| DELETE | `/api/joueurs/me` | Suppression du compte et des données |
+
+## Lancer le backend
+
+```sh
+cd backend
+composer install
+cp .env.example .env && php artisan key:generate
+touch database/database.sqlite
+php artisan migrate --seed
+php artisan serve
+php artisan test
+```
+
+## Lancer l'application
+
+Voir `app/README.md`.
+
+## Identité visuelle
+
+- Logo : symbole Level Rings (deux anneaux en C autour d'un point, le joueur) et nom « codly » en Montserrat Bold.
+- Couleurs : violet `#5B2EFF`, encre `#0F0B2E`, lime `#B8F34A` (réservé au fond sombre), blanc.
+- Typographie : Montserrat.
+- Fichiers et règles d'usage : `branding/kit/` et `branding/kit/GUIDE.md`.
+
+## Pistes suivantes
+
+- Contenu : parcours CSS, JavaScript, PHP, SQL, Python (5 questions par niveau, 20 par langage au minimum).
+- Questions à réordonner (drag and drop) pour Rushd.
+- Cache hors ligne dans l'application, notifications de classement via les files Laravel.
+- Recherche d'antériorité de la marque Codly avant tout usage commercial.

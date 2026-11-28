@@ -1,0 +1,179 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Models\Niveau;
+use App\Models\Question;
+use App\Models\User;
+use Database\Seeders\ParcoursHtmlSeeder;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Carbon;
+use Laravel\Sanctum\Sanctum;
+use Tests\TestCase;
+
+class CodlyApiTest extends TestCase
+{
+    use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->seed(ParcoursHtmlSeeder::class);
+        Carbon::setTestNow(Carbon::parse('2026-11-30 10:00:00'));
+    }
+
+    private function joueur(string $pseudo = 'lina'): User
+    {
+        $u = User::create(['name' => $pseudo, 'pseudo' => $pseudo, 'email' => "$pseudo@test.dev", 'password' => 'motdepasse1']);
+        Sanctum::actingAs($u);
+
+        return $u;
+    }
+
+    /** Joue une partie complete ; $erreurs = nombre de mauvaises reponses volontaires, $ms = temps par reponse. */
+    private function jouer(Niveau $niveau, int $erreurs = 0, int $ms = 5000, bool $indice = false): array
+    {
+        $depart = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
+        $sid = $depart['session_id'];
+        $dernier = null;
+        foreach ($depart['questions'] as $i => $q) {
+            $bonne = Question::find($q['id'])->bonne_reponse;
+            $choix = $i < $erreurs ? ($bonne + 1) % 4 : $bonne;
+            if ($indice && $i === 0) {
+                $this->postJson("/api/sessions/$sid/indice", ['question_id' => $q['id']])->assertOk();
+            }
+            Carbon::setTestNow(now()->addMilliseconds($ms));
+            $dernier = $this->postJson("/api/sessions/$sid/reponses", ['question_id' => $q['id'], 'choix_id' => $choix, 'temps_ms' => $ms]);
+            $dernier->assertOk();
+            if ($dernier['terminee']) {
+                break;
+            }
+        }
+
+        return $dernier->json();
+    }
+
+    public function test_inscription_connexion_et_deconnexion(): void
+    {
+        $r = $this->postJson('/api/register', ['pseudo' => 'kofi_dev', 'email' => 'k@test.dev', 'password' => 'motdepasse1'])->assertCreated();
+        $this->assertNotEmpty($r['token']);
+        $this->postJson('/api/register', ['pseudo' => 'kofi_dev', 'email' => 'x@test.dev', 'password' => 'motdepasse1'])->assertStatus(422);
+        $this->postJson('/api/login', ['email' => 'k@test.dev', 'password' => 'faux'])->assertStatus(422);
+        $this->postJson('/api/login', ['email' => 'k@test.dev', 'password' => 'motdepasse1'])->assertOk()->assertJsonStructure(['token']);
+        $this->getJson('/api/parcours')->assertUnauthorized();
+    }
+
+    public function test_les_bonnes_reponses_ne_sont_jamais_envoyees(): void
+    {
+        $this->joueur();
+        $niveau = Niveau::where('ordre', 1)->first();
+        $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
+        $this->assertStringNotContainsString('bonne_reponse', $r->getContent());
+        $this->assertCount(4, $r['questions'][0]['choix']);
+    }
+
+    public function test_niveaux_verrouilles_puis_debloques(): void
+    {
+        $this->joueur();
+        $n1 = Niveau::where('ordre', 1)->first();
+        $n2 = Niveau::where('ordre', 2)->first();
+        $this->postJson("/api/niveaux/{$n2->id}/sessions")->assertForbidden();
+        $fin = $this->jouer($n1);
+        $this->assertSame(3, $fin['resume']['etoiles']);
+        $this->postJson("/api/niveaux/{$n2->id}/sessions")->assertCreated();
+        $this->getJson('/api/parcours/html')->assertOk()->assertJsonPath('niveaux.0.etoiles', 3)->assertJsonPath('niveaux.2.debloque', false);
+    }
+
+    public function test_etoiles_selon_le_pourcentage_les_indices_et_le_temps(): void
+    {
+        $this->joueur();
+        $n1 = Niveau::where('ordre', 1)->first(); // 4 questions
+        $this->assertSame(1, $this->jouer($n1, erreurs: 1)['resume']['etoiles']);   // 75 %
+        $this->assertSame(0, $this->jouer($n1, erreurs: 2)['resume']['etoiles']);   // 50 %
+        $this->assertSame(2, $this->jouer($n1, ms: 15000)['resume']['etoiles']);    // 100 % mais lent
+        $this->assertSame(1, $this->jouer($n1, indice: true)['resume']['etoiles']); // indice utilise
+        // le meilleur resultat est conserve
+        $this->getJson('/api/parcours/html')->assertJsonPath('niveaux.0.etoiles', 2);
+    }
+
+    public function test_pas_de_retour_arriere_ni_question_hors_ordre(): void
+    {
+        $this->joueur();
+        $niveau = Niveau::where('ordre', 1)->first();
+        $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
+        $sid = $r['session_id'];
+        $this->postJson("/api/sessions/$sid/reponses", ['question_id' => $r['questions'][1]['id'], 'choix_id' => 0, 'temps_ms' => 1000])->assertStatus(422);
+        $this->postJson("/api/sessions/$sid/reponses", ['question_id' => $r['questions'][0]['id'], 'choix_id' => 0, 'temps_ms' => 1000])->assertOk();
+        $this->postJson("/api/sessions/$sid/reponses", ['question_id' => $r['questions'][0]['id'], 'choix_id' => 0, 'temps_ms' => 1000])->assertStatus(422);
+    }
+
+    public function test_anti_triche_chrono_et_hors_temps(): void
+    {
+        $this->joueur();
+        $niveau = Niveau::where('ordre', 1)->first();
+        $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
+        $q = $r['questions'][0];
+        $bonne = Question::find($q['id'])->bonne_reponse;
+
+        // le client pretend avoir repondu en 100 ms alors que 19 s se sont ecoulees : le temps serveur prime
+        Carbon::setTestNow(now()->addSeconds(19));
+        $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $q['id'], 'choix_id' => $bonne, 'temps_ms' => 100])->assertOk();
+        $this->assertTrue($rep['correcte']);
+        $this->assertLessThan(120, $rep['points']); // quasi aucun bonus de vitesse
+
+        // hors temps : 30 s ecoulees, la bonne reponse ne compte pas
+        $q2 = $r['questions'][1];
+        Carbon::setTestNow(now()->addSeconds(30));
+        $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $q2['id'], 'choix_id' => Question::find($q2['id'])->bonne_reponse, 'temps_ms' => 100])->assertOk();
+        $this->assertFalse($rep['correcte']);
+        $this->assertTrue($rep['hors_temps']);
+    }
+
+    public function test_defi_final_vies_indice_et_badge(): void
+    {
+        $this->joueur();
+        $final = Niveau::where('is_final', true)->first();
+        $this->postJson("/api/niveaux/{$final->id}/sessions")->assertForbidden();
+
+        foreach (Niveau::where('is_final', false)->get() as $n) {
+            $this->jouer($n);
+        }
+        $fin = $this->jouer($final, erreurs: 2);
+        $this->assertTrue($fin['resume']['reussi']);
+        $this->assertTrue($fin['resume']['nouveau_badge']);
+
+        // trois erreurs : plus de vies, defi echoue
+        $fin = $this->jouer($final, erreurs: 3);
+        $this->assertFalse($fin['resume']['reussi']);
+        $this->assertSame(0, $fin['vies']);
+        $this->getJson('/api/joueurs/me/progression')->assertOk()->assertJsonCount(1, 'badges');
+    }
+
+    public function test_classement_et_confidentialite_email(): void
+    {
+        $a = $this->joueur('amina');
+        $this->jouer(Niveau::where('ordre', 1)->first());
+        $b = $this->joueur('sika');
+        $this->jouer(Niveau::where('ordre', 1)->first(), erreurs: 2);
+
+        $r = $this->getJson('/api/classement?periode=semaine')->assertOk();
+        $this->assertSame('amina', $r['classement'][0]['pseudo']);
+        $this->assertSame(2, $r['moi']['rang']);
+        $this->assertStringNotContainsString('@', $r->getContent());
+        // hors periode : une partie ancienne n'apparait pas dans la semaine
+        \App\Models\GameSession::query()->update(['finished_at' => now()->subMonths(2)]);
+        $this->getJson('/api/classement?periode=semaine')->assertJsonCount(0, 'classement');
+        $this->getJson('/api/classement?periode=tout')->assertJsonCount(2, 'classement');
+    }
+
+    public function test_export_et_suppression_du_compte(): void
+    {
+        $u = $this->joueur();
+        $this->jouer(Niveau::where('ordre', 1)->first());
+        $this->getJson('/api/joueurs/me/export')->assertOk()->assertJsonPath('pseudo', 'lina');
+        $this->getJson('/api/joueurs/999/progression')->assertForbidden();
+        $this->deleteJson('/api/joueurs/me')->assertOk();
+        $this->assertDatabaseMissing('users', ['id' => $u->id]);
+        $this->assertDatabaseCount('game_sessions', 0);
+    }
+}

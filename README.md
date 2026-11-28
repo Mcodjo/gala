@@ -12,11 +12,34 @@ Codly est le premier jeu d'une gamme de jeux éducatifs tech (Scalup, Hackr, Rus
 |---|---|
 | Identité visuelle (logo Level Rings, charte, icônes) | Faite, dans `branding/` |
 | Maquettes | Dans Calque : https://calque.hoddglobal.com/c/8G8zEEuF_r |
-| Backend Laravel (API, moteur de jeu, tests) | Fait, 12 tests qui passent |
-| Parcours HTML, CSS, JavaScript, PHP, SQL, Python | Faits : 5 niveaux de 4 questions et un défi final chacun (120 questions) |
+| Backend Laravel (API, moteur de jeu, tests) | Fait, 13 tests qui passent |
+| Parcours HTML, CSS, JavaScript, PHP, SQL, Python | Faits : 5 niveaux de 20 questions et un défi final chacun, soit 600 questions, chacune liée à une page de documentation officielle |
 | Application Flutter | Code écrit dans `app/`, non compilé ni testé (SDK Flutter absent de l'environnement de développement) |
 | Fenêtres « Comment ça marche » et « Du nouveau » | Faites dans l'application (non compilées) |
 | Cache hors ligne | À faire |
+
+## Contenu et sources
+
+Chaque parcours a 5 niveaux de 20 questions environ (QCM et code à trous). Une partie tire 5 questions au hasard dans la banque du niveau, le défi final en tire 10 dans tout le parcours.
+
+Chaque question porte l'adresse d'une page de documentation officielle (champ `source`), affichée au joueur après sa réponse :
+
+| Langage | Source |
+|---|---|
+| HTML, CSS, JavaScript | MDN Web Docs (developer.mozilla.org) |
+| PHP | Manuel PHP (php.net/manual) |
+| SQL | Documentation PostgreSQL (postgresql.org/docs) |
+| Python | Documentation Python 3 (docs.python.org/3) |
+
+Les questions sont rédigées à partir de ces documentations, pas copiées. Un script vérifie automatiquement que les pages citées existent et contiennent le mot-clé lié à la bonne réponse :
+
+```sh
+python3 backend/database/content/verifier_sources.py [langage ...]
+```
+
+Ce contrôle prouve que la page existe et parle du sujet, pas que la question est parfaite : une relecture humaine reste nécessaire. Les 120 premières questions (4 par niveau, écrites en premier) ne sont rattachées qu'à une page de référence du niveau, sans mot-clé de preuve.
+
+Pour ajouter des questions, modifie `backend/database/seeders/data/<langage>.json` (la bonne réponse est toujours le premier choix, le serveur mélange l'ordre) puis `php artisan migrate:fresh --seed`.
 
 ## Règles du jeu
 
@@ -82,7 +105,7 @@ Voir `app/README.md`.
 
 ## Pistes suivantes
 
-- Contenu : passer chaque niveau à 5 questions ou plus, ajouter des niveaux (le contenu est dans `backend/database/seeders/data/*.json` et `ParcoursHtmlSeeder.php`).
+- Contenu : relecture humaine des questions, passer à 30 questions par niveau, ajouter des niveaux.
 - Questions à réordonner (drag and drop) pour Rushd.
 - Cache hors ligne dans l'application, notifications de classement via les files Laravel.
 - Recherche d'antériorité de la marque Codly avant tout usage commercial.

@@ -136,6 +136,7 @@ class GameEngine
             'hors_temps' => $horsTemps,
             'bonne_reponse' => $question->bonne_reponse,
             'explication' => $question->explication,
+            'source' => $question->source,
             'points' => $points,
             'vies' => $session->vies,
             'terminee' => $terminee,

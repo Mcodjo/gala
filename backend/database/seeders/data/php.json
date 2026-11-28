@@ -54,8 +54,233 @@
       "!"
      ],
      "explication": "Chaque instruction se termine par un point-virgule."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction affiche des informations détaillées sur une variable ?",
+     "code": null,
+     "choix": [
+      "var_dump()",
+      "show()",
+      "inspect()",
+      "dump_var()"
+     ],
+     "explication": "La bonne réponse est « var_dump() ».",
+     "source": "https://www.php.net/manual/en/function.var-dump.php",
+     "preuve": "var_dump"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on un commentaire sur une ligne en PHP ?",
+     "code": null,
+     "choix": [
+      "// commentaire",
+      "-- commentaire",
+      "<!-- commentaire -->",
+      "' commentaire"
+     ],
+     "explication": "La bonne réponse est « // commentaire ».",
+     "source": "https://www.php.net/manual/en/language.basic-syntax.comments.php",
+     "preuve": "//"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment définit-on une constante ?",
+     "code": null,
+     "choix": [
+      "const NOM = 5; ou define('NOM', 5);",
+      "$NOM = const 5;",
+      "constant NOM = 5;",
+      "let NOM = 5;"
+     ],
+     "explication": "La bonne réponse est « const NOM = 5; ou define('NOM', 5); ».",
+     "source": "https://www.php.net/manual/en/language.constants.syntax.php",
+     "preuve": "define"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle instruction inclut un fichier et provoque une erreur fatale s'il manque ?",
+     "code": null,
+     "choix": [
+      "require",
+      "include",
+      "import",
+      "load"
+     ],
+     "explication": "La bonne réponse est « require ».",
+     "source": "https://www.php.net/manual/en/function.require.php",
+     "preuve": "fatal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle différence entre include et require ?",
+     "code": null,
+     "choix": [
+      "require arrête le script si le fichier manque",
+      "include est plus rapide",
+      "require n'inclut qu'une fois",
+      "Aucune"
+     ],
+     "explication": "La bonne réponse est « require arrête le script si le fichier manque ».",
+     "source": "https://www.php.net/manual/en/function.require.php",
+     "preuve": "fatal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction vérifie qu'une variable est définie et non null ?",
+     "code": null,
+     "choix": [
+      "isset()",
+      "exists()",
+      "defined()",
+      "is_set()"
+     ],
+     "explication": "La bonne réponse est « isset() ».",
+     "source": "https://www.php.net/manual/en/function.isset.php",
+     "preuve": "isset"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction teste si une variable est vide ?",
+     "code": null,
+     "choix": [
+      "empty()",
+      "isnull()",
+      "blank()",
+      "is_empty()"
+     ],
+     "explication": "La bonne réponse est « empty() ».",
+     "source": "https://www.php.net/manual/en/function.empty.php",
+     "preuve": "empty"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle construction arrête immédiatement le script ?",
+     "code": null,
+     "choix": [
+      "exit",
+      "halt",
+      "stop",
+      "quit"
+     ],
+     "explication": "La bonne réponse est « exit ».",
+     "source": "https://www.php.net/manual/en/function.exit.php",
+     "preuve": "exit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel nom PHP désigne le type vrai ou faux ?",
+     "code": null,
+     "choix": [
+      "bool",
+      "bit",
+      "flag",
+      "logic"
+     ],
+     "explication": "La bonne réponse est « bool ».",
+     "source": "https://www.php.net/manual/en/language.types.boolean.php",
+     "preuve": "boolean"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie le type d'une variable ?",
+     "code": null,
+     "choix": [
+      "gettype()",
+      "typeof()",
+      "type()",
+      "whatis()"
+     ],
+     "explication": "La bonne réponse est « gettype() ».",
+     "source": "https://www.php.net/manual/en/function.gettype.php",
+     "preuve": "gettype"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction convertit une valeur en entier ?",
+     "code": null,
+     "choix": [
+      "intval()",
+      "toInt()",
+      "parseInt()",
+      "integer()"
+     ],
+     "explication": "La bonne réponse est « intval() ».",
+     "source": "https://www.php.net/manual/en/function.intval.php",
+     "preuve": "intval"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle superglobale donne des informations sur le serveur ?",
+     "code": null,
+     "choix": [
+      "$_SERVER",
+      "$_HOST",
+      "$_SYS",
+      "$_INFO"
+     ],
+     "explication": "La bonne réponse est « $_SERVER ».",
+     "source": "https://www.php.net/manual/en/reserved.variables.server.php",
+     "preuve": "$_SERVER"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle écriture courte équivaut à <?php echo $x; ?> ?",
+     "code": null,
+     "choix": [
+      "<?= $x ?>",
+      "<? $x ?>",
+      "<%= $x %>",
+      "<?php= $x ?>"
+     ],
+     "explication": "La bonne réponse est « <?= $x ?> ».",
+     "source": "https://www.php.net/manual/en/language.basic-syntax.phpmode.php",
+     "preuve": "short"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie la date du jour formatée ?",
+     "code": null,
+     "choix": [
+      "date()",
+      "today()",
+      "now()",
+      "datetime()"
+     ],
+     "explication": "La bonne réponse est « date() ».",
+     "source": "https://www.php.net/manual/en/function.date.php",
+     "preuve": "date"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait die() ?",
+     "code": null,
+     "choix": [
+      "Affiche un message et arrête le script",
+      "Détruit une variable",
+      "Ferme le navigateur",
+      "Renvoie null"
+     ],
+     "explication": "La bonne réponse est « Affiche un message et arrête le script ».",
+     "source": "https://www.php.net/manual/en/function.die.php",
+     "preuve": "exit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction affiche le contenu d'une variable de façon lisible, avec un format récupérable en PHP ?",
+     "code": null,
+     "choix": [
+      "var_export()",
+      "show_var()",
+      "print_var()",
+      "dump_php()"
+     ],
+     "explication": "La bonne réponse est « var_export() ».",
+     "source": "https://www.php.net/manual/en/function.var-export.php",
+     "preuve": "var_export"
     }
-   ]
+   ],
+   "source": "https://www.php.net/manual/en/language.variables.php"
   },
   {
    "titre": "Types et chaînes",
@@ -108,8 +333,233 @@
       "string(2) \"10\""
      ],
      "explication": "== compare après conversion de type."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction met une chaîne en majuscules ?",
+     "code": null,
+     "choix": [
+      "strtoupper()",
+      "uppercase()",
+      "upper()",
+      "toUpper()"
+     ],
+     "explication": "La bonne réponse est « strtoupper() ».",
+     "source": "https://www.php.net/manual/en/function.strtoupper.php",
+     "preuve": "strtoupper"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction remplace du texte dans une chaîne ?",
+     "code": null,
+     "choix": [
+      "str_replace()",
+      "replace()",
+      "swap()",
+      "change_str()"
+     ],
+     "explication": "La bonne réponse est « str_replace() ».",
+     "source": "https://www.php.net/manual/en/function.str-replace.php",
+     "preuve": "str_replace"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction extrait une partie d'une chaîne ?",
+     "code": null,
+     "choix": [
+      "substr()",
+      "slice()",
+      "cut()",
+      "part()"
+     ],
+     "explication": "La bonne réponse est « substr() ».",
+     "source": "https://www.php.net/manual/en/function.substr.php",
+     "preuve": "substr"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction cherche la position d'un texte dans une chaîne ?",
+     "code": null,
+     "choix": [
+      "strpos()",
+      "find()",
+      "search()",
+      "indexOf()"
+     ],
+     "explication": "La bonne réponse est « strpos() ».",
+     "source": "https://www.php.net/manual/en/function.strpos.php",
+     "preuve": "strpos"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction découpe une chaîne en tableau ?",
+     "code": null,
+     "choix": [
+      "explode()",
+      "split_str()",
+      "cut()",
+      "divide()"
+     ],
+     "explication": "La bonne réponse est « explode() ».",
+     "source": "https://www.php.net/manual/en/function.explode.php",
+     "preuve": "explode"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction assemble un tableau en chaîne ?",
+     "code": null,
+     "choix": [
+      "implode()",
+      "join_arr()",
+      "concat()",
+      "merge_str()"
+     ],
+     "explication": "La bonne réponse est « implode() ».",
+     "source": "https://www.php.net/manual/en/function.implode.php",
+     "preuve": "implode"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction retire les espaces au début et à la fin ?",
+     "code": null,
+     "choix": [
+      "trim()",
+      "strip()",
+      "clean()",
+      "cut_space()"
+     ],
+     "explication": "La bonne réponse est « trim() ».",
+     "source": "https://www.php.net/manual/en/function.trim.php",
+     "preuve": "trim"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie '5' + '3' en PHP ?",
+     "code": null,
+     "choix": [
+      "8",
+      "53",
+      "'53'",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « 8 ».",
+     "source": "https://www.php.net/manual/en/language.types.numeric-strings.php",
+     "preuve": "numeric"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur de coalescence nulle existe en PHP ?",
+     "code": null,
+     "choix": [
+      "??",
+      "?:-null",
+      "||?",
+      "?."
+     ],
+     "explication": "La bonne réponse est « ?? ».",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
+     "preuve": "??"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction transforme un tableau en JSON ?",
+     "code": null,
+     "choix": [
+      "json_encode()",
+      "to_json()",
+      "json_stringify()",
+      "array_json()"
+     ],
+     "explication": "La bonne réponse est « json_encode() ».",
+     "source": "https://www.php.net/manual/en/function.json-encode.php",
+     "preuve": "json_encode"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction transforme du JSON en tableau ou en objet ?",
+     "code": null,
+     "choix": [
+      "json_decode()",
+      "parse_json()",
+      "from_json()",
+      "json_parse()"
+     ],
+     "explication": "La bonne réponse est « json_decode() ».",
+     "source": "https://www.php.net/manual/en/function.json-decode.php",
+     "preuve": "json_decode"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction arrondit à l'entier supérieur ?",
+     "code": null,
+     "choix": [
+      "ceil()",
+      "round_up()",
+      "upper()",
+      "floor()"
+     ],
+     "explication": "La bonne réponse est « ceil() ».",
+     "source": "https://www.php.net/manual/en/function.ceil.php",
+     "preuve": "ceil"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie un entier aléatoire ?",
+     "code": null,
+     "choix": [
+      "random_int()",
+      "randomize()",
+      "random()",
+      "dice()"
+     ],
+     "explication": "La bonne réponse est « random_int() ».",
+     "source": "https://www.php.net/manual/en/function.random-int.php",
+     "preuve": "random_int"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction affiche un nombre avec séparateurs de milliers ?",
+     "code": null,
+     "choix": [
+      "number_format()",
+      "format_number()",
+      "thousand()",
+      "num_fmt()"
+     ],
+     "explication": "La bonne réponse est « number_format() ».",
+     "source": "https://www.php.net/manual/en/function.number-format.php",
+     "preuve": "number_format"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe écrit une chaîne multiligne sans interpréter les variables ?",
+     "code": null,
+     "choix": [
+      "Nowdoc",
+      "Template string",
+      "Backticks",
+      "Raw mode"
+     ],
+     "explication": "La bonne réponse est « Nowdoc ».",
+     "source": "https://www.php.net/manual/en/language.types.string.php",
+     "preuve": "nowdoc"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie le nombre de caractères d'une chaîne encodée en UTF-8 ?",
+     "code": null,
+     "choix": [
+      "mb_strlen()",
+      "utf_len()",
+      "strlen8()",
+      "char_count()"
+     ],
+     "explication": "La bonne réponse est « mb_strlen() ».",
+     "source": "https://www.php.net/manual/en/function.mb-strlen.php",
+     "preuve": "mb_strlen"
     }
-   ]
+   ],
+   "source": "https://www.php.net/manual/en/control-structures.if.php"
   },
   {
    "titre": "Conditions et boucles",
@@ -162,8 +612,233 @@
       "Il arrête le serveur"
      ],
      "explication": "break sort immédiatement de la boucle."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle structure compare une valeur à plusieurs cas, de façon stricte et avec retour de valeur ?",
+     "code": null,
+     "choix": [
+      "match",
+      "switch",
+      "foreach",
+      "goto"
+     ],
+     "explication": "La bonne réponse est « match ».",
+     "source": "https://www.php.net/manual/en/control-structures.match.php",
+     "preuve": "match"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait continue dans une boucle ?",
+     "code": null,
+     "choix": [
+      "Passe à l'itération suivante",
+      "Quitte la boucle",
+      "Relance le script",
+      "Ignore le script"
+     ],
+     "explication": "La bonne réponse est « Passe à l'itération suivante ».",
+     "source": "https://www.php.net/manual/en/control-structures.continue.php",
+     "preuve": "continue"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle boucle convient à un nombre de tours connu ?",
+     "code": null,
+     "choix": [
+      "for",
+      "foreach",
+      "do-while",
+      "goto"
+     ],
+     "explication": "La bonne réponse est « for ».",
+     "source": "https://www.php.net/manual/en/control-structures.for.php",
+     "preuve": "for"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle boucle s'exécute au moins une fois ?",
+     "code": null,
+     "choix": [
+      "do-while",
+      "while",
+      "for",
+      "foreach"
+     ],
+     "explication": "La bonne réponse est « do-while ».",
+     "source": "https://www.php.net/manual/en/control-structures.do.while.php",
+     "preuve": "do-while"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur signifie « différent en valeur ou en type » ?",
+     "code": null,
+     "choix": [
+      "!==",
+      "!=",
+      "<>",
+      "=!"
+     ],
+     "explication": "La bonne réponse est « !== ».",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
+     "preuve": "not identical"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur de comparaison est appelé « vaisseau spatial » ?",
+     "code": null,
+     "choix": [
+      "<=>",
+      "=>",
+      "<->",
+      "==="
+     ],
+     "explication": "La bonne réponse est « <=> ».",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
+     "preuve": "<=>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 10 <=> 5 ?",
+     "code": null,
+     "choix": [
+      "1",
+      "0",
+      "-1",
+      "true"
+     ],
+     "explication": "La bonne réponse est « 1 ».",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
+     "preuve": "<=>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle écriture alternative termine un if avec des balises HTML ?",
+     "code": null,
+     "choix": [
+      "endif;",
+      "end;",
+      "fi;",
+      "stop;"
+     ],
+     "explication": "La bonne réponse est « endif; ».",
+     "source": "https://www.php.net/manual/en/control-structures.alternative-syntax.php",
+     "preuve": "endif"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction vérifie qu'une valeur est un entier ?",
+     "code": null,
+     "choix": [
+      "is_int()",
+      "is_number()",
+      "isint()",
+      "int_check()"
+     ],
+     "explication": "La bonne réponse est « is_int() ».",
+     "source": "https://www.php.net/manual/en/function.is-int.php",
+     "preuve": "is_int"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction vérifie qu'une valeur est dans un tableau ?",
+     "code": null,
+     "choix": [
+      "in_array()",
+      "array_has()",
+      "contains()",
+      "has_value()"
+     ],
+     "explication": "La bonne réponse est « in_array() ».",
+     "source": "https://www.php.net/manual/en/function.in-array.php",
+     "preuve": "in_array"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait foreach ($a as $cle => $valeur) ?",
+     "code": null,
+     "choix": [
+      "Parcourt les clés et les valeurs",
+      "Trie le tableau",
+      "Supprime les clés",
+      "Compte les valeurs"
+     ],
+     "explication": "La bonne réponse est « Parcourt les clés et les valeurs ».",
+     "source": "https://www.php.net/manual/en/control-structures.foreach.php",
+     "preuve": "foreach"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur est le « ou exclusif » logique ?",
+     "code": null,
+     "choix": [
+      "xor",
+      "orx",
+      "^^",
+      "exor"
+     ],
+     "explication": "La bonne réponse est « xor ».",
+     "source": "https://www.php.net/manual/en/language.operators.logical.php",
+     "preuve": "xor"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé introduit un cas dans un switch ?",
+     "code": "switch ($jour) {\n  ______ \"lundi\":\n    echo \"Début\";\n    break;\n}",
+     "choix": [
+      "case",
+      "when",
+      "if",
+      "option"
+     ],
+     "explication": "La bonne réponse est « case ».",
+     "source": "https://www.php.net/manual/en/control-structures.switch.php",
+     "preuve": "case"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait l'opérateur ternaire court ?: ?",
+     "code": null,
+     "choix": [
+      "Renvoie la première valeur si elle est vraie, sinon la seconde",
+      "Compare strictement",
+      "Concatène deux chaînes",
+      "Boucle sur un tableau"
+     ],
+     "explication": "La bonne réponse est « Renvoie la première valeur si elle est vraie, sinon la seconde ».",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
+     "preuve": "ternary"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle boucle teste sa condition avant chaque tour ?",
+     "code": null,
+     "choix": [
+      "while",
+      "do-while",
+      "foreach",
+      "loop"
+     ],
+     "explication": "La bonne réponse est « while ».",
+     "source": "https://www.php.net/manual/en/control-structures.while.php",
+     "preuve": "while"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie $i++ ?",
+     "code": null,
+     "choix": [
+      "Lit la valeur puis l'incrémente",
+      "Incrémente puis lit la valeur",
+      "Décrémente",
+      "Double la valeur"
+     ],
+     "explication": "La bonne réponse est « Lit la valeur puis l'incrémente ».",
+     "source": "https://www.php.net/manual/en/language.operators.increment.php",
+     "preuve": "increment"
     }
-   ]
+   ],
+   "source": "https://www.php.net/manual/en/language.functions.php"
   },
   {
    "titre": "Tableaux",
@@ -216,8 +891,233 @@
       "Une erreur"
      ],
      "explication": "Les indices commencent à 0."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction trie un tableau par valeurs croissantes ?",
+     "code": null,
+     "choix": [
+      "sort()",
+      "order()",
+      "asc()",
+      "sortup()"
+     ],
+     "explication": "La bonne réponse est « sort() ».",
+     "source": "https://www.php.net/manual/en/function.sort.php",
+     "preuve": "sort"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction trie un tableau par clés ?",
+     "code": null,
+     "choix": [
+      "ksort()",
+      "keysort()",
+      "sortkey()",
+      "kort()"
+     ],
+     "explication": "La bonne réponse est « ksort() ».",
+     "source": "https://www.php.net/manual/en/function.ksort.php",
+     "preuve": "ksort"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie toutes les clés d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_keys()",
+      "keys()",
+      "get_keys()",
+      "array_index()"
+     ],
+     "explication": "La bonne réponse est « array_keys() ».",
+     "source": "https://www.php.net/manual/en/function.array-keys.php",
+     "preuve": "array_keys"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction fusionne deux tableaux ?",
+     "code": null,
+     "choix": [
+      "array_merge()",
+      "array_join()",
+      "concat()",
+      "array_add()"
+     ],
+     "explication": "La bonne réponse est « array_merge() ».",
+     "source": "https://www.php.net/manual/en/function.array-merge.php",
+     "preuve": "array_merge"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction applique une fonction à chaque élément et renvoie un tableau ?",
+     "code": null,
+     "choix": [
+      "array_map()",
+      "array_each()",
+      "apply()",
+      "map()"
+     ],
+     "explication": "La bonne réponse est « array_map() ».",
+     "source": "https://www.php.net/manual/en/function.array-map.php",
+     "preuve": "array_map"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction filtre un tableau avec une fonction de rappel ?",
+     "code": null,
+     "choix": [
+      "array_filter()",
+      "filter()",
+      "array_select()",
+      "grep()"
+     ],
+     "explication": "La bonne réponse est « array_filter() ».",
+     "source": "https://www.php.net/manual/en/function.array-filter.php",
+     "preuve": "array_filter"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction retire le dernier élément d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_pop()",
+      "array_last()",
+      "pop()",
+      "array_cut()"
+     ],
+     "explication": "La bonne réponse est « array_pop() ».",
+     "source": "https://www.php.net/manual/en/function.array-pop.php",
+     "preuve": "array_pop"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction retire le premier élément d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_shift()",
+      "array_first()",
+      "shift()",
+      "array_head()"
+     ],
+     "explication": "La bonne réponse est « array_shift() ».",
+     "source": "https://www.php.net/manual/en/function.array-shift.php",
+     "preuve": "array_shift"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction vérifie qu'une clé existe dans un tableau ?",
+     "code": null,
+     "choix": [
+      "array_key_exists()",
+      "has_key()",
+      "key_exists()",
+      "isset_key()"
+     ],
+     "explication": "La bonne réponse est « array_key_exists() ».",
+     "source": "https://www.php.net/manual/en/function.array-key-exists.php",
+     "preuve": "array_key_exists"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction supprime les doublons d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_unique()",
+      "array_distinct()",
+      "unique()",
+      "array_dedupe()"
+     ],
+     "explication": "La bonne réponse est « array_unique() ».",
+     "source": "https://www.php.net/manual/en/function.array-unique.php",
+     "preuve": "array_unique"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction additionne les valeurs d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_sum()",
+      "sum()",
+      "array_total()",
+      "add_all()"
+     ],
+     "explication": "La bonne réponse est « array_sum() ».",
+     "source": "https://www.php.net/manual/en/function.array-sum.php",
+     "preuve": "array_sum"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction inverse l'ordre d'un tableau ?",
+     "code": null,
+     "choix": [
+      "array_reverse()",
+      "reverse()",
+      "array_flip()",
+      "flip()"
+     ],
+     "explication": "La bonne réponse est « array_reverse() ».",
+     "source": "https://www.php.net/manual/en/function.array-reverse.php",
+     "preuve": "array_reverse"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction extrait une colonne d'un tableau de tableaux ?",
+     "code": null,
+     "choix": [
+      "array_column()",
+      "array_col()",
+      "column()",
+      "array_pluck()"
+     ],
+     "explication": "La bonne réponse est « array_column() ».",
+     "source": "https://www.php.net/manual/en/function.array-column.php",
+     "preuve": "array_column"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction mélange un tableau ?",
+     "code": null,
+     "choix": [
+      "shuffle()",
+      "mix()",
+      "random()",
+      "array_mix()"
+     ],
+     "explication": "La bonne réponse est « shuffle() ».",
+     "source": "https://www.php.net/manual/en/function.shuffle.php",
+     "preuve": "shuffle"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe de tableau est utilisée aujourd'hui, en plus de array() ?",
+     "code": null,
+     "choix": [
+      "[ ]",
+      "{ }",
+      "< >",
+      "( )( )"
+     ],
+     "explication": "La bonne réponse est « [ ] ».",
+     "source": "https://www.php.net/manual/en/language.types.array.php",
+     "preuve": "array"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle fonction affiche le nombre d'éléments de $notes ?",
+     "code": "$notes = [12, 15];\necho ______($notes);",
+     "choix": [
+      "count",
+      "length",
+      "size",
+      "total"
+     ],
+     "explication": "La bonne réponse est « count ».",
+     "source": "https://www.php.net/manual/en/function.count.php",
+     "preuve": "count"
     }
-   ]
+   ],
+   "source": "https://www.php.net/manual/en/language.types.array.php"
   },
   {
    "titre": "Formulaires et sécurité",
@@ -270,8 +1170,233 @@
       "Les cookies"
      ],
      "explication": "Les requêtes préparées séparent le code des données."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle superglobale contient les paramètres passés dans l'URL ?",
+     "code": null,
+     "choix": [
+      "$_GET",
+      "$_URL",
+      "$_QUERY",
+      "$_PARAMS"
+     ],
+     "explication": "La bonne réponse est « $_GET ».",
+     "source": "https://www.php.net/manual/en/reserved.variables.get.php",
+     "preuve": "$_GET"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle superglobale contient les fichiers téléversés ?",
+     "code": null,
+     "choix": [
+      "$_FILES",
+      "$_UPLOAD",
+      "$_DOCS",
+      "$_FILE"
+     ],
+     "explication": "La bonne réponse est « $_FILES ».",
+     "source": "https://www.php.net/manual/en/reserved.variables.files.php",
+     "preuve": "$_FILES"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction démarre ou reprend une session ?",
+     "code": null,
+     "choix": [
+      "session_start()",
+      "start_session()",
+      "session_open()",
+      "new_session()"
+     ],
+     "explication": "La bonne réponse est « session_start() ».",
+     "source": "https://www.php.net/manual/en/function.session-start.php",
+     "preuve": "session_start"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction crée un cookie ?",
+     "code": null,
+     "choix": [
+      "setcookie()",
+      "new_cookie()",
+      "cookie()",
+      "make_cookie()"
+     ],
+     "explication": "La bonne réponse est « setcookie() ».",
+     "source": "https://www.php.net/manual/en/function.setcookie.php",
+     "preuve": "setcookie"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction vérifie un mot de passe haché ?",
+     "code": null,
+     "choix": [
+      "password_verify()",
+      "check_hash()",
+      "password_check()",
+      "hash_equals_pwd()"
+     ],
+     "explication": "La bonne réponse est « password_verify() ».",
+     "source": "https://www.php.net/manual/en/function.password-verify.php",
+     "preuve": "password_verify"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction valide ou filtre une valeur comme une adresse e-mail ?",
+     "code": null,
+     "choix": [
+      "filter_var()",
+      "validate_email()",
+      "email_check()",
+      "is_email()"
+     ],
+     "explication": "La bonne réponse est « filter_var() ».",
+     "source": "https://www.php.net/manual/en/function.filter-var.php",
+     "preuve": "filter_var"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle constante de filtre valide une adresse e-mail ?",
+     "code": null,
+     "choix": [
+      "FILTER_VALIDATE_EMAIL",
+      "FILTER_EMAIL_OK",
+      "VALID_EMAIL",
+      "EMAIL_CHECK"
+     ],
+     "explication": "La bonne réponse est « FILTER_VALIDATE_EMAIL ».",
+     "source": "https://www.php.net/manual/en/function.filter-var.php",
+     "preuve": "FILTER_VALIDATE_EMAIL"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle extension PHP moderne accède aux bases de données avec des requêtes préparées ?",
+     "code": null,
+     "choix": [
+      "PDO",
+      "MysqlLite",
+      "SQLHelper",
+      "DBSecure"
+     ],
+     "explication": "La bonne réponse est « PDO ».",
+     "source": "https://www.php.net/manual/en/book.pdo.php",
+     "preuve": "pdo"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode PDO prépare une requête ?",
+     "code": null,
+     "choix": [
+      "prepare()",
+      "ready()",
+      "compile()",
+      "bind_query()"
+     ],
+     "explication": "La bonne réponse est « prepare() ».",
+     "source": "https://www.php.net/manual/en/pdo.prepare.php",
+     "preuve": "prepare"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction hache un mot de passe ?",
+     "code": null,
+     "choix": [
+      "password_hash()",
+      "hash_pwd()",
+      "crypt_pwd()",
+      "secure()"
+     ],
+     "explication": "La bonne réponse est « password_hash() ».",
+     "source": "https://www.php.net/manual/en/function.password-hash.php",
+     "preuve": "password_hash"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction retire les balises HTML d'une chaîne ?",
+     "code": null,
+     "choix": [
+      "strip_tags()",
+      "remove_tags()",
+      "clean_html()",
+      "no_html()"
+     ],
+     "explication": "La bonne réponse est « strip_tags() ».",
+     "source": "https://www.php.net/manual/en/function.strip-tags.php",
+     "preuve": "strip_tags"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait header('Location: /accueil') ?",
+     "code": null,
+     "choix": [
+      "Redirige le navigateur",
+      "Affiche un titre",
+      "Crée un cookie",
+      "Inclut un fichier"
+     ],
+     "explication": "La bonne réponse est « Redirige le navigateur ».",
+     "source": "https://www.php.net/manual/en/function.header.php",
+     "preuve": "location"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction déplace un fichier téléversé vers son emplacement définitif ?",
+     "code": null,
+     "choix": [
+      "move_uploaded_file()",
+      "save_upload()",
+      "upload()",
+      "copy_upload()"
+     ],
+     "explication": "La bonne réponse est « move_uploaded_file() ».",
+     "source": "https://www.php.net/manual/en/function.move-uploaded-file.php",
+     "preuve": "move_uploaded_file"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle directive affiche les erreurs pendant le développement ?",
+     "code": null,
+     "choix": [
+      "display_errors",
+      "show_errors",
+      "debug_mode",
+      "print_errors"
+     ],
+     "explication": "La bonne réponse est « display_errors ».",
+     "source": "https://www.php.net/manual/en/errorfunc.configuration.php",
+     "preuve": "display_errors"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction échappe les caractères spéciaux HTML ?",
+     "code": null,
+     "choix": [
+      "htmlspecialchars()",
+      "html_escape()",
+      "escape_html()",
+      "html_safe()"
+     ],
+     "explication": "La bonne réponse est « htmlspecialchars() ».",
+     "source": "https://www.php.net/manual/en/function.htmlspecialchars.php",
+     "preuve": "htmlspecialchars"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction détruit toutes les données d'une session ?",
+     "code": null,
+     "choix": [
+      "session_destroy()",
+      "session_end()",
+      "session_clear()",
+      "close_session()"
+     ],
+     "explication": "La bonne réponse est « session_destroy() ».",
+     "source": "https://www.php.net/manual/en/function.session-destroy.php",
+     "preuve": "session_destroy"
     }
-   ]
+   ],
+   "source": "https://www.php.net/manual/en/tutorial.forms.php"
   }
  ]
 }

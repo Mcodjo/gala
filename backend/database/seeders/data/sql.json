@@ -54,8 +54,233 @@
       "SELECT FROM joueurs pseudo, score;"
      ],
      "explication": "Les colonnes se listent après SELECT, séparées par des virgules."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé donne un alias à une colonne dans un SELECT ?",
+     "code": null,
+     "choix": [
+      "AS",
+      "ALIAS",
+      "NAME",
+      "LIKE"
+     ],
+     "explication": "La bonne réponse est « AS ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "output_name"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur concatène deux textes en SQL standard et PostgreSQL ?",
+     "code": null,
+     "choix": [
+      "||",
+      "+",
+      "&",
+      "."
+     ],
+     "explication": "La bonne réponse est « || ».",
+     "source": "https://www.postgresql.org/docs/current/functions-string.html",
+     "preuve": "||"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie la date du jour ?",
+     "code": null,
+     "choix": [
+      "CURRENT_DATE",
+      "TODAY()",
+      "NOW_DATE",
+      "GETDAY()"
+     ],
+     "explication": "La bonne réponse est « CURRENT_DATE ».",
+     "source": "https://www.postgresql.org/docs/current/functions-datetime.html",
+     "preuve": "current_date"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur teste correctement l'absence de valeur ?",
+     "code": null,
+     "choix": [
+      "IS NULL",
+      "= NULL",
+      "== NULL",
+      "EQUALS NULL"
+     ],
+     "explication": "La bonne réponse est « IS NULL ».",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
+     "preuve": "is null"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur cherche un motif dans du texte ?",
+     "code": null,
+     "choix": [
+      "LIKE",
+      "MATCHES",
+      "CONTAINS",
+      "HAS"
+     ],
+     "explication": "La bonne réponse est « LIKE ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
+     "preuve": "like"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie % dans LIKE 'a%' ?",
+     "code": null,
+     "choix": [
+      "Une suite quelconque de caractères",
+      "Un seul caractère",
+      "Le pourcentage",
+      "Un chiffre"
+     ],
+     "explication": "La bonne réponse est « Une suite quelconque de caractères ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
+     "preuve": "%"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie _ dans LIKE 'a_c' ?",
+     "code": null,
+     "choix": [
+      "Un seul caractère quelconque",
+      "Une suite de caractères",
+      "Un espace",
+      "Un tiret bas littéral"
+     ],
+     "explication": "La bonne réponse est « Un seul caractère quelconque ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
+     "preuve": "underscore"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction passe un texte en majuscules ?",
+     "code": null,
+     "choix": [
+      "UPPER()",
+      "CAPS()",
+      "TOUPPER()",
+      "MAJ()"
+     ],
+     "explication": "La bonne réponse est « UPPER() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-string.html",
+     "preuve": "upper"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie le nombre de caractères d'un texte ?",
+     "code": null,
+     "choix": [
+      "LENGTH()",
+      "SIZEOF()",
+      "COUNTCHARS()",
+      "TEXTLEN()"
+     ],
+     "explication": "La bonne réponse est « LENGTH() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-string.html",
+     "preuve": "length"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie la première valeur non nulle ?",
+     "code": null,
+     "choix": [
+      "COALESCE()",
+      "FIRSTNOTNULL()",
+      "ANYVAL()",
+      "NONNULL()"
+     ],
+     "explication": "La bonne réponse est « COALESCE() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-conditional.html",
+     "preuve": "coalesce"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle expression choisit une valeur selon des conditions ?",
+     "code": null,
+     "choix": [
+      "CASE WHEN … THEN … END",
+      "SWITCH … CASE",
+      "IF … ELSIF",
+      "MATCH … WHEN"
+     ],
+     "explication": "La bonne réponse est « CASE WHEN … THEN … END ».",
+     "source": "https://www.postgresql.org/docs/current/functions-conditional.html",
+     "preuve": "case"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie SELECT 7 / 2 avec deux entiers en PostgreSQL ?",
+     "code": null,
+     "choix": [
+      "3",
+      "3.5",
+      "4",
+      "2"
+     ],
+     "explication": "La bonne réponse est « 3 ».",
+     "source": "https://www.postgresql.org/docs/current/functions-math.html",
+     "preuve": "division"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction arrondit à 2 décimales ?",
+     "code": null,
+     "choix": [
+      "ROUND(x, 2)",
+      "CUT(x, 2)",
+      "DEC(x, 2)",
+      "FIX(x, 2)"
+     ],
+     "explication": "La bonne réponse est « ROUND(x, 2) ».",
+     "source": "https://www.postgresql.org/docs/current/functions-math.html",
+     "preuve": "round"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle expression extrait l'année d'une date ?",
+     "code": null,
+     "choix": [
+      "EXTRACT(YEAR FROM d)",
+      "GETYEAR(d)",
+      "d.YEAR",
+      "DATEPART(d)"
+     ],
+     "explication": "La bonne réponse est « EXTRACT(YEAR FROM d) ».",
+     "source": "https://www.postgresql.org/docs/current/functions-datetime.html",
+     "preuve": "extract"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause désigne la table source d'un SELECT ?",
+     "code": null,
+     "choix": [
+      "FROM",
+      "SOURCE",
+      "TABLE",
+      "IN"
+     ],
+     "explication": "La bonne réponse est « FROM ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "from"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé donne un nom à une colonne calculée ?",
+     "code": "SELECT score * 2 ______ double_score\nFROM joueurs;",
+     "choix": [
+      "AS",
+      "NAME",
+      "AKA",
+      "LABEL"
+     ],
+     "explication": "La bonne réponse est « AS ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "output_name"
     }
-   ]
+   ],
+   "source": "https://www.postgresql.org/docs/current/sql-select.html"
   },
   {
    "titre": "Filtrer et trier",
@@ -108,8 +333,233 @@
       "ANY-OF"
      ],
      "explication": "IN accepte une liste de valeurs."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur teste un intervalle de valeurs ?",
+     "code": null,
+     "choix": [
+      "BETWEEN",
+      "RANGE",
+      "WITHIN",
+      "SPAN"
+     ],
+     "explication": "La bonne réponse est « BETWEEN ».",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
+     "preuve": "between"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur exige que deux conditions soient vraies ?",
+     "code": null,
+     "choix": [
+      "AND",
+      "OR",
+      "XOR",
+      "ALSO"
+     ],
+     "explication": "La bonne réponse est « AND ».",
+     "source": "https://www.postgresql.org/docs/current/functions-logical.html",
+     "preuve": "and"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur exige qu'au moins une condition soit vraie ?",
+     "code": null,
+     "choix": [
+      "OR",
+      "AND",
+      "NOT",
+      "ANY"
+     ],
+     "explication": "La bonne réponse est « OR ».",
+     "source": "https://www.postgresql.org/docs/current/functions-logical.html",
+     "preuve": "or"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause trie les résultats, par défaut en ordre croissant ?",
+     "code": null,
+     "choix": [
+      "ORDER BY",
+      "SORT",
+      "ASC BY",
+      "ARRANGE"
+     ],
+     "explication": "La bonne réponse est « ORDER BY ».",
+     "source": "https://www.postgresql.org/docs/current/queries-order.html",
+     "preuve": "asc"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment trier par score décroissant puis par pseudo croissant ?",
+     "code": null,
+     "choix": [
+      "ORDER BY score DESC, pseudo",
+      "ORDER BY score, pseudo DESC",
+      "SORT score DESC THEN pseudo",
+      "ORDER score DESC pseudo"
+     ],
+     "explication": "La bonne réponse est « ORDER BY score DESC, pseudo ».",
+     "source": "https://www.postgresql.org/docs/current/queries-order.html",
+     "preuve": "desc"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait OFFSET 10 ?",
+     "code": null,
+     "choix": [
+      "Saute les 10 premières lignes",
+      "Prend 10 lignes",
+      "Ajoute 10 au score",
+      "Décale une colonne"
+     ],
+     "explication": "La bonne réponse est « Saute les 10 premières lignes ».",
+     "source": "https://www.postgresql.org/docs/current/queries-limit.html",
+     "preuve": "offset"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle combinaison prend 10 lignes à partir de la 21e ?",
+     "code": null,
+     "choix": [
+      "LIMIT 10 OFFSET 20",
+      "LIMIT 20 OFFSET 10",
+      "LIMIT 21 TO 30",
+      "TOP 10 SKIP 20"
+     ],
+     "explication": "La bonne réponse est « LIMIT 10 OFFSET 20 ».",
+     "source": "https://www.postgresql.org/docs/current/queries-limit.html",
+     "preuve": "limit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur SQL standard signifie « différent de » ?",
+     "code": null,
+     "choix": [
+      "<>",
+      "!==",
+      "=!",
+      "NOT="
+     ],
+     "explication": "La bonne réponse est « <> ».",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
+     "preuve": "<>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait NOT IN (1, 2) ?",
+     "code": null,
+     "choix": [
+      "Exclut ces valeurs",
+      "Inclut ces valeurs",
+      "Compte ces valeurs",
+      "Trie ces valeurs"
+     ],
+     "explication": "La bonne réponse est « Exclut ces valeurs ».",
+     "source": "https://www.postgresql.org/docs/current/functions-comparisons.html",
+     "preuve": "not in"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur PostgreSQL cherche un motif sans tenir compte de la casse ?",
+     "code": null,
+     "choix": [
+      "ILIKE",
+      "LIKEI",
+      "LIKE NOCASE",
+      "ICASE"
+     ],
+     "explication": "La bonne réponse est « ILIKE ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
+     "preuve": "ilike"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel opérateur cherche les pseudos commençant par K ?",
+     "code": "SELECT * FROM joueurs\nWHERE pseudo ______ 'K%';",
+     "choix": [
+      "LIKE",
+      "IN",
+      "BETWEEN",
+      "IS"
+     ],
+     "explication": "La bonne réponse est « LIKE ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
+     "preuve": "like"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe PostgreSQL garde la première ligne de chaque groupe ?",
+     "code": null,
+     "choix": [
+      "DISTINCT ON",
+      "UNIQUE ON",
+      "SINGLE ON",
+      "ONLY ON"
+     ],
+     "explication": "La bonne réponse est « DISTINCT ON ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "distinct on"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie WHERE score IS NOT NULL ?",
+     "code": null,
+     "choix": [
+      "Les lignes dont le score est renseigné",
+      "Les lignes sans score",
+      "Toutes les lignes",
+      "Aucune ligne"
+     ],
+     "explication": "La bonne réponse est « Les lignes dont le score est renseigné ».",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
+     "preuve": "is not null"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment placer les NULL en dernier lors d'un tri ?",
+     "code": null,
+     "choix": [
+      "ORDER BY col NULLS LAST",
+      "ORDER BY col NULL LAST",
+      "ORDER BY col LAST NULL",
+      "ORDER BY ISNULL(col)"
+     ],
+     "explication": "La bonne réponse est « ORDER BY col NULLS LAST ».",
+     "source": "https://www.postgresql.org/docs/current/queries-order.html",
+     "preuve": "nulls last"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait UNION ?",
+     "code": null,
+     "choix": [
+      "Combine les résultats de deux requêtes sans doublons",
+      "Joint deux tables",
+      "Trie les lignes",
+      "Supprime une table"
+     ],
+     "explication": "La bonne réponse est « Combine les résultats de deux requêtes sans doublons ».",
+     "source": "https://www.postgresql.org/docs/current/queries-union.html",
+     "preuve": "union"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur combine deux requêtes en gardant les doublons ?",
+     "code": null,
+     "choix": [
+      "UNION ALL",
+      "UNION KEEP",
+      "UNION FULL",
+      "MERGE ALL"
+     ],
+     "explication": "La bonne réponse est « UNION ALL ».",
+     "source": "https://www.postgresql.org/docs/current/queries-union.html",
+     "preuve": "union all"
     }
-   ]
+   ],
+   "source": "https://www.postgresql.org/docs/current/queries-order.html"
   },
   {
    "titre": "Modifier les données",
@@ -162,8 +612,233 @@
       "CLEAR TABLE"
      ],
      "explication": "DROP TABLE supprime la structure et les données."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle requête insère une ligne en nommant les colonnes ?",
+     "code": null,
+     "choix": [
+      "INSERT INTO joueurs (pseudo, score) VALUES ('Lina', 0);",
+      "INSERT joueurs ('Lina', 0);",
+      "ADD INTO joueurs pseudo='Lina';",
+      "INSERT VALUES joueurs ('Lina', 0);"
+     ],
+     "explication": "La bonne réponse est « INSERT INTO joueurs (pseudo, score) VALUES ('Lina', 0); ».",
+     "source": "https://www.postgresql.org/docs/current/sql-insert.html",
+     "preuve": "values"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait RETURNING id en PostgreSQL ?",
+     "code": null,
+     "choix": [
+      "Renvoie l'id de la ligne insérée ou modifiée",
+      "Annule la requête",
+      "Supprime l'id",
+      "Trie par id"
+     ],
+     "explication": "La bonne réponse est « Renvoie l'id de la ligne insérée ou modifiée ».",
+     "source": "https://www.postgresql.org/docs/current/sql-insert.html",
+     "preuve": "returning"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande vide rapidement une table ?",
+     "code": null,
+     "choix": [
+      "TRUNCATE",
+      "CLEAR",
+      "EMPTY",
+      "WIPE"
+     ],
+     "explication": "La bonne réponse est « TRUNCATE ».",
+     "source": "https://www.postgresql.org/docs/current/sql-truncate.html",
+     "preuve": "truncate"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause évite de modifier toutes les lignes avec UPDATE ?",
+     "code": null,
+     "choix": [
+      "WHERE",
+      "FILTER",
+      "IF",
+      "ONLY ROW"
+     ],
+     "explication": "La bonne réponse est « WHERE ».",
+     "source": "https://www.postgresql.org/docs/current/sql-update.html",
+     "preuve": "where"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande valide une transaction ?",
+     "code": null,
+     "choix": [
+      "COMMIT",
+      "SAVE",
+      "APPLY",
+      "CONFIRM"
+     ],
+     "explication": "La bonne réponse est « COMMIT ».",
+     "source": "https://www.postgresql.org/docs/current/sql-commit.html",
+     "preuve": "commit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande annule une transaction ?",
+     "code": null,
+     "choix": [
+      "ROLLBACK",
+      "UNDO",
+      "CANCEL",
+      "REVERT"
+     ],
+     "explication": "La bonne réponse est « ROLLBACK ».",
+     "source": "https://www.postgresql.org/docs/current/sql-rollback.html",
+     "preuve": "rollback"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande démarre une transaction ?",
+     "code": null,
+     "choix": [
+      "BEGIN",
+      "OPEN",
+      "LAUNCH",
+      "TX"
+     ],
+     "explication": "La bonne réponse est « BEGIN ».",
+     "source": "https://www.postgresql.org/docs/current/sql-begin.html",
+     "preuve": "begin"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que garantit une transaction ?",
+     "code": null,
+     "choix": [
+      "Que toutes ses opérations réussissent ou qu'aucune n'est appliquée",
+      "Que les requêtes sont plus rapides",
+      "Que les données sont chiffrées",
+      "Que la base est sauvegardée"
+     ],
+     "explication": "La bonne réponse est « Que toutes ses opérations réussissent ou qu'aucune n'est appliquée ».",
+     "source": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+     "preuve": "transaction"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande ajoute une colonne à une table existante ?",
+     "code": null,
+     "choix": [
+      "ALTER TABLE … ADD COLUMN",
+      "UPDATE TABLE … ADD",
+      "MODIFY TABLE … ADD",
+      "CHANGE TABLE … NEW"
+     ],
+     "explication": "La bonne réponse est « ALTER TABLE … ADD COLUMN ».",
+     "source": "https://www.postgresql.org/docs/current/sql-altertable.html",
+     "preuve": "add column"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande crée une table ?",
+     "code": null,
+     "choix": [
+      "CREATE TABLE",
+      "NEW TABLE",
+      "MAKE TABLE",
+      "ADD TABLE"
+     ],
+     "explication": "La bonne réponse est « CREATE TABLE ».",
+     "source": "https://www.postgresql.org/docs/current/sql-createtable.html",
+     "preuve": "create table"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle contrainte interdit les valeurs NULL ?",
+     "code": null,
+     "choix": [
+      "NOT NULL",
+      "REQUIRED",
+      "MANDATORY",
+      "NO EMPTY"
+     ],
+     "explication": "La bonne réponse est « NOT NULL ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "not null"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle contrainte garantit des valeurs uniques dans une colonne ?",
+     "code": null,
+     "choix": [
+      "UNIQUE",
+      "DISTINCT",
+      "SINGLE",
+      "ONLY"
+     ],
+     "explication": "La bonne réponse est « UNIQUE ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "unique"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle contrainte identifie chaque ligne de façon unique ?",
+     "code": null,
+     "choix": [
+      "PRIMARY KEY",
+      "MAIN KEY",
+      "ROW ID",
+      "FIRST KEY"
+     ],
+     "explication": "La bonne réponse est « PRIMARY KEY ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "primary key"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause fournit une valeur quand aucune n'est donnée à l'insertion ?",
+     "code": null,
+     "choix": [
+      "DEFAULT",
+      "AUTO",
+      "FILL",
+      "INITIAL"
+     ],
+     "explication": "La bonne réponse est « DEFAULT ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-default.html",
+     "preuve": "default"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle contrainte limite les valeurs avec une condition ?",
+     "code": null,
+     "choix": [
+      "CHECK",
+      "LIMIT",
+      "VALIDATE",
+      "RULE"
+     ],
+     "explication": "La bonne réponse est « CHECK ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "check"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande crée un index pour accélérer les recherches ?",
+     "code": null,
+     "choix": [
+      "CREATE INDEX",
+      "ADD INDEX TABLE",
+      "MAKE INDEX",
+      "FAST INDEX"
+     ],
+     "explication": "La bonne réponse est « CREATE INDEX ».",
+     "source": "https://www.postgresql.org/docs/current/sql-createindex.html",
+     "preuve": "create index"
     }
-   ]
+   ],
+   "source": "https://www.postgresql.org/docs/current/sql-insert.html"
   },
   {
    "titre": "Agrégats",
@@ -216,8 +891,233 @@
       "AFTER"
      ],
      "explication": "HAVING filtre les groupes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie la plus grande valeur d'un groupe ?",
+     "code": null,
+     "choix": [
+      "MAX()",
+      "TOP()",
+      "BIGGEST()",
+      "HIGH()"
+     ],
+     "explication": "La bonne réponse est « MAX() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "max"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction renvoie la plus petite valeur d'un groupe ?",
+     "code": null,
+     "choix": [
+      "MIN()",
+      "LOW()",
+      "SMALL()",
+      "FLOOR()"
+     ],
+     "explication": "La bonne réponse est « MIN() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "min"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction additionne des valeurs ?",
+     "code": null,
+     "choix": [
+      "SUM()",
+      "ADD()",
+      "TOTAL()",
+      "PLUS()"
+     ],
+     "explication": "La bonne réponse est « SUM() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "sum"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que compte COUNT(*) ?",
+     "code": null,
+     "choix": [
+      "Toutes les lignes",
+      "Les lignes non nulles d'une colonne",
+      "Les colonnes",
+      "Les tables"
+     ],
+     "explication": "La bonne réponse est « Toutes les lignes ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "count(*)"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que compte COUNT(colonne) ?",
+     "code": null,
+     "choix": [
+      "Les lignes où la colonne n'est pas NULL",
+      "Toutes les lignes",
+      "Les doublons",
+      "Les colonnes"
+     ],
+     "explication": "La bonne réponse est « Les lignes où la colonne n'est pas NULL ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "count"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que compte COUNT(DISTINCT colonne) ?",
+     "code": null,
+     "choix": [
+      "Les valeurs distinctes non nulles",
+      "Les doublons",
+      "Les NULL",
+      "Toutes les lignes"
+     ],
+     "explication": "La bonne réponse est « Les valeurs distinctes non nulles ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "distinct"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans quel ordre s'appliquent WHERE et GROUP BY ?",
+     "code": null,
+     "choix": [
+      "WHERE d'abord, puis GROUP BY",
+      "GROUP BY d'abord, puis WHERE",
+      "Ensemble",
+      "Sans ordre précis"
+     ],
+     "explication": "La bonne réponse est « WHERE d'abord, puis GROUP BY ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "group by"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle requête compte les joueurs par parcours ?",
+     "code": null,
+     "choix": [
+      "SELECT parcours, COUNT(*) FROM joueurs GROUP BY parcours;",
+      "SELECT COUNT(*) BY parcours FROM joueurs;",
+      "SELECT parcours COUNT FROM joueurs;",
+      "GROUP parcours COUNT(*) FROM joueurs;"
+     ],
+     "explication": "La bonne réponse est « SELECT parcours, COUNT(*) FROM joueurs GROUP BY parcours; ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "group by"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Une colonne non agrégée du SELECT doit-elle figurer dans GROUP BY ?",
+     "code": null,
+     "choix": [
+      "Oui, sauf dépendance fonctionnelle",
+      "Non, jamais",
+      "Seulement avec HAVING",
+      "Seulement avec ORDER BY"
+     ],
+     "explication": "La bonne réponse est « Oui, sauf dépendance fonctionnelle ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "group by"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction PostgreSQL concatène les valeurs d'un groupe en texte ?",
+     "code": null,
+     "choix": [
+      "STRING_AGG()",
+      "CONCAT_ALL()",
+      "JOIN_ALL()",
+      "TEXT_SUM()"
+     ],
+     "explication": "La bonne réponse est « STRING_AGG() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "string_agg"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait AVG() des valeurs NULL ?",
+     "code": null,
+     "choix": [
+      "Les ignore",
+      "Les compte comme 0",
+      "Renvoie NULL toujours",
+      "Provoque une erreur"
+     ],
+     "explication": "La bonne réponse est « Les ignore ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "null"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause filtre les groupes, par exemple COUNT(*) > 5 ?",
+     "code": null,
+     "choix": [
+      "HAVING",
+      "WHERE",
+      "FILTER BY",
+      "GROUP IF"
+     ],
+     "explication": "La bonne réponse est « HAVING ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "having"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction de fenêtre numérote les lignes ?",
+     "code": null,
+     "choix": [
+      "ROW_NUMBER()",
+      "COUNTER()",
+      "INDEX()",
+      "LINE()"
+     ],
+     "explication": "La bonne réponse est « ROW_NUMBER() ».",
+     "source": "https://www.postgresql.org/docs/current/functions-window.html",
+     "preuve": "row_number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé définit une fenêtre d'analyse ?",
+     "code": null,
+     "choix": [
+      "OVER",
+      "WINDOW BY",
+      "FRAME ON",
+      "SPAN BY"
+     ],
+     "explication": "La bonne réponse est « OVER ».",
+     "source": "https://www.postgresql.org/docs/current/tutorial-window.html",
+     "preuve": "over"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie SELECT COUNT(*) sur une table vide ?",
+     "code": null,
+     "choix": [
+      "0",
+      "NULL",
+      "Une erreur",
+      "1"
+     ],
+     "explication": "La bonne réponse est « 0 ».",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+     "preuve": "count"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause filtre les lignes avant le regroupement ?",
+     "code": null,
+     "choix": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "LIMIT"
+     ],
+     "explication": "La bonne réponse est « WHERE ».",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html",
+     "preuve": "where"
     }
-   ]
+   ],
+   "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
   },
   {
    "titre": "Jointures",
@@ -270,8 +1170,233 @@
       "Supprime les doublons"
      ],
      "explication": "LEFT JOIN conserve toute la table de gauche."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle jointure garde toutes les lignes de la table de droite ?",
+     "code": null,
+     "choix": [
+      "RIGHT JOIN",
+      "LEFT JOIN",
+      "INNER JOIN",
+      "CROSS JOIN"
+     ],
+     "explication": "La bonne réponse est « RIGHT JOIN ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "right"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle jointure garde toutes les lignes des deux tables ?",
+     "code": null,
+     "choix": [
+      "FULL JOIN",
+      "INNER JOIN",
+      "SIDE JOIN",
+      "DUAL JOIN"
+     ],
+     "explication": "La bonne réponse est « FULL JOIN ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "full"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait CROSS JOIN ?",
+     "code": null,
+     "choix": [
+      "Produit toutes les combinaisons de lignes",
+      "Garde les lignes communes",
+      "Garde la table de gauche",
+      "Supprime les doublons"
+     ],
+     "explication": "La bonne réponse est « Produit toutes les combinaisons de lignes ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "cross"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment joindre une table à elle-même ?",
+     "code": null,
+     "choix": [
+      "En utilisant deux alias différents",
+      "C'est impossible",
+      "Avec UNION",
+      "Avec CROSS ONLY"
+     ],
+     "explication": "La bonne réponse est « En utilisant deux alias différents ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "alias"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé simplifie la condition quand les colonnes portent le même nom ?",
+     "code": null,
+     "choix": [
+      "USING",
+      "SAME",
+      "EQUAL",
+      "MATCH"
+     ],
+     "explication": "La bonne réponse est « USING ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "using"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quel type de jointure correspond JOIN seul ?",
+     "code": null,
+     "choix": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "FULL JOIN",
+      "CROSS JOIN"
+     ],
+     "explication": "La bonne réponse est « INNER JOIN ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "inner"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'une sous-requête ?",
+     "code": null,
+     "choix": [
+      "Une requête imbriquée dans une autre",
+      "Une requête supprimée",
+      "Une vue",
+      "Une table temporaire"
+     ],
+     "explication": "La bonne réponse est « Une requête imbriquée dans une autre ».",
+     "source": "https://www.postgresql.org/docs/current/functions-subquery.html",
+     "preuve": "subquery"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle expression teste l'existence de résultats d'une sous-requête ?",
+     "code": null,
+     "choix": [
+      "EXISTS",
+      "HAS",
+      "FOUND",
+      "CONTAINS"
+     ],
+     "explication": "La bonne réponse est « EXISTS ».",
+     "source": "https://www.postgresql.org/docs/current/functions-subquery.html",
+     "preuve": "exists"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel objet enregistre une requête sous un nom réutilisable ?",
+     "code": null,
+     "choix": [
+      "Une vue (VIEW)",
+      "Une macro",
+      "Un alias",
+      "Un snippet"
+     ],
+     "explication": "La bonne réponse est « Une vue (VIEW) ».",
+     "source": "https://www.postgresql.org/docs/current/sql-createview.html",
+     "preuve": "view"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande crée une vue ?",
+     "code": null,
+     "choix": [
+      "CREATE VIEW",
+      "MAKE VIEW",
+      "NEW VIEW",
+      "ADD VIEW"
+     ],
+     "explication": "La bonne réponse est « CREATE VIEW ».",
+     "source": "https://www.postgresql.org/docs/current/sql-createview.html",
+     "preuve": "create view"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que sont les expressions WITH (CTE) ?",
+     "code": null,
+     "choix": [
+      "Des requêtes nommées temporaires",
+      "Des index",
+      "Des vues permanentes",
+      "Des procédures stockées"
+     ],
+     "explication": "La bonne réponse est « Des requêtes nommées temporaires ».",
+     "source": "https://www.postgresql.org/docs/current/queries-with.html",
+     "preuve": "with"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé introduit une expression de table commune ?",
+     "code": "______ meilleurs AS (\n  SELECT * FROM joueurs WHERE score > 100\n)\nSELECT * FROM meilleurs;",
+     "choix": [
+      "WITH",
+      "USING",
+      "LET",
+      "DEFINE"
+     ],
+     "explication": "La bonne réponse est « WITH ».",
+     "source": "https://www.postgresql.org/docs/current/queries-with.html",
+     "preuve": "with"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est l'intérêt d'une clé étrangère ?",
+     "code": null,
+     "choix": [
+      "Garantir que la valeur existe dans la table référencée",
+      "Accélérer toutes les requêtes",
+      "Chiffrer la colonne",
+      "Compter les lignes"
+     ],
+     "explication": "La bonne réponse est « Garantir que la valeur existe dans la table référencée ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "foreign key"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait ON DELETE CASCADE ?",
+     "code": null,
+     "choix": [
+      "Supprime aussi les lignes liées",
+      "Interdit la suppression",
+      "Ignore la suppression",
+      "Renomme la ligne"
+     ],
+     "explication": "La bonne réponse est « Supprime aussi les lignes liées ».",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "preuve": "cascade"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle requête liste les joueurs qui n'ont aucune partie ?",
+     "code": null,
+     "choix": [
+      "LEFT JOIN … WHERE parties.id IS NULL",
+      "INNER JOIN … WHERE id = 0",
+      "CROSS JOIN … IS EMPTY",
+      "FULL JOIN … NOT NULL"
+     ],
+     "explication": "La bonne réponse est « LEFT JOIN … WHERE parties.id IS NULL ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "left"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait FROM a, b WHERE a.id = b.a_id ?",
+     "code": null,
+     "choix": [
+      "Une jointure croisée filtrée par la clause WHERE",
+      "Une jointure externe",
+      "Une jointure naturelle",
+      "Une jointure à gauche"
+     ],
+     "explication": "La bonne réponse est « Une jointure croisée filtrée par la clause WHERE ».",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+     "preuve": "cross"
     }
-   ]
+   ],
+   "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
   }
  ]
 }

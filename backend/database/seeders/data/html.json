@@ -1,0 +1,1402 @@
+{
+ "slug": "html",
+ "nom": "HTML",
+ "ordre": 1,
+ "niveaux": [
+  {
+   "titre": "Structure d'une page",
+   "recit": "Lina ouvre son premier fichier index.html. Avant d'écrire quoi que ce soit, elle doit comprendre le squelette d'une page web.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle déclaration indique qu'un document utilise HTML5 ?",
+     "code": null,
+     "choix": [
+      "<!DOCTYPE html>",
+      "<html version=\"5\">",
+      "<doctype html5>",
+      "<?html5?>"
+     ],
+     "explication": "En HTML5, la déclaration est simplement <!DOCTYPE html>."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle balise contient les métadonnées de la page ?",
+     "code": "<html>\n  <______>\n    <title>Ma page</title>\n  </______>\n  <body></body>\n</html>",
+     "choix": [
+      "head",
+      "header",
+      "meta",
+      "top"
+     ],
+     "explication": "<head> regroupe le titre, l'encodage et les métadonnées."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où s'affiche le contenu de la balise <title> ?",
+     "code": null,
+     "choix": [
+      "Dans l'onglet du navigateur",
+      "En haut de la page, en gros",
+      "Dans le pied de page",
+      "Nulle part"
+     ],
+     "explication": "Le titre apparaît dans l'onglet et dans les résultats de recherche."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise contient tout ce qui s'affiche dans la page ?",
+     "code": null,
+     "choix": [
+      "<body>",
+      "<head>",
+      "<meta>",
+      "<title>"
+     ],
+     "explication": "<body> contient le contenu visible."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut de <html> indique la langue du document ?",
+     "code": null,
+     "choix": [
+      "lang",
+      "language",
+      "locale",
+      "dir"
+     ],
+     "explication": "La bonne réponse est « lang ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/lang",
+     "preuve": "lang"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle balise déclare l'encodage de caractères ?",
+     "code": "<head>\n  <______ charset=\"utf-8\">\n</head>",
+     "choix": [
+      "meta",
+      "charset",
+      "encoding",
+      "link"
+     ],
+     "explication": "La bonne réponse est « meta ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta",
+     "preuve": "charset"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise relie une feuille de style externe ?",
+     "code": null,
+     "choix": [
+      "<link>",
+      "<style-src>",
+      "<css>",
+      "<import>"
+     ],
+     "explication": "La bonne réponse est « <link> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link",
+     "preuve": "stylesheet"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise place du JavaScript dans la page ?",
+     "code": null,
+     "choix": [
+      "<script>",
+      "<js>",
+      "<code>",
+      "<javascript>"
+     ],
+     "explication": "La bonne réponse est « <script> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script",
+     "preuve": "script"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente le contenu principal et unique de la page ?",
+     "code": null,
+     "choix": [
+      "<main>",
+      "<primary>",
+      "<content>",
+      "<core>"
+     ],
+     "explication": "La bonne réponse est « <main> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main",
+     "preuve": "main"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise regroupe les liens de navigation principaux ?",
+     "code": null,
+     "choix": [
+      "<nav>",
+      "<menu-bar>",
+      "<links>",
+      "<navigation>"
+     ],
+     "explication": "La bonne réponse est « <nav> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav",
+     "preuve": "navigation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente le pied de page d'une page ou d'une section ?",
+     "code": null,
+     "choix": [
+      "<footer>",
+      "<bottom>",
+      "<end>",
+      "<foot>"
+     ],
+     "explication": "La bonne réponse est « <footer> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer",
+     "preuve": "footer"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente l'en-tête d'une page ou d'une section ?",
+     "code": null,
+     "choix": [
+      "<header>",
+      "<top>",
+      "<head-section>",
+      "<heading>"
+     ],
+     "explication": "La bonne réponse est « <header> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header",
+     "preuve": "header"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle balise isole un contenu indépendant, comme un article de blog ?",
+     "code": "<______>\n  <h2>Titre</h2>\n  <p>Texte</p>\n</______>",
+     "choix": [
+      "article",
+      "post",
+      "entry",
+      "blog"
+     ],
+     "explication": "La bonne réponse est « article ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article",
+     "preuve": "article"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise convient à un contenu secondaire, comme une barre latérale ?",
+     "code": null,
+     "choix": [
+      "<aside>",
+      "<side>",
+      "<sidebar>",
+      "<extra>"
+     ],
+     "explication": "La bonne réponse est « <aside> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside",
+     "preuve": "aside"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie l'acronyme HTML ?",
+     "code": null,
+     "choix": [
+      "HyperText Markup Language",
+      "High Text Machine Language",
+      "HyperTool Multi Language",
+      "Home Tool Markup Language"
+     ],
+     "explication": "La bonne réponse est « HyperText Markup Language ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+     "preuve": "hypertext markup language"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise <meta> adapte la page à la largeur des mobiles ?",
+     "code": null,
+     "choix": [
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "<viewport width=\"auto\">",
+      "<meta mobile=\"true\">",
+      "<link rel=\"mobile\">"
+     ],
+     "explication": "La bonne réponse est « <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta",
+     "preuve": "viewport"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément HTML n'a pas de balise fermante (élément vide) ?",
+     "code": null,
+     "choix": [
+      "<br>",
+      "<p>",
+      "<div>",
+      "<h1>"
+     ],
+     "explication": "La bonne réponse est « <br> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Void_element",
+     "preuve": "void"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans quel élément place-t-on <title> ?",
+     "code": null,
+     "choix": [
+      "<head>",
+      "<body>",
+      "<footer>",
+      "<main>"
+     ],
+     "explication": "La bonne réponse est « <head> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title",
+     "preuve": "head"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise est un conteneur générique en bloc, sans signification particulière ?",
+     "code": null,
+     "choix": [
+      "<div>",
+      "<block>",
+      "<box>",
+      "<frame>"
+     ],
+     "explication": "La bonne réponse est « <div> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div",
+     "preuve": "generic"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise regroupe une section thématique d'une page avec un titre ?",
+     "code": null,
+     "choix": [
+      "<section>",
+      "<part>",
+      "<zone>",
+      "<chapter>"
+     ],
+     "explication": "La bonne réponse est « <section> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section",
+     "preuve": "section"
+    }
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head"
+  },
+  {
+   "titre": "Titres et paragraphes",
+   "recit": "Lina veut structurer son texte : un grand titre, des sous-titres, des paragraphes lisibles.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée le titre principal d'une page ?",
+     "code": null,
+     "choix": [
+      "<h1>",
+      "<title>",
+      "<head>",
+      "<big>"
+     ],
+     "explication": "<h1> est le titre de plus haut niveau."
+    },
+    {
+     "type": "trou",
+     "enonce": "Complète la balise de paragraphe.",
+     "code": "<______>Bonjour tout le monde</______>",
+     "choix": [
+      "p",
+      "para",
+      "text",
+      "paragraph"
+     ],
+     "explication": "<p> définit un paragraphe."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de niveaux de titres existe-t-il en HTML ?",
+     "code": null,
+     "choix": [
+      "6",
+      "3",
+      "8",
+      "10"
+     ],
+     "explication": "De <h1> à <h6>, soit 6 niveaux."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise insere un retour à la ligne ?",
+     "code": null,
+     "choix": [
+      "<br>",
+      "<lb>",
+      "<break>",
+      "<nl>"
+     ],
+     "explication": "<br> force un retour à la ligne, sans balise fermante."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise met un texte en forte importance ?",
+     "code": null,
+     "choix": [
+      "<strong>",
+      "<heavy>",
+      "<bold>",
+      "<big>"
+     ],
+     "explication": "La bonne réponse est « <strong> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong",
+     "preuve": "importance"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise met un texte en emphase (souvent en italique) ?",
+     "code": null,
+     "choix": [
+      "<em>",
+      "<slant>",
+      "<emph>",
+      "<italic>"
+     ],
+     "explication": "La bonne réponse est « <em> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em",
+     "preuve": "emphasis"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise insère une ligne horizontale de séparation ?",
+     "code": null,
+     "choix": [
+      "<hr>",
+      "<line>",
+      "<sep>",
+      "<rule>"
+     ],
+     "explication": "La bonne réponse est « <hr> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr",
+     "preuve": "horizontal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise conserve les espaces et les retours à la ligne du texte ?",
+     "code": null,
+     "choix": [
+      "<pre>",
+      "<space>",
+      "<text>",
+      "<raw>"
+     ],
+     "explication": "La bonne réponse est « <pre> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre",
+     "preuve": "preformatted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise affiche un extrait de code informatique ?",
+     "code": null,
+     "choix": [
+      "<code>",
+      "<source>",
+      "<program>",
+      "<snippet>"
+     ],
+     "explication": "La bonne réponse est « <code> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code",
+     "preuve": "code"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente une longue citation d'un autre texte ?",
+     "code": null,
+     "choix": [
+      "<blockquote>",
+      "<quotation>",
+      "<cite-block>",
+      "<say>"
+     ],
+     "explication": "La bonne réponse est « <blockquote> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote",
+     "preuve": "quotation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente une courte citation en ligne ?",
+     "code": null,
+     "choix": [
+      "<q>",
+      "<quote>",
+      "<cite>",
+      "<say>"
+     ],
+     "explication": "La bonne réponse est « <q> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/q",
+     "preuve": "quotation"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle balise met un mot en évidence, comme au surligneur ?",
+     "code": "<p>Retiens ce <______>mot clé</______>.</p>",
+     "choix": [
+      "mark",
+      "highlight",
+      "hl",
+      "light"
+     ],
+     "explication": "La bonne réponse est « mark ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark",
+     "preuve": "highlighted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément regroupe du texte en ligne sans signification particulière ?",
+     "code": null,
+     "choix": [
+      "<span>",
+      "<inline>",
+      "<text>",
+      "<group>"
+     ],
+     "explication": "La bonne réponse est « <span> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span",
+     "preuve": "generic"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que devient une suite de plusieurs espaces dans du HTML affiché ?",
+     "code": null,
+     "choix": [
+      "Un seul espace",
+      "Tous les espaces sont affichés",
+      "Une erreur",
+      "Une tabulation"
+     ],
+     "explication": "La bonne réponse est « Un seul espace ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Whitespace",
+     "preuve": "whitespace"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel titre est le moins important ?",
+     "code": null,
+     "choix": [
+      "<h6>",
+      "<h1>",
+      "<h3>",
+      "<h0>"
+     ],
+     "explication": "La bonne réponse est « <h6> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements",
+     "preuve": "h6"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de titres <h1> est-il recommandé d'avoir par page ?",
+     "code": null,
+     "choix": [
+      "Un seul",
+      "Un par paragraphe",
+      "Aucun",
+      "Autant que l'on veut sans limite"
+     ],
+     "explication": "La bonne réponse est « Un seul ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements",
+     "preuve": "h1"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise désigne une abréviation avec une explication au survol ?",
+     "code": null,
+     "choix": [
+      "<abbr>",
+      "<short>",
+      "<hint>",
+      "<tip>"
+     ],
+     "explication": "La bonne réponse est « <abbr> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr",
+     "preuve": "abbreviation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente un texte supprimé, souvent barré ?",
+     "code": null,
+     "choix": [
+      "<del>",
+      "<remove>",
+      "<cut>",
+      "<erase>"
+     ],
+     "explication": "La bonne réponse est « <del> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/del",
+     "preuve": "deleted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise affiche un texte en exposant, comme le 2 de m² ?",
+     "code": null,
+     "choix": [
+      "<sup>",
+      "<exp>",
+      "<up>",
+      "<high>"
+     ],
+     "explication": "La bonne réponse est « <sup> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/sup",
+     "preuve": "superscript"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle entité HTML affiche le symbole < sans ouvrir une balise ?",
+     "code": null,
+     "choix": [
+      "&lt;",
+      "&less;",
+      "&left;",
+      "&open;"
+     ],
+     "explication": "La bonne réponse est « &lt; ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Character_reference",
+     "preuve": "&lt;"
+    }
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
+  },
+  {
+   "titre": "Liens et images",
+   "recit": "Lina relie ses pages entre elles et ajoute le logo de son club de code.",
+   "questions": [
+    {
+     "type": "trou",
+     "enonce": "Quel attribut contient l'adresse du lien ?",
+     "code": "<a ______=\"https://codly.app\">Accueil</a>",
+     "choix": [
+      "href",
+      "src",
+      "link",
+      "url"
+     ],
+     "explication": "href signifie hypertext reference."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel attribut indique le fichier de l'image ?",
+     "code": "<img ______=\"logo.png\" alt=\"Logo Codly\">",
+     "choix": [
+      "src",
+      "href",
+      "file",
+      "path"
+     ],
+     "explication": "src est la source de l'image."
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert l'attribut alt d'une image ?",
+     "code": null,
+     "choix": [
+      "À décrire l'image si elle ne se charge pas ou pour les lecteurs d'écran",
+      "À changer la taille de l'image",
+      "À ajouter une bordure",
+      "À rendre l'image cliquable"
+     ],
+     "explication": "alt rend l'image accessible et sert de texte de secours."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut ouvre un lien dans un nouvel onglet ?",
+     "code": null,
+     "choix": [
+      "target=\"_blank\"",
+      "new=\"true\"",
+      "open=\"tab\"",
+      "window=\"new\""
+     ],
+     "explication": "target=\"_blank\" ouvre le lien dans un nouvel onglet."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de rel sécurise un lien ouvert avec target=\"_blank\" ?",
+     "code": null,
+     "choix": [
+      "noopener",
+      "safe",
+      "secure",
+      "protect"
+     ],
+     "explication": "La bonne réponse est « noopener ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel/noopener",
+     "preuve": "noopener"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment crée-t-on un lien vers une adresse e-mail ?",
+     "code": null,
+     "choix": [
+      "<a href=\"mailto:x@exemple.fr\">",
+      "<a href=\"email:x@exemple.fr\">",
+      "<mail to=\"x@exemple.fr\">",
+      "<a mail=\"x@exemple.fr\">"
+     ],
+     "explication": "La bonne réponse est « <a href=\"mailto:x@exemple.fr\"> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a",
+     "preuve": "mailto"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment crée-t-on un lien d'appel téléphonique ?",
+     "code": null,
+     "choix": [
+      "<a href=\"tel:+22900000000\">",
+      "<a href=\"phone:+22900000000\">",
+      "<a call=\"+22900000000\">",
+      "<tel>+22900000000</tel>"
+     ],
+     "explication": "La bonne réponse est « <a href=\"tel:+22900000000\"> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a",
+     "preuve": "tel:"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut de <a> propose le téléchargement du fichier lié ?",
+     "code": null,
+     "choix": [
+      "download",
+      "save",
+      "get",
+      "attachment"
+     ],
+     "explication": "La bonne réponse est « download ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a",
+     "preuve": "download"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que désigne href=\"#contact\" ?",
+     "code": null,
+     "choix": [
+      "Un élément de la page dont l'id est « contact »",
+      "Un fichier nommé contact",
+      "Un site web nommé contact",
+      "Une adresse e-mail"
+     ],
+     "explication": "La bonne réponse est « Un élément de la page dont l'id est « contact » ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a",
+     "preuve": "fragment"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel attribut donne la largeur de l'image en pixels ?",
+     "code": "<img src=\"logo.png\" alt=\"Logo\" ______=\"200\">",
+     "choix": [
+      "width",
+      "size",
+      "length",
+      "pixels"
+     ],
+     "explication": "La bonne réponse est « width ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img",
+     "preuve": "width"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut charge l'image seulement quand elle approche de l'écran ?",
+     "code": null,
+     "choix": [
+      "loading=\"lazy\"",
+      "defer=\"true\"",
+      "async=\"image\"",
+      "preload=\"none\""
+     ],
+     "explication": "La bonne réponse est « loading=\"lazy\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img",
+     "preuve": "lazy"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise propose plusieurs sources d'image selon l'écran ?",
+     "code": null,
+     "choix": [
+      "<picture>",
+      "<multi-img>",
+      "<images>",
+      "<srcset-block>"
+     ],
+     "explication": "La bonne réponse est « <picture> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture",
+     "preuve": "picture"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles balises associent une image à sa légende ?",
+     "code": null,
+     "choix": [
+      "<figure> et <figcaption>",
+      "<img> et <caption>",
+      "<image> et <title>",
+      "<picture> et <legend>"
+     ],
+     "explication": "La bonne réponse est « <figure> et <figcaption> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure",
+     "preuve": "figcaption"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut de <a> définit où s'ouvre le lien ?",
+     "code": null,
+     "choix": [
+      "target",
+      "open",
+      "window",
+      "where"
+     ],
+     "explication": "La bonne réponse est « target ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a",
+     "preuve": "target"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'<img> décrit l'image pour les lecteurs d'écran ?",
+     "code": null,
+     "choix": [
+      "alt",
+      "title-text",
+      "desc",
+      "label"
+     ],
+     "explication": "La bonne réponse est « alt ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img",
+     "preuve": "alt"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise intègre une vidéo dans une page ?",
+     "code": null,
+     "choix": [
+      "<video>",
+      "<movie>",
+      "<media>",
+      "<play>"
+     ],
+     "explication": "La bonne réponse est « <video> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video",
+     "preuve": "video"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut affiche les commandes de lecture d'une <video> ?",
+     "code": null,
+     "choix": [
+      "controls",
+      "play",
+      "buttons",
+      "ui"
+     ],
+     "explication": "La bonne réponse est « controls ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video",
+     "preuve": "controls"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise intègre un fichier audio ?",
+     "code": null,
+     "choix": [
+      "<audio>",
+      "<sound>",
+      "<mp3>",
+      "<music>"
+     ],
+     "explication": "La bonne réponse est « <audio> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio",
+     "preuve": "audio"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise intègre une autre page web dans la page ?",
+     "code": null,
+     "choix": [
+      "<iframe>",
+      "<include>",
+      "<window>",
+      "<embed-page>"
+     ],
+     "explication": "La bonne réponse est « <iframe> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe",
+     "preuve": "iframe"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel format d'image est vectoriel ?",
+     "code": null,
+     "choix": [
+      "SVG",
+      "JPEG",
+      "PNG",
+      "GIF"
+     ],
+     "explication": "La bonne réponse est « SVG ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+     "preuve": "vector"
+    }
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a"
+  },
+  {
+   "titre": "Listes et tableaux",
+   "recit": "Lina range ses idées dans des listes puis présente ses scores dans un tableau.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée une liste a puces ?",
+     "code": null,
+     "choix": [
+      "<ul>",
+      "<ol>",
+      "<li>",
+      "<dl>"
+     ],
+     "explication": "<ul> est une liste non ordonnée ; <ol> est numérotée."
+    },
+    {
+     "type": "trou",
+     "enonce": "Complète l'élément de liste.",
+     "code": "<ul>\n  <______>Pommes</______>\n</ul>",
+     "choix": [
+      "li",
+      "item",
+      "ul",
+      "list"
+     ],
+     "explication": "Chaque élément est un <li>."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise définit une ligne d'un tableau ?",
+     "code": null,
+     "choix": [
+      "<tr>",
+      "<td>",
+      "<th>",
+      "<row>"
+     ],
+     "explication": "<tr> signifie table row."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée une cellule d'en-tête ?",
+     "code": null,
+     "choix": [
+      "<th>",
+      "<td>",
+      "<thead>",
+      "<head>"
+     ],
+     "explication": "<th> est une cellule d'en-tête, en gras et centrée par défaut."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée une liste numérotée ?",
+     "code": null,
+     "choix": [
+      "<ol>",
+      "<ul>",
+      "<nl>",
+      "<num>"
+     ],
+     "explication": "La bonne réponse est « <ol> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol",
+     "preuve": "ordered"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'<ol> démarre la numérotation à 5 ?",
+     "code": null,
+     "choix": [
+      "start=\"5\"",
+      "begin=\"5\"",
+      "from=\"5\"",
+      "first=\"5\""
+     ],
+     "explication": "La bonne réponse est « start=\"5\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol",
+     "preuve": "start"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée une liste de descriptions (termes et définitions) ?",
+     "code": null,
+     "choix": [
+      "<dl>",
+      "<ul-def>",
+      "<desc>",
+      "<terms>"
+     ],
+     "explication": "La bonne réponse est « <dl> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl",
+     "preuve": "description"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise désigne un terme dans une liste de descriptions ?",
+     "code": null,
+     "choix": [
+      "<dt>",
+      "<dd>",
+      "<term>",
+      "<dh>"
+     ],
+     "explication": "La bonne réponse est « <dt> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dt",
+     "preuve": "term"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise désigne la description d'un terme ?",
+     "code": null,
+     "choix": [
+      "<dd>",
+      "<dt>",
+      "<def>",
+      "<desc>"
+     ],
+     "explication": "La bonne réponse est « <dd> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dd",
+     "preuve": "description"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise donne un titre à un tableau ?",
+     "code": null,
+     "choix": [
+      "<caption>",
+      "<title>",
+      "<legend>",
+      "<header>"
+     ],
+     "explication": "La bonne réponse est « <caption> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/caption",
+     "preuve": "caption"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise regroupe les lignes d'en-tête d'un tableau ?",
+     "code": null,
+     "choix": [
+      "<thead>",
+      "<head-row>",
+      "<top>",
+      "<tophead>"
+     ],
+     "explication": "La bonne réponse est « <thead> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/thead",
+     "preuve": "header"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise regroupe les lignes du corps d'un tableau ?",
+     "code": null,
+     "choix": [
+      "<tbody>",
+      "<body-rows>",
+      "<tmain>",
+      "<tcontent>"
+     ],
+     "explication": "La bonne réponse est « <tbody> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tbody",
+     "preuve": "body"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut fait fusionner une cellule sur 2 colonnes ?",
+     "code": null,
+     "choix": [
+      "colspan=\"2\"",
+      "cols=\"2\"",
+      "merge=\"2\"",
+      "span-x=\"2\""
+     ],
+     "explication": "La bonne réponse est « colspan=\"2\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td",
+     "preuve": "colspan"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut fait fusionner une cellule sur 3 lignes ?",
+     "code": null,
+     "choix": [
+      "rowspan=\"3\"",
+      "rows=\"3\"",
+      "merge-y=\"3\"",
+      "vspan=\"3\""
+     ],
+     "explication": "La bonne réponse est « rowspan=\"3\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td",
+     "preuve": "rowspan"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente un élément de liste ?",
+     "code": null,
+     "choix": [
+      "<li>",
+      "<item>",
+      "<entry>",
+      "<row>"
+     ],
+     "explication": "La bonne réponse est « <li> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li",
+     "preuve": "list"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise place le pied d'un tableau (par exemple les totaux) ?",
+     "code": null,
+     "choix": [
+      "<tfoot>",
+      "<tend>",
+      "<foot>",
+      "<bottom>"
+     ],
+     "explication": "La bonne réponse est « <tfoot> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tfoot",
+     "preuve": "footer"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'un <th> précise s'il s'applique à une colonne ou à une ligne ?",
+     "code": null,
+     "choix": [
+      "scope",
+      "for",
+      "applies",
+      "target"
+     ],
+     "explication": "La bonne réponse est « scope ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th",
+     "preuve": "scope"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on placer une liste dans un <li> ?",
+     "code": null,
+     "choix": [
+      "Oui, pour créer une sous-liste",
+      "Non, jamais",
+      "Seulement avec <ol>",
+      "Seulement dans un tableau"
+     ],
+     "explication": "La bonne réponse est « Oui, pour créer une sous-liste ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul",
+     "preuve": "nested"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert la balise <colgroup> ?",
+     "code": null,
+     "choix": [
+      "À grouper des colonnes pour les styliser",
+      "À grouper des lignes",
+      "À trier le tableau",
+      "À fusionner les cellules"
+     ],
+     "explication": "La bonne réponse est « À grouper des colonnes pour les styliser ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/colgroup",
+     "preuve": "column"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle balise définit une cellule de données ?",
+     "code": "<tr>\n  <______>12</______>\n</tr>",
+     "choix": [
+      "td",
+      "th",
+      "tc",
+      "cell"
+     ],
+     "explication": "La bonne réponse est « td ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td",
+     "preuve": "data"
+    }
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table"
+  },
+  {
+   "titre": "Formulaires",
+   "recit": "Lina ajoute un formulaire d'inscription à son club. Chaque champ doit être clair et valide.",
+   "questions": [
+    {
+     "type": "trou",
+     "enonce": "Quel type de champ vérifie une adresse e-mail ?",
+     "code": "<input type=\"______\" name=\"email\">",
+     "choix": [
+      "email",
+      "mail",
+      "text-email",
+      "address"
+     ],
+     "explication": "type=\"email\" active la validation du format."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise associe une étiquette à un champ ?",
+     "code": null,
+     "choix": [
+      "<label>",
+      "<legend>",
+      "<caption>",
+      "<name>"
+     ],
+     "explication": "<label for=\"...\"> relie le texte au champ."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut empêche l'envoi si le champ est vide ?",
+     "code": null,
+     "choix": [
+      "required",
+      "mandatory",
+      "notempty",
+      "check"
+     ],
+     "explication": "required rend le champ obligatoire."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel code crée un bouton d'envoi ?",
+     "code": null,
+     "choix": [
+      "<button type=\"submit\">",
+      "<send>",
+      "<input type=\"go\">",
+      "<submit>"
+     ],
+     "explication": "Un bouton de type submit envoie le formulaire."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'un <form> indique l'adresse qui reçoit les données ?",
+     "code": null,
+     "choix": [
+      "action",
+      "target-url",
+      "send",
+      "to"
+     ],
+     "explication": "La bonne réponse est « action ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form",
+     "preuve": "action"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de method envoie les données dans le corps de la requête ?",
+     "code": null,
+     "choix": [
+      "post",
+      "body",
+      "push",
+      "send"
+     ],
+     "explication": "La bonne réponse est « post ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form",
+     "preuve": "post"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> masque les caractères saisis ?",
+     "code": null,
+     "choix": [
+      "password",
+      "hidden",
+      "secret",
+      "mask"
+     ],
+     "explication": "La bonne réponse est « password ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password",
+     "preuve": "password"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> propose des cases à cocher indépendantes ?",
+     "code": null,
+     "choix": [
+      "checkbox",
+      "radio",
+      "select",
+      "toggle"
+     ],
+     "explication": "La bonne réponse est « checkbox ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox",
+     "preuve": "checkbox"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> propose un choix unique parmi plusieurs (même nom) ?",
+     "code": null,
+     "choix": [
+      "radio",
+      "checkbox",
+      "single",
+      "choice"
+     ],
+     "explication": "La bonne réponse est « radio ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio",
+     "preuve": "radio"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut affiche un texte d'aide grisé dans un champ vide ?",
+     "code": null,
+     "choix": [
+      "placeholder",
+      "hint",
+      "helper",
+      "ghost"
+     ],
+     "explication": "La bonne réponse est « placeholder ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input",
+     "preuve": "placeholder"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée une liste déroulante ?",
+     "code": null,
+     "choix": [
+      "<select>",
+      "<dropdown>",
+      "<list-box>",
+      "<combo>"
+     ],
+     "explication": "La bonne réponse est « <select> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select",
+     "preuve": "select"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise définit un choix dans une liste déroulante ?",
+     "code": null,
+     "choix": [
+      "<option>",
+      "<item>",
+      "<choice>",
+      "<li>"
+     ],
+     "explication": "La bonne réponse est « <option> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option",
+     "preuve": "option"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise crée un champ de texte sur plusieurs lignes ?",
+     "code": null,
+     "choix": [
+      "<textarea>",
+      "<text-multi>",
+      "<input-multi>",
+      "<area>"
+     ],
+     "explication": "La bonne réponse est « <textarea> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea",
+     "preuve": "multi-line"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> permet de choisir un fichier ?",
+     "code": null,
+     "choix": [
+      "file",
+      "upload",
+      "document",
+      "attach"
+     ],
+     "explication": "La bonne réponse est « file ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file",
+     "preuve": "file"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut permet de préremplir un champ ?",
+     "code": null,
+     "choix": [
+      "value",
+      "default",
+      "prefill",
+      "content"
+     ],
+     "explication": "La bonne réponse est « value ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input",
+     "preuve": "value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert l'attribut name d'un champ ?",
+     "code": null,
+     "choix": [
+      "À nommer la donnée envoyée au serveur",
+      "À afficher une bulle d'aide",
+      "À définir le style",
+      "À trier les champs"
+     ],
+     "explication": "La bonne réponse est « À nommer la donnée envoyée au serveur ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input",
+     "preuve": "name"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise regroupe des champs liés dans un formulaire ?",
+     "code": null,
+     "choix": [
+      "<fieldset>",
+      "<group>",
+      "<section-form>",
+      "<cluster>"
+     ],
+     "explication": "La bonne réponse est « <fieldset> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset",
+     "preuve": "fieldset"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise donne un titre à un <fieldset> ?",
+     "code": null,
+     "choix": [
+      "<legend>",
+      "<caption>",
+      "<title>",
+      "<label>"
+     ],
+     "explication": "La bonne réponse est « <legend> ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend",
+     "preuve": "legend"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> propose un sélecteur de date ?",
+     "code": null,
+     "choix": [
+      "date",
+      "calendar",
+      "day",
+      "picker"
+     ],
+     "explication": "La bonne réponse est « date ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/date",
+     "preuve": "date"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut désactive un champ ?",
+     "code": null,
+     "choix": [
+      "disabled",
+      "off",
+      "inactive",
+      "locked"
+     ],
+     "explication": "La bonne réponse est « disabled ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input",
+     "preuve": "disabled"
+    }
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+  }
+ ]
+}

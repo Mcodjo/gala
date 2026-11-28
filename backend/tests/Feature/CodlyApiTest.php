@@ -5,7 +5,7 @@ namespace Tests\Feature;
 use App\Models\Niveau;
 use App\Models\Question;
 use App\Models\User;
-use Database\Seeders\ParcoursHtmlSeeder;
+use Database\Seeders\ParcoursJsonSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
 use Laravel\Sanctum\Sanctum;
@@ -18,8 +18,14 @@ class CodlyApiTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->seed(ParcoursHtmlSeeder::class);
+        $this->seed(ParcoursJsonSeeder::class);
         Carbon::setTestNow(Carbon::parse('2026-11-30 10:00:00'));
+    }
+
+    /** Niveau du parcours HTML (les autres parcours sont aussi charges). */
+    private function niv(int $ordre): Niveau
+    {
+        return Niveau::where('ordre', $ordre)->whereHas('parcours', fn ($q) => $q->where('slug', 'html'))->firstOrFail();
     }
 
     private function joueur(string $pseudo = 'lina'): User
@@ -66,7 +72,7 @@ class CodlyApiTest extends TestCase
     public function test_les_bonnes_reponses_ne_sont_jamais_envoyees(): void
     {
         $this->joueur();
-        $niveau = Niveau::where('ordre', 1)->first();
+        $niveau = $this->niv(1);
         $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
         $this->assertStringNotContainsString('bonne_reponse', $r->getContent());
         $this->assertCount(4, $r['questions'][0]['choix']);
@@ -75,8 +81,8 @@ class CodlyApiTest extends TestCase
     public function test_niveaux_verrouilles_puis_debloques(): void
     {
         $this->joueur();
-        $n1 = Niveau::where('ordre', 1)->first();
-        $n2 = Niveau::where('ordre', 2)->first();
+        $n1 = $this->niv(1);
+        $n2 = $this->niv(2);
         $this->postJson("/api/niveaux/{$n2->id}/sessions")->assertForbidden();
         $fin = $this->jouer($n1);
         $this->assertSame(3, $fin['resume']['etoiles']);
@@ -87,9 +93,10 @@ class CodlyApiTest extends TestCase
     public function test_etoiles_selon_le_pourcentage_les_indices_et_le_temps(): void
     {
         $this->joueur();
-        $n1 = Niveau::where('ordre', 1)->first(); // 4 questions
-        $this->assertSame(1, $this->jouer($n1, erreurs: 1)['resume']['etoiles']);   // 75 %
-        $this->assertSame(0, $this->jouer($n1, erreurs: 2)['resume']['etoiles']);   // 50 %
+        $n1 = $this->niv(1); // 5 questions tirees dans la banque
+        $this->assertSame(2, $this->jouer($n1, erreurs: 1)['resume']['etoiles']);   // 80 %
+        $this->assertSame(1, $this->jouer($n1, erreurs: 2)['resume']['etoiles']);   // 60 %
+        $this->assertSame(0, $this->jouer($n1, erreurs: 3)['resume']['etoiles']);   // 40 %
         $this->assertSame(2, $this->jouer($n1, ms: 15000)['resume']['etoiles']);    // 100 % mais lent
         $this->assertSame(1, $this->jouer($n1, indice: true)['resume']['etoiles']); // indice utilise
         // le meilleur resultat est conserve
@@ -99,7 +106,7 @@ class CodlyApiTest extends TestCase
     public function test_pas_de_retour_arriere_ni_question_hors_ordre(): void
     {
         $this->joueur();
-        $niveau = Niveau::where('ordre', 1)->first();
+        $niveau = $this->niv(1);
         $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
         $sid = $r['session_id'];
         $this->postJson("/api/sessions/$sid/reponses", ['question_id' => $r['questions'][1]['id'], 'choix_id' => 0, 'temps_ms' => 1000])->assertStatus(422);
@@ -110,7 +117,7 @@ class CodlyApiTest extends TestCase
     public function test_anti_triche_chrono_et_hors_temps(): void
     {
         $this->joueur();
-        $niveau = Niveau::where('ordre', 1)->first();
+        $niveau = $this->niv(1);
         $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
         $q = $r['questions'][0];
         $bonne = Question::find($q['id'])->bonne_reponse;
@@ -119,6 +126,7 @@ class CodlyApiTest extends TestCase
         Carbon::setTestNow(now()->addSeconds(19));
         $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $q['id'], 'choix_id' => $bonne, 'temps_ms' => 100])->assertOk();
         $this->assertTrue($rep['correcte']);
+        $this->assertStringStartsWith('https://', $rep['source']);
         $this->assertLessThan(120, $rep['points']); // quasi aucun bonus de vitesse
 
         // hors temps : 30 s ecoulees, la bonne reponse ne compte pas
@@ -132,7 +140,7 @@ class CodlyApiTest extends TestCase
     public function test_temps_ecoule_sans_reponse_compte_faux(): void
     {
         $this->joueur();
-        $niveau = Niveau::where('ordre', 1)->first();
+        $niveau = $this->niv(1);
         $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
         Carbon::setTestNow(now()->addSeconds(20));
         $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $r['questions'][0]['id'], 'choix_id' => null, 'temps_ms' => 20000])->assertOk();
@@ -142,10 +150,10 @@ class CodlyApiTest extends TestCase
     public function test_defi_final_vies_indice_et_badge(): void
     {
         $this->joueur();
-        $final = Niveau::where('is_final', true)->first();
+        $final = Niveau::where('is_final', true)->whereHas('parcours', fn ($q) => $q->where('slug', 'html'))->first();
         $this->postJson("/api/niveaux/{$final->id}/sessions")->assertForbidden();
 
-        foreach (Niveau::where('is_final', false)->get() as $n) {
+        foreach (Niveau::where('is_final', false)->whereHas('parcours', fn ($q) => $q->where('slug', 'html'))->get() as $n) {
             $this->jouer($n);
         }
         $fin = $this->jouer($final, erreurs: 2);
@@ -162,9 +170,9 @@ class CodlyApiTest extends TestCase
     public function test_classement_et_confidentialite_email(): void
     {
         $a = $this->joueur('amina');
-        $this->jouer(Niveau::where('ordre', 1)->first());
+        $this->jouer($this->niv(1));
         $b = $this->joueur('sika');
-        $this->jouer(Niveau::where('ordre', 1)->first(), erreurs: 2);
+        $this->jouer($this->niv(1), erreurs: 2);
 
         $r = $this->getJson('/api/classement?periode=semaine')->assertOk();
         $this->assertSame('amina', $r['classement'][0]['pseudo']);
@@ -179,7 +187,7 @@ class CodlyApiTest extends TestCase
     public function test_export_et_suppression_du_compte(): void
     {
         $u = $this->joueur();
-        $this->jouer(Niveau::where('ordre', 1)->first());
+        $this->jouer($this->niv(1));
         $this->getJson('/api/joueurs/me/export')->assertOk()->assertJsonPath('pseudo', 'lina');
         $this->getJson('/api/joueurs/999/progression')->assertForbidden();
         $this->deleteJson('/api/joueurs/me')->assertOk();

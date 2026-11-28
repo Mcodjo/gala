@@ -42,6 +42,7 @@ return new class extends Migration
             $table->string('difficulte')->default('facile'); // facile | moyen | difficile
             $table->string('categorie')->nullable();
             $table->text('explication')->nullable();
+            $table->string('source', 300)->nullable(); // page de documentation officielle
             $table->timestamps();
         });
 

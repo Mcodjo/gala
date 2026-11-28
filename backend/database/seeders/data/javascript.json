@@ -54,8 +54,233 @@
       "0"
      ],
      "explication": "null est l'absence de valeur assignée volontairement."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur renvoie le type d'une valeur ?",
+     "code": null,
+     "choix": [
+      "typeof",
+      "kindof",
+      "typename",
+      "whatis"
+     ],
+     "explication": "La bonne réponse est « typeof ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof",
+     "preuve": "typeof"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie typeof 42 ?",
+     "code": null,
+     "choix": [
+      "\"number\"",
+      "\"integer\"",
+      "\"int\"",
+      "\"numeric\""
+     ],
+     "explication": "La bonne réponse est « \"number\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof",
+     "preuve": "number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie typeof [] ?",
+     "code": null,
+     "choix": [
+      "\"object\"",
+      "\"array\"",
+      "\"list\"",
+      "\"tableau\""
+     ],
+     "explication": "La bonne réponse est « \"object\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof",
+     "preuve": "object"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie typeof undefined ?",
+     "code": null,
+     "choix": [
+      "\"undefined\"",
+      "\"null\"",
+      "\"void\"",
+      "\"empty\""
+     ],
+     "explication": "La bonne réponse est « \"undefined\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof",
+     "preuve": "undefined"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel littéral crée une chaîne avec interpolation de variables ?",
+     "code": null,
+     "choix": [
+      "`Salut ${nom}`",
+      "\"Salut ${nom}\"",
+      "'Salut #{nom}'",
+      "(Salut {nom})"
+     ],
+     "explication": "La bonne réponse est « `Salut ${nom}` ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals",
+     "preuve": "template literal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie '5' + 3 ?",
+     "code": null,
+     "choix": [
+      "\"53\"",
+      "8",
+      "\"8\"",
+      "NaN"
+     ],
+     "explication": "La bonne réponse est « \"53\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition",
+     "preuve": "string"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie '5' - 3 ?",
+     "code": null,
+     "choix": [
+      "2",
+      "\"53\"",
+      "\"2\"",
+      "NaN"
+     ],
+     "explication": "La bonne réponse est « 2 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Subtraction",
+     "preuve": "number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 0.1 + 0.2 ?",
+     "code": null,
+     "choix": [
+      "0.30000000000000004",
+      "0.3",
+      "0.2",
+      "0.31"
+     ],
+     "explication": "La bonne réponse est « 0.30000000000000004 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number",
+     "preuve": "floating"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur est considérée comme fausse (falsy) ?",
+     "code": null,
+     "choix": [
+      "0",
+      "\"0\"",
+      "[]",
+      "{}"
+     ],
+     "explication": "La bonne réponse est « 0 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Falsy",
+     "preuve": "falsy"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Laquelle de ces valeurs est truthy ?",
+     "code": null,
+     "choix": [
+      "\"false\" (chaîne non vide)",
+      "0",
+      "null",
+      "\"\" (chaîne vide)"
+     ],
+     "explication": "La bonne réponse est « \"false\" (chaîne non vide) ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Truthy",
+     "preuve": "truthy"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie Number('abc') ?",
+     "code": null,
+     "choix": [
+      "NaN",
+      "0",
+      "null",
+      "undefined"
+     ],
+     "explication": "La bonne réponse est « NaN ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN",
+     "preuve": "NaN"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction convertit une chaîne en entier ?",
+     "code": null,
+     "choix": [
+      "parseInt()",
+      "toInteger()",
+      "int()",
+      "Number.cast()"
+     ],
+     "explication": "La bonne réponse est « parseInt() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt",
+     "preuve": "parseInt"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode transforme un nombre en chaîne ?",
+     "code": null,
+     "choix": [
+      "toString()",
+      "String.parse()",
+      "stringify-number()",
+      "text()"
+     ],
+     "explication": "La bonne réponse est « toString() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString",
+     "preuve": "toString"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé crée une constante ?",
+     "code": "______ PI = 3.14159;",
+     "choix": [
+      "const",
+      "final",
+      "static",
+      "fixed"
+     ],
+     "explication": "La bonne réponse est « const ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+     "preuve": "const"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il si on réaffecte une variable const ?",
+     "code": null,
+     "choix": [
+      "Une TypeError est levée",
+      "La valeur change",
+      "Elle devient undefined",
+      "Rien, silencieusement"
+     ],
+     "explication": "La bonne réponse est « Une TypeError est levée ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+     "preuve": "TypeError"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type primitif représente de très grands entiers ?",
+     "code": null,
+     "choix": [
+      "BigInt",
+      "Long",
+      "Int64",
+      "Huge"
+     ],
+     "explication": "La bonne réponse est « BigInt ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt",
+     "preuve": "BigInt"
     }
-   ]
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
   },
   {
    "titre": "Opérateurs et conditions",
@@ -108,8 +333,233 @@
       "3.33"
      ],
      "explication": "% donne le reste de la division."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 5 == '5' ?",
+     "code": null,
+     "choix": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+     ],
+     "explication": "La bonne réponse est « true ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Equality",
+     "preuve": "equal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur est le OU logique ?",
+     "code": null,
+     "choix": [
+      "||",
+      "&&",
+      "|-",
+      "or"
+     ],
+     "explication": "La bonne réponse est « || ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_OR",
+     "preuve": "OR"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait l'opérateur ! ?",
+     "code": null,
+     "choix": [
+      "Inverse une valeur booléenne",
+      "Multiplie",
+      "Compare",
+      "Concatène"
+     ],
+     "explication": "La bonne réponse est « Inverse une valeur booléenne ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_NOT",
+     "preuve": "NOT"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie null ?? 'défaut' ?",
+     "code": null,
+     "choix": [
+      "\"défaut\"",
+      "null",
+      "undefined",
+      "false"
+     ],
+     "explication": "La bonne réponse est « \"défaut\" ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing",
+     "preuve": "nullish"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait ?. dans user?.nom ?",
+     "code": null,
+     "choix": [
+      "Évite une erreur si user est null ou undefined",
+      "Teste l'égalité",
+      "Renomme la propriété",
+      "Affecte une valeur"
+     ],
+     "explication": "La bonne réponse est « Évite une erreur si user est null ou undefined ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining",
+     "preuve": "optional"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle écriture du ternaire est correcte ?",
+     "code": null,
+     "choix": [
+      "condition ? a : b",
+      "condition ? a, b",
+      "if condition a else b",
+      "condition => a : b"
+     ],
+     "explication": "La bonne réponse est « condition ? a : b ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator",
+     "preuve": "conditional"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle structure choisit un cas parmi plusieurs valeurs précises ?",
+     "code": null,
+     "choix": [
+      "switch",
+      "for",
+      "while",
+      "try"
+     ],
+     "explication": "La bonne réponse est « switch ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch",
+     "preuve": "switch"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle instruction quitte un case de switch ?",
+     "code": null,
+     "choix": [
+      "break",
+      "stop",
+      "exit",
+      "end"
+     ],
+     "explication": "La bonne réponse est « break ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/break",
+     "preuve": "break"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait x += 5 ?",
+     "code": null,
+     "choix": [
+      "Ajoute 5 à x",
+      "Affecte 5 à x",
+      "Compare x à 5",
+      "Multiplie x par 5"
+     ],
+     "explication": "La bonne réponse est « Ajoute 5 à x ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition_assignment",
+     "preuve": "addition"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 2 ** 3 ?",
+     "code": null,
+     "choix": [
+      "8",
+      "6",
+      "5",
+      "9"
+     ],
+     "explication": "La bonne réponse est « 8 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation",
+     "preuve": "exponentiation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 7 / 2 ?",
+     "code": null,
+     "choix": [
+      "3.5",
+      "3",
+      "4",
+      "2"
+     ],
+     "explication": "La bonne réponse est « 3.5 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Division",
+     "preuve": "division"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie Math.round(2.5) ?",
+     "code": null,
+     "choix": [
+      "3",
+      "2",
+      "2.5",
+      "4"
+     ],
+     "explication": "La bonne réponse est « 3 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/round",
+     "preuve": "round"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie Math.floor(2.9) ?",
+     "code": null,
+     "choix": [
+      "2",
+      "3",
+      "2.9",
+      "1"
+     ],
+     "explication": "La bonne réponse est « 2 ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/floor",
+     "preuve": "floor"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé teste une autre condition quand la première est fausse ?",
+     "code": "if (n > 0) {\n} ______ if (n < 0) {\n}",
+     "choix": [
+      "else",
+      "elif",
+      "elseif",
+      "otherwise"
+     ],
+     "explication": "La bonne réponse est « else ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else",
+     "preuve": "else"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur signifie « différent en valeur et en type » ?",
+     "code": null,
+     "choix": [
+      "!==",
+      "!=",
+      "<>",
+      "=!="
+     ],
+     "explication": "La bonne réponse est « !== ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_inequality",
+     "preuve": "strict"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie !!'texte' ?",
+     "code": null,
+     "choix": [
+      "true",
+      "false",
+      "'texte'",
+      "undefined"
+     ],
+     "explication": "La bonne réponse est « true ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Truthy",
+     "preuve": "truthy"
     }
-   ]
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators"
   },
   {
    "titre": "Fonctions",
@@ -162,8 +612,233 @@
       "Nulle part"
      ],
      "explication": "let est limité au bloc."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie une fonction fléchée à expression unique, sans accolades ?",
+     "code": null,
+     "choix": [
+      "La valeur de l'expression",
+      "undefined",
+      "Une promesse",
+      "Rien"
+     ],
+     "explication": "La bonne réponse est « La valeur de l'expression ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions",
+     "preuve": "arrow"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment donne-t-on une valeur par défaut à un paramètre ?",
+     "code": null,
+     "choix": [
+      "function f(a = 1) {}",
+      "function f(a: 1) {}",
+      "function f(a ?? 1) {}",
+      "function f(default a) {}"
+     ],
+     "explication": "La bonne réponse est « function f(a = 1) {} ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters",
+     "preuve": "default"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait ...args dans function f(...args) ?",
+     "code": null,
+     "choix": [
+      "Rassemble les arguments dans un tableau",
+      "Étale un objet",
+      "Copie la fonction",
+      "Rend les arguments optionnels"
+     ],
+     "explication": "La bonne réponse est « Rassemble les arguments dans un tableau ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters",
+     "preuve": "rest"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait [...a, ...b] ?",
+     "code": null,
+     "choix": [
+      "Fusionne deux tableaux",
+      "Compare deux tableaux",
+      "Supprime les doublons",
+      "Trie les tableaux"
+     ],
+     "explication": "La bonne réponse est « Fusionne deux tableaux ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax",
+     "preuve": "spread"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'une fonction de rappel (callback) ?",
+     "code": null,
+     "choix": [
+      "Une fonction passée en argument à une autre fonction",
+      "Une fonction qui s'appelle elle-même",
+      "Une fonction sans nom",
+      "Une fonction globale"
+     ],
+     "explication": "La bonne réponse est « Une fonction passée en argument à une autre fonction ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Callback_function",
+     "preuve": "callback"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie « hoisting » ?",
+     "code": null,
+     "choix": [
+      "Les déclarations sont remontées en haut de leur portée",
+      "Les variables sont supprimées",
+      "Le code est compilé",
+      "Les fonctions deviennent asynchrones"
+     ],
+     "explication": "La bonne réponse est « Les déclarations sont remontées en haut de leur portée ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/Hoisting",
+     "preuve": "hoisting"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé crée une fonction asynchrone ?",
+     "code": null,
+     "choix": [
+      "async",
+      "await-fn",
+      "promise",
+      "defer"
+     ],
+     "explication": "La bonne réponse est « async ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+     "preuve": "async"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait await ?",
+     "code": null,
+     "choix": [
+      "Attend la résolution d'une promesse",
+      "Arrête le programme",
+      "Crée une promesse",
+      "Annule une requête"
+     ],
+     "explication": "La bonne réponse est « Attend la résolution d'une promesse ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await",
+     "preuve": "await"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie une fonction async ?",
+     "code": null,
+     "choix": [
+      "Une promesse (Promise)",
+      "Un tableau",
+      "undefined",
+      "Un callback"
+     ],
+     "explication": "La bonne réponse est « Une promesse (Promise) ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+     "preuve": "promise"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction exécute du code après un délai ?",
+     "code": null,
+     "choix": [
+      "setTimeout()",
+      "delay()",
+      "wait()",
+      "sleep()"
+     ],
+     "explication": "La bonne réponse est « setTimeout() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout",
+     "preuve": "setTimeout"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction exécute du code à intervalles réguliers ?",
+     "code": null,
+     "choix": [
+      "setInterval()",
+      "setRepeat()",
+      "every()",
+      "loop()"
+     ],
+     "explication": "La bonne réponse est « setInterval() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval",
+     "preuve": "setInterval"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait return sans valeur ?",
+     "code": null,
+     "choix": [
+      "Quitte la fonction et renvoie undefined",
+      "Renvoie null",
+      "Renvoie 0",
+      "Génère une erreur"
+     ],
+     "explication": "La bonne réponse est « Quitte la fonction et renvoie undefined ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return",
+     "preuve": "return"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'une closure ?",
+     "code": null,
+     "choix": [
+      "Une fonction qui garde l'accès aux variables de sa portée d'origine",
+      "Une fonction fermée au public",
+      "Une fonction sans argument",
+      "Une boucle finie"
+     ],
+     "explication": "La bonne réponse est « Une fonction qui garde l'accès aux variables de sa portée d'origine ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+     "preuve": "closure"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie IIFE ?",
+     "code": null,
+     "choix": [
+      "Une fonction invoquée immédiatement",
+      "Une fonction importée",
+      "Une fonction itérative",
+      "Une fonction interne"
+     ],
+     "explication": "La bonne réponse est « Une fonction invoquée immédiatement ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Glossary/IIFE",
+     "preuve": "IIFE"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que contient this dans une méthode d'objet appelée normalement ?",
+     "code": null,
+     "choix": [
+      "L'objet auquel appartient la méthode",
+      "Toujours window",
+      "Toujours undefined",
+      "Le fichier courant"
+     ],
+     "explication": "La bonne réponse est « L'objet auquel appartient la méthode ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this",
+     "preuve": "this"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle méthode appelle une fonction avec un this précis ?",
+     "code": "saluer.______(utilisateur);",
+     "choix": [
+      "call",
+      "use",
+      "run",
+      "with"
+     ],
+     "explication": "La bonne réponse est « call ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call",
+     "preuve": "call"
     }
-   ]
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
   },
   {
    "titre": "Tableaux et boucles",
@@ -216,8 +891,233 @@
       "reduce()"
      ],
      "explication": "map renvoie un tableau transformé."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode retire le dernier élément d'un tableau ?",
+     "code": null,
+     "choix": [
+      "pop()",
+      "shift()",
+      "remove()",
+      "slice()"
+     ],
+     "explication": "La bonne réponse est « pop() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop",
+     "preuve": "pop"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode retire le premier élément ?",
+     "code": null,
+     "choix": [
+      "shift()",
+      "pop()",
+      "unshift()",
+      "first()"
+     ],
+     "explication": "La bonne réponse est « shift() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift",
+     "preuve": "shift"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode ajoute un élément au début ?",
+     "code": null,
+     "choix": [
+      "unshift()",
+      "push()",
+      "prepend()",
+      "insertFirst()"
+     ],
+     "explication": "La bonne réponse est « unshift() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift",
+     "preuve": "unshift"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode garde les éléments qui passent un test ?",
+     "code": null,
+     "choix": [
+      "filter()",
+      "find()",
+      "map()",
+      "some()"
+     ],
+     "explication": "La bonne réponse est « filter() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter",
+     "preuve": "filter"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode renvoie le premier élément qui passe un test ?",
+     "code": null,
+     "choix": [
+      "find()",
+      "filter()",
+      "first()",
+      "search()"
+     ],
+     "explication": "La bonne réponse est « find() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find",
+     "preuve": "find"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode teste si un tableau contient une valeur ?",
+     "code": null,
+     "choix": [
+      "includes()",
+      "has()",
+      "contains()",
+      "exists()"
+     ],
+     "explication": "La bonne réponse est « includes() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes",
+     "preuve": "includes"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode réduit un tableau à une seule valeur ?",
+     "code": null,
+     "choix": [
+      "reduce()",
+      "collapse()",
+      "merge()",
+      "fold()"
+     ],
+     "explication": "La bonne réponse est « reduce() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce",
+     "preuve": "reduce"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode trie un tableau sur place ?",
+     "code": null,
+     "choix": [
+      "sort()",
+      "order()",
+      "arrange()",
+      "rank()"
+     ],
+     "explication": "La bonne réponse est « sort() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort",
+     "preuve": "sort"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode assemble les éléments en une chaîne ?",
+     "code": null,
+     "choix": [
+      "join()",
+      "implode()",
+      "glue()",
+      "string()"
+     ],
+     "explication": "La bonne réponse est « join() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join",
+     "preuve": "join"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle boucle parcourt les valeurs d'un tableau ?",
+     "code": null,
+     "choix": [
+      "for...of",
+      "for...in",
+      "for each in",
+      "loop through"
+     ],
+     "explication": "La bonne réponse est « for...of ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of",
+     "preuve": "for...of"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle boucle parcourt les clés d'un objet ?",
+     "code": null,
+     "choix": [
+      "for...in",
+      "for...of",
+      "while in",
+      "each in"
+     ],
+     "explication": "La bonne réponse est « for...in ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in",
+     "preuve": "for...in"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle instruction passe à l'itération suivante ?",
+     "code": null,
+     "choix": [
+      "continue",
+      "next",
+      "skip",
+      "pass"
+     ],
+     "explication": "La bonne réponse est « continue ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/continue",
+     "preuve": "continue"
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle boucle s'exécute au moins une fois ?",
+     "code": "______ {\n  n++;\n} while (n < 3);",
+     "choix": [
+      "do",
+      "loop",
+      "repeat",
+      "once"
+     ],
+     "explication": "La bonne réponse est « do ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while",
+     "preuve": "do"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode extrait une portion de tableau sans le modifier ?",
+     "code": null,
+     "choix": [
+      "slice()",
+      "splice()",
+      "cut()",
+      "extract()"
+     ],
+     "explication": "La bonne réponse est « slice() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice",
+     "preuve": "slice"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode crée un tableau à partir d'un itérable ?",
+     "code": null,
+     "choix": [
+      "Array.from()",
+      "Array.make()",
+      "Array.parse()",
+      "new List()"
+     ],
+     "explication": "La bonne réponse est « Array.from() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from",
+     "preuve": "from"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie [1, 2, 3].map(x => x * 2) ?",
+     "code": null,
+     "choix": [
+      "[2, 4, 6]",
+      "[1, 2, 3]",
+      "6",
+      "[1, 4, 9]"
+     ],
+     "explication": "La bonne réponse est « [2, 4, 6] ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
+     "preuve": "map"
     }
-   ]
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections"
   },
   {
    "titre": "DOM et événements",
@@ -270,8 +1170,233 @@
       "Recharge la page"
      ],
      "explication": "Il annule le comportement par défaut, comme l'envoi d'un formulaire."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode crée un nouvel élément HTML ?",
+     "code": null,
+     "choix": [
+      "document.createElement()",
+      "document.newTag()",
+      "document.make()",
+      "document.build()"
+     ],
+     "explication": "La bonne réponse est « document.createElement() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement",
+     "preuve": "createElement"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode ajoute un élément enfant ?",
+     "code": null,
+     "choix": [
+      "appendChild()",
+      "pushChild()",
+      "addChild()",
+      "insertInside()"
+     ],
+     "explication": "La bonne réponse est « appendChild() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild",
+     "preuve": "appendChild"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode retire un élément du DOM ?",
+     "code": null,
+     "choix": [
+      "remove()",
+      "delete()",
+      "destroy()",
+      "erase()"
+     ],
+     "explication": "La bonne réponse est « remove() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Element/remove",
+     "preuve": "remove"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode sélectionne tous les éléments correspondant à un sélecteur ?",
+     "code": null,
+     "choix": [
+      "querySelectorAll()",
+      "getAll()",
+      "selectAll()",
+      "findAll()"
+     ],
+     "explication": "La bonne réponse est « querySelectorAll() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll",
+     "preuve": "querySelectorAll"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété donne accès aux classes CSS d'un élément ?",
+     "code": null,
+     "choix": [
+      "classList",
+      "classes",
+      "cssClass",
+      "classNames"
+     ],
+     "explication": "La bonne réponse est « classList ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Element/classList",
+     "preuve": "classList"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode ajoute une classe CSS à un élément ?",
+     "code": null,
+     "choix": [
+      "classList.add()",
+      "addClass()",
+      "classList.push()",
+      "setClass()"
+     ],
+     "explication": "La bonne réponse est « classList.add() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/DOMTokenList/add",
+     "preuve": "add"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode lit la valeur d'un attribut ?",
+     "code": null,
+     "choix": [
+      "getAttribute()",
+      "attr()",
+      "readAttribute()",
+      "fetchAttribute()"
+     ],
+     "explication": "La bonne réponse est « getAttribute() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute",
+     "preuve": "getAttribute"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété donne la valeur d'un champ de formulaire ?",
+     "code": null,
+     "choix": [
+      "value",
+      "content",
+      "text",
+      "data"
+     ],
+     "explication": "La bonne réponse est « value ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/value",
+     "preuve": "value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel événement se produit quand le DOM est chargé ?",
+     "code": null,
+     "choix": [
+      "DOMContentLoaded",
+      "ready",
+      "domReady",
+      "pageLoaded"
+     ],
+     "explication": "La bonne réponse est « DOMContentLoaded ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event",
+     "preuve": "DOMContentLoaded"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel événement se produit à l'envoi d'un formulaire ?",
+     "code": null,
+     "choix": [
+      "submit",
+      "send",
+      "post",
+      "validate"
+     ],
+     "explication": "La bonne réponse est « submit ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event",
+     "preuve": "submit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel événement se déclenche quand une touche est relâchée ?",
+     "code": null,
+     "choix": [
+      "keyup",
+      "keyend",
+      "keyrelease",
+      "typed"
+     ],
+     "explication": "La bonne réponse est « keyup ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Element/keyup_event",
+     "preuve": "keyup"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété de l'événement donne l'élément visé ?",
+     "code": null,
+     "choix": [
+      "event.target",
+      "event.source",
+      "event.item",
+      "event.node"
+     ],
+     "explication": "La bonne réponse est « event.target ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Event/target",
+     "preuve": "target"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait localStorage.setItem('a', '1') ?",
+     "code": null,
+     "choix": [
+      "Stocke une donnée dans le navigateur",
+      "Envoie une requête",
+      "Supprime un cookie",
+      "Écrit dans un fichier"
+     ],
+     "explication": "La bonne réponse est « Stocke une donnée dans le navigateur ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+     "preuve": "localStorage"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction envoie une requête HTTP moderne ?",
+     "code": null,
+     "choix": [
+      "fetch()",
+      "ajax()",
+      "request()",
+      "httpGet()"
+     ],
+     "explication": "La bonne réponse est « fetch() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch",
+     "preuve": "fetch"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait JSON.parse() ?",
+     "code": null,
+     "choix": [
+      "Convertit du texte JSON en objet",
+      "Convertit un objet en texte",
+      "Valide du HTML",
+      "Chiffre un objet"
+     ],
+     "explication": "La bonne réponse est « Convertit du texte JSON en objet ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse",
+     "preuve": "parse"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode convertit un objet en texte JSON ?",
+     "code": null,
+     "choix": [
+      "JSON.stringify()",
+      "JSON.encode()",
+      "JSON.text()",
+      "JSON.dump()"
+     ],
+     "explication": "La bonne réponse est « JSON.stringify() ».",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify",
+     "preuve": "stringify"
     }
-   ]
+   ],
+   "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
   }
  ]
 }

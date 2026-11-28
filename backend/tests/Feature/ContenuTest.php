@@ -24,18 +24,26 @@ class ContenuTest extends TestCase
             $this->assertCount(6, $p->niveaux, "{$p->slug}: 5 niveaux + defi final");
             $this->assertTrue($p->niveaux->last()->is_final, $p->slug);
             foreach ($p->niveaux->where('is_final', false) as $n) {
-                $this->assertGreaterThanOrEqual(4, $n->questions->count(), "{$p->slug}/{$n->titre}");
+                $this->assertGreaterThanOrEqual(19, $n->questions->count(), "{$p->slug}/{$n->titre}");
                 foreach ($n->questions as $q) {
                     $this->assertCount(4, $q->choix);
                     $this->assertCount(4, array_unique($q->choix), "{$p->slug}: choix en double dans « {$q->enonce} »");
                     $this->assertContains($q->bonne_reponse, [0, 1, 2, 3]);
                     $this->assertNotEmpty($q->explication);
+                    $this->assertStringStartsWith('https://', (string) $q->source, "{$p->slug}: question sans source officielle : {$q->enonce}");
                     if ($q->type === 'trou') {
                         $this->assertStringContainsString('______', $q->code, "{$p->slug}: trou sans zone a remplir");
                     }
                 }
             }
         }
+    }
+
+    public function test_au_moins_500_questions_au_total(): void
+    {
+        $this->seed(DatabaseSeeder::class);
+        $this->assertGreaterThanOrEqual(500, Question::count());
+        $this->assertSame(6, Parcours::count());
     }
 
     public function test_le_defi_final_d_un_parcours_n_utilise_que_ses_questions(): void

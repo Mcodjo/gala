@@ -9,7 +9,7 @@ use Illuminate\Database\Seeder;
 
 /**
  * Charge les parcours decrits dans database/seeders/data/*.json.
- * Format : {slug, nom, ordre, niveaux: [{titre, recit, questions: [{type, enonce, code, choix[4], explication}]}]}.
+ * Format : {slug, nom, ordre, niveaux: [{titre, recit, questions: [{type, enonce, code, choix[4], explication, source}]}]}.
  * La bonne reponse est toujours le premier choix : l'ordre est melange par le serveur a chaque partie.
  */
 class ParcoursJsonSeeder extends Seeder
@@ -30,7 +30,7 @@ class ParcoursJsonSeeder extends Seeder
                     Question::create([
                         'niveau_id' => $niveau->id, 'type' => $q['type'], 'enonce' => $q['enonce'], 'code' => $q['code'],
                         'choix' => $q['choix'], 'bonne_reponse' => 0, 'difficulte' => 'moyen',
-                        'categorie' => $n['titre'], 'explication' => $q['explication'],
+                        'categorie' => $n['titre'], 'explication' => $q['explication'], 'source' => $q['source'] ?? $n['source'] ?? null,
                     ]);
                 }
             }

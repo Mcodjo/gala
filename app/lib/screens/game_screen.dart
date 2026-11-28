@@ -208,6 +208,10 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                 Text(retour!['correcte'] == true ? '+${retour!['points']} pts' : (retour!['hors_temps'] == true ? 'Temps écoulé' : '0 pt · mauvaise réponse'), style: ts(12, color: C.violet, spacing: 1)),
                 const SizedBox(height: 6),
                 Text((retour!['explication'] as String?) ?? '', style: ts(14, w: FontWeight.w600)),
+                if (retour!['source'] != null) ...[
+                  const SizedBox(height: 8),
+                  SelectableText('Source : ${retour!['source']}', style: ts(10.5, w: FontWeight.w600, color: C.muted)),
+                ],
               ]),
             ),
             const SizedBox(height: 18),

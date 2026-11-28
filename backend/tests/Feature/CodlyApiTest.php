@@ -208,6 +208,64 @@ class CodlyApiTest extends TestCase
         $this->postJson("/api/niveaux/{$js1->id}/sessions")->assertForbidden();
     }
 
+    public function test_profil_modifiable_pseudo_et_avatar(): void
+    {
+        $r = $this->postJson('/api/register', ['pseudo' => 'kofi_dev', 'email' => 'k@test.dev', 'password' => 'motdepasse1'])->assertCreated();
+        $this->assertSame('sky', $r['joueur']['avatar']);
+        $this->postJson('/api/register', ['pseudo' => 'amina', 'email' => 'a@test.dev', 'password' => 'motdepasse1'])->assertCreated();
+        Sanctum::actingAs(User::where('pseudo', 'kofi_dev')->first());
+
+        $this->patchJson('/api/joueurs/me', ['avatar' => 'coral', 'pseudo' => 'Kofi.Dev'])->assertOk()
+            ->assertJsonPath('joueur.avatar', 'coral')->assertJsonPath('joueur.pseudo', 'Kofi.Dev');
+        $this->patchJson('/api/joueurs/me', ['avatar' => 'rose-fluo'])->assertStatus(422);
+        $this->patchJson('/api/joueurs/me', ['pseudo' => 'amina'])->assertStatus(422);   // deja pris
+        $this->patchJson('/api/joueurs/me', ['pseudo' => 'ab'])->assertStatus(422);      // trop court
+        $this->patchJson('/api/joueurs/me', ['pseudo' => 'Kofi.Dev'])->assertOk();       // garder son propre pseudo est permis
+        $this->getJson('/api/joueurs/me/progression')->assertJsonPath('joueur.avatar', 'coral');
+    }
+
+    public function test_parcours_expose_les_etoiles_pour_l_accueil(): void
+    {
+        $this->joueur();
+        $this->jouer($this->niv(1)); // 3 etoiles
+        $r = $this->getJson('/api/parcours')->assertOk();
+        $html = collect($r['parcours'])->firstWhere('slug', 'html');
+        $this->assertSame(3, $html['etoiles']);
+        $this->assertSame(15, $html['etoiles_max']);
+        $this->assertSame(1, $html['niveaux_reussis']);
+        $this->assertSame(5, $html['niveaux_total']);
+        $this->assertSame(3, $r['etoiles']);
+        $this->assertSame(90, $r['etoiles_max']); // 6 langages x 5 niveaux x 3 etoiles
+    }
+
+    public function test_resultat_du_defi_final_donne_vies_et_rang(): void
+    {
+        $this->joueur();
+        $html = fn ($q) => $q->where('slug', 'html');
+        foreach (Niveau::where('is_final', false)->whereHas('parcours', $html)->get() as $n) {
+            $this->jouer($n);
+        }
+        $final = Niveau::where('is_final', true)->whereHas('parcours', $html)->first();
+        $fin = $this->jouer($final, erreurs: 1)['resume'];
+        $this->assertSame(2, $fin['vies']);
+        $this->assertSame(1, $fin['rang_semaine']);
+        $depart = $this->postJson("/api/niveaux/{$final->id}/sessions")->assertCreated();
+        $this->assertSame('HTML', $depart['niveau']['parcours']);
+        $this->assertSame('html', $depart['niveau']['parcours_slug']);
+    }
+
+    public function test_classement_avatar_et_filtre_par_langage(): void
+    {
+        $u = $this->joueur('amina');
+        $u->update(['avatar' => 'lime']);
+        $this->jouer($this->niv(1));
+        $r = $this->getJson('/api/classement?periode=semaine&parcours=html')->assertOk();
+        $this->assertSame('lime', $r['classement'][0]['avatar']);
+        $this->assertSame('html', $r['parcours']);
+        $this->getJson('/api/classement?periode=semaine&parcours=css')->assertOk()->assertJsonCount(0, 'classement');
+        $this->getJson('/api/classement?parcours=cobol')->assertNotFound();
+    }
+
     public function test_classement_et_confidentialite_email(): void
     {
         $a = $this->joueur('amina');

@@ -16,8 +16,6 @@ class HomeShell extends ConsumerStatefulWidget {
 }
 
 class _HomeShellState extends ConsumerState<HomeShell> {
-  int index = 0;
-
   @override
   void initState() {
     super.initState();
@@ -40,7 +38,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
       final nouveaux = slugs.where((s) => !vus.contains(s)).map((s) => noms[s]!).toList();
       if (nouveaux.isNotEmpty) {
         final voir = await montrerDuNouveau(context, nouveaux);
-        if (voir && mounted) setState(() => index = 0);
+        if (voir && mounted) ref.read(ongletProvider.notifier).state = 0;
       }
     } catch (_) {
       // Pas de reseau : on ne bloque pas l'accueil.
@@ -49,7 +47,9 @@ class _HomeShellState extends ConsumerState<HomeShell> {
 
   @override
   Widget build(BuildContext context) {
-    const pages = [ParcoursListScreen(), ParcoursScreen(slug: 'html'), ClassementScreen(), ProfilScreen()];
+    final index = ref.watch(ongletProvider);
+    final parcoursActif = ref.watch(parcoursActifProvider);
+    final pages = [const ParcoursListScreen(), ParcoursScreen(key: ValueKey(parcoursActif), slug: parcoursActif), const ClassementScreen(), const ProfilScreen()];
     return Scaffold(
       body: SafeArea(child: pages[index]),
       bottomNavigationBar: Container(
@@ -58,7 +58,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
           backgroundColor: C.white,
           indicatorColor: C.sky,
           selectedIndex: index,
-          onDestinationSelected: (i) => setState(() => index = i),
+          onDestinationSelected: (i) => ref.read(ongletProvider.notifier).state = i,
           destinations: const [
             NavigationDestination(icon: Icon(Icons.sports_esports_outlined), selectedIcon: Icon(Icons.sports_esports), label: 'Jouer'),
             NavigationDestination(icon: Icon(Icons.route_outlined), selectedIcon: Icon(Icons.route), label: 'Parcours'),

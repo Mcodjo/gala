@@ -13,17 +13,34 @@ class ParcoursController extends Controller
 {
     public function index(Request $request, GameEngine $moteur): JsonResponse
     {
-        $liste = Parcours::withCount('niveaux')->orderBy('ordre')->get()
-            ->map(fn ($p) => [
+        $user = $request->user();
+        $parcoursListe = Parcours::with('niveaux')->orderBy('ordre')->get();
+        $progressions = Progression::where('user_id', $user->id)->get()->keyBy('niveau_id');
+
+        $liste = $parcoursListe->map(function ($p) use ($moteur, $user, $progressions) {
+            $niveaux = $p->niveaux->where('is_final', false);
+            $etoiles = $niveaux->sum(fn ($n) => $progressions->get($n->id)?->meilleures_etoiles ?? 0);
+            $reussis = $niveaux->filter(fn ($n) => ($progressions->get($n->id)?->meilleures_etoiles ?? 0) >= 1)->count();
+
+            return [
                 'id' => $p->id,
                 'slug' => $p->slug,
                 'nom' => $p->nom,
-                'niveaux' => $p->niveaux_count,
-                'debloque' => $moteur->parcoursDebloque($request->user(), $p),
+                'niveaux' => $p->niveaux->count(),
+                'debloque' => $moteur->parcoursDebloque($user, $p),
                 'prerequis' => $moteur->prerequis($p)?->nom, // parcours dont il faut reussir le defi final
-            ]);
+                'etoiles' => (int) $etoiles,
+                'etoiles_max' => $niveaux->count() * 3,
+                'niveaux_reussis' => $reussis,
+                'niveaux_total' => $niveaux->count(),
+            ];
+        });
 
-        return response()->json(['parcours' => $liste]);
+        return response()->json([
+            'parcours' => $liste,
+            'etoiles' => $liste->sum('etoiles'),
+            'etoiles_max' => $liste->sum('etoiles_max'),
+        ]);
     }
 
     public function show(Request $request, string $slug, GameEngine $moteur): JsonResponse

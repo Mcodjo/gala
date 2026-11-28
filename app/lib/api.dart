@@ -42,5 +42,8 @@ class Api {
   Future<Map<String, dynamic>> post(String path, [Map<String, dynamic>? body]) async =>
       Map<String, dynamic>.from(_handle(await http.post(_u(path), headers: _h, body: jsonEncode(body ?? {}))));
 
+  Future<Map<String, dynamic>> patch(String path, Map<String, dynamic> body) async =>
+      Map<String, dynamic>.from(_handle(await http.patch(_u(path), headers: _h, body: jsonEncode(body))));
+
   Future<void> delete(String path) async => _handle(await http.delete(_u(path), headers: _h));
 }

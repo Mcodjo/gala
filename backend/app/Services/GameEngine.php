@@ -16,6 +16,10 @@ use App\Models\User;
  */
 class GameEngine
 {
+    public function __construct(private ClassementService $classement)
+    {
+    }
+
     public const TEMPS_LIMITE_S = 20;
     public const TOLERANCE_MS = 2000;
     public const VIES_DEFI_FINAL = 3;
@@ -148,6 +152,11 @@ class GameEngine
             $resume = $this->terminer($session, $total, $plusDeVies);
         }
         $session->save();
+
+        if ($resume !== null) {
+            $resume['vies'] = $session->vies;
+            $resume['rang_semaine'] = $this->classement->rang($session->user_id, 'semaine');
+        }
 
         return [
             'correcte' => $correcte,

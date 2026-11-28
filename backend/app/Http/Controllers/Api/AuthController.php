@@ -60,6 +60,6 @@ class AuthController extends Controller
     private function joueur(User $user): array
     {
         // L'e-mail n'est jamais expose aux autres joueurs ; ici il s'agit du joueur lui-meme.
-        return ['id' => $user->id, 'pseudo' => $user->pseudo, 'email' => $user->email];
+        return ['id' => $user->id, 'pseudo' => $user->pseudo, 'avatar' => $user->avatar ?? 'sky', 'email' => $user->email];
     }
 }

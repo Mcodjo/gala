@@ -45,7 +45,7 @@ class SessionController extends Controller
 
         return response()->json([
             'session_id' => $session->id,
-            'niveau' => ['id' => $niveau->id, 'titre' => $niveau->titre, 'defi_final' => $niveau->is_final],
+            'niveau' => ['id' => $niveau->id, 'titre' => $niveau->titre, 'defi_final' => $niveau->is_final, 'parcours' => $niveau->parcours->nom, 'parcours_slug' => $niveau->parcours->slug],
             'temps_limite_s' => GameEngine::TEMPS_LIMITE_S,
             'vies' => $session->vies,
             'questions' => $payload,

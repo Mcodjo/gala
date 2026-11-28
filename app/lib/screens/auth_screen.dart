@@ -11,7 +11,7 @@ class AuthScreen extends ConsumerStatefulWidget {
 }
 
 class _AuthScreenState extends ConsumerState<AuthScreen> {
-  bool inscription = false;
+  late bool inscription = ref.read(authInscriptionProvider);
   bool busy = false;
   String? erreur;
   final pseudo = TextEditingController();

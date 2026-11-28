@@ -10,6 +10,7 @@ return new class extends Migration
     {
         Schema::table('users', function (Blueprint $table) {
             $table->string('pseudo', 20)->nullable()->unique()->after('name');
+            $table->string('avatar', 12)->default('sky')->after('pseudo'); // couleur d'avatar : sky, lime, coral, violet, paper
         });
 
         Schema::create('parcours', function (Blueprint $table) {
@@ -104,6 +105,6 @@ return new class extends Migration
         Schema::dropIfExists('questions');
         Schema::dropIfExists('niveaux');
         Schema::dropIfExists('parcours');
-        Schema::table('users', fn (Blueprint $t) => $t->dropColumn('pseudo'));
+        Schema::table('users', fn (Blueprint $t) => $t->dropColumn(['pseudo', 'avatar']));
     }
 };

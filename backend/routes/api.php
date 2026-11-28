@@ -23,6 +23,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/classement', [ClassementController::class, 'index']);
 
     Route::get('/joueurs/me/export', [JoueurController::class, 'exporter']);
+    Route::patch('/joueurs/me', [JoueurController::class, 'modifier']);
     Route::delete('/joueurs/me', [JoueurController::class, 'supprimer']);
     Route::get('/joueurs/{id}/progression', [JoueurController::class, 'progression']);
 });

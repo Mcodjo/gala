@@ -17,7 +17,7 @@
       "UPDATE",
       "DROP"
      ],
-     "explication": "SELECT lit des données."
+     "explication": "SELECT lit des données dans une table. INSERT ajoute, UPDATE modifie et DROP supprime : ce ne sont pas des commandes de lecture."
     },
     {
      "type": "trou",
@@ -29,19 +29,7 @@
       "#",
       "%"
      ],
-     "explication": "* signifie toutes les colonnes."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel mot-clé retire les doublons d'un résultat ?",
-     "code": null,
-     "choix": [
-      "DISTINCT",
-      "SINGLE",
-      "ONLY",
-      "REMOVE"
-     ],
-     "explication": "DISTINCT garde les valeurs uniques."
+     "explication": "* signifie « toutes les colonnes » : SELECT * FROM joueurs renvoie toutes les colonnes de la table. Il vaut mieux nommer les colonnes utiles dans le code."
     },
     {
      "type": "qcm",
@@ -65,23 +53,8 @@
       "NAME",
       "LIKE"
      ],
-     "explication": "La bonne réponse est « AS ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "output_name"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur concatène deux textes en SQL standard et PostgreSQL ?",
-     "code": null,
-     "choix": [
-      "||",
-      "+",
-      "&",
-      "."
-     ],
-     "explication": "La bonne réponse est « || ».",
-     "source": "https://www.postgresql.org/docs/current/functions-string.html",
-     "preuve": "||"
+     "explication": "AS donne un alias à une colonne ou à une table : SELECT score AS points. L'alias rend le résultat plus lisible et n'existe que pendant la requête.",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html"
     },
     {
      "type": "qcm",
@@ -93,9 +66,8 @@
       "NOW_DATE",
       "GETDAY()"
      ],
-     "explication": "La bonne réponse est « CURRENT_DATE ».",
-     "source": "https://www.postgresql.org/docs/current/functions-datetime.html",
-     "preuve": "current_date"
+     "explication": "CURRENT_DATE renvoie la date du jour, sans l'heure. Pour la date et l'heure, on utilise NOW() ou CURRENT_TIMESTAMP.",
+     "source": "https://www.postgresql.org/docs/current/functions-datetime.html"
     },
     {
      "type": "qcm",
@@ -107,23 +79,8 @@
       "== NULL",
       "EQUALS NULL"
      ],
-     "explication": "La bonne réponse est « IS NULL ».",
-     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
-     "preuve": "is null"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur cherche un motif dans du texte ?",
-     "code": null,
-     "choix": [
-      "LIKE",
-      "MATCHES",
-      "CONTAINS",
-      "HAS"
-     ],
-     "explication": "La bonne réponse est « LIKE ».",
-     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
-     "preuve": "like"
+     "explication": "Pour tester l'absence de valeur on écrit IS NULL. Les comparaisons avec = ou <> ne marchent pas, car NULL signifie « inconnu » et n'est égal à rien, pas même à lui-même.",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html"
     },
     {
      "type": "qcm",
@@ -135,9 +92,8 @@
       "Le pourcentage",
       "Un chiffre"
      ],
-     "explication": "La bonne réponse est « Une suite quelconque de caractères ».",
-     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
-     "preuve": "%"
+     "explication": "Dans un LIKE, % remplace n'importe quelle suite de caractères, y compris aucune. 'a%' trouve donc tous les textes qui commencent par a.",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html"
     },
     {
      "type": "qcm",
@@ -149,9 +105,8 @@
       "Un espace",
       "Un tiret bas littéral"
      ],
-     "explication": "La bonne réponse est « Un seul caractère quelconque ».",
-     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
-     "preuve": "underscore"
+     "explication": "Dans un LIKE, _ remplace exactement un caractère. 'a_c' trouve « abc » ou « a1c », mais pas « ac » ni « abbc ».",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html"
     },
     {
      "type": "qcm",
@@ -163,23 +118,8 @@
       "TOUPPER()",
       "MAJ()"
      ],
-     "explication": "La bonne réponse est « UPPER() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-string.html",
-     "preuve": "upper"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction renvoie le nombre de caractères d'un texte ?",
-     "code": null,
-     "choix": [
-      "LENGTH()",
-      "SIZEOF()",
-      "COUNTCHARS()",
-      "TEXTLEN()"
-     ],
-     "explication": "La bonne réponse est « LENGTH() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-string.html",
-     "preuve": "length"
+     "explication": "UPPER() convertit un texte en majuscules. LOWER() fait l'inverse.",
+     "source": "https://www.postgresql.org/docs/current/functions-string.html"
     },
     {
      "type": "qcm",
@@ -191,9 +131,8 @@
       "ANYVAL()",
       "NONNULL()"
      ],
-     "explication": "La bonne réponse est « COALESCE() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-conditional.html",
-     "preuve": "coalesce"
+     "explication": "COALESCE(a, b, c) renvoie la première valeur qui n'est pas NULL. On l'utilise pour donner une valeur par défaut à une colonne vide.",
+     "source": "https://www.postgresql.org/docs/current/functions-conditional.html"
     },
     {
      "type": "qcm",
@@ -205,23 +144,8 @@
       "IF … ELSIF",
       "MATCH … WHEN"
      ],
-     "explication": "La bonne réponse est « CASE WHEN … THEN … END ».",
-     "source": "https://www.postgresql.org/docs/current/functions-conditional.html",
-     "preuve": "case"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie SELECT 7 / 2 avec deux entiers en PostgreSQL ?",
-     "code": null,
-     "choix": [
-      "3",
-      "3.5",
-      "4",
-      "2"
-     ],
-     "explication": "La bonne réponse est « 3 ».",
-     "source": "https://www.postgresql.org/docs/current/functions-math.html",
-     "preuve": "division"
+     "explication": "CASE WHEN condition THEN valeur ... ELSE valeur END permet de choisir une valeur selon des conditions, comme un if…else dans une requête.",
+     "source": "https://www.postgresql.org/docs/current/functions-conditional.html"
     },
     {
      "type": "qcm",
@@ -233,9 +157,8 @@
       "DEC(x, 2)",
       "FIX(x, 2)"
      ],
-     "explication": "La bonne réponse est « ROUND(x, 2) ».",
-     "source": "https://www.postgresql.org/docs/current/functions-math.html",
-     "preuve": "round"
+     "explication": "ROUND(x, 2) arrondit x à deux décimales. Sans second argument, il arrondit à l'entier.",
+     "source": "https://www.postgresql.org/docs/current/functions-math.html"
     },
     {
      "type": "qcm",
@@ -247,23 +170,8 @@
       "d.YEAR",
       "DATEPART(d)"
      ],
-     "explication": "La bonne réponse est « EXTRACT(YEAR FROM d) ».",
-     "source": "https://www.postgresql.org/docs/current/functions-datetime.html",
-     "preuve": "extract"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle clause désigne la table source d'un SELECT ?",
-     "code": null,
-     "choix": [
-      "FROM",
-      "SOURCE",
-      "TABLE",
-      "IN"
-     ],
-     "explication": "La bonne réponse est « FROM ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "from"
+     "explication": "EXTRACT(YEAR FROM d) extrait une partie d'une date, ici l'année. On peut aussi extraire MONTH, DAY, HOUR…",
+     "source": "https://www.postgresql.org/docs/current/functions-datetime.html"
     },
     {
      "type": "trou",
@@ -275,9 +183,8 @@
       "AKA",
       "LABEL"
      ],
-     "explication": "La bonne réponse est « AS ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "output_name"
+     "explication": "AS donne un nom à la colonne calculée score * 2. Sans alias, la colonne aurait un nom peu lisible.",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html"
     },
     {
      "type": "qcm",
@@ -289,23 +196,8 @@
       "À supprimer une table",
       "À créer un index"
      ],
-     "explication": "La bonne réponse est « À sélectionner des données dans une base ».",
-     "source": "https://www.w3schools.com/sql/sql_select.asp",
-     "preuve": "select data from a database"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie SELECT DISTINCT Country FROM Customers ?",
-     "code": null,
-     "choix": [
-      "Les pays distincts, sans doublons",
-      "Tous les pays avec leurs doublons",
-      "Le nombre de pays",
-      "Les clients d'un seul pays"
-     ],
-     "explication": "La bonne réponse est « Les pays distincts, sans doublons ».",
-     "source": "https://www.w3schools.com/sql/sql_distinct.asp",
-     "preuve": "distinct"
+     "explication": "SELECT lit des données dans une ou plusieurs tables. C'est l'instruction la plus utilisée en SQL.",
+     "source": "https://www.w3schools.com/sql/sql_select.asp"
     },
     {
      "type": "qcm",
@@ -317,9 +209,8 @@
       "À limiter le nombre de lignes",
       "À joindre deux tables"
      ],
-     "explication": "La bonne réponse est « À ne renvoyer que les valeurs uniques ».",
-     "source": "https://www.w3schools.com/sql/sql_distinct.asp",
-     "preuve": "unique"
+     "explication": "DISTINCT retire les doublons du résultat : SELECT DISTINCT Country ne renvoie chaque pays qu'une seule fois.",
+     "source": "https://www.w3schools.com/sql/sql_distinct.asp"
     },
     {
      "type": "qcm",
@@ -331,37 +222,21 @@
       "Jusqu'à la déconnexion",
       "Jusqu'au prochain COMMIT"
      ],
-     "explication": "La bonne réponse est « Seulement le temps de la requête ».",
-     "source": "https://www.w3schools.com/sql/sql_alias.asp",
-     "preuve": "duration of that query"
+     "explication": "Un alias n'existe que le temps de la requête : il ne modifie pas le nom réel de la colonne dans la base.",
+     "source": "https://www.w3schools.com/sql/sql_alias.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Quel mot-clé crée un alias ?",
+     "enonce": "Quelle fonction renvoie la longueur d'un texte ?",
      "code": null,
      "choix": [
-      "AS",
-      "ALIAS",
-      "IS",
-      "NAME"
+      "LENGTH()",
+      "SIZEOF()",
+      "COUNTCHARS()",
+      "TEXTLEN()"
      ],
-     "explication": "La bonne réponse est « AS ».",
-     "source": "https://www.w3schools.com/sql/sql_alias.asp",
-     "preuve": "AS keyword"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Peut-on donner un alias à une table ?",
-     "code": null,
-     "choix": [
-      "Oui, avec FROM table AS alias",
-      "Non, seulement aux colonnes",
-      "Seulement avec JOIN",
-      "Seulement avec GROUP BY"
-     ],
-     "explication": "La bonne réponse est « Oui, avec FROM table AS alias ».",
-     "source": "https://www.w3schools.com/sql/sql_alias.asp",
-     "preuve": "Alias for table"
+     "explication": "LENGTH() renvoie le nombre de caractères d'un texte : LENGTH('Codly') donne 5. En PostgreSQL, CHAR_LENGTH() est équivalent.",
+     "source": "https://www.w3schools.com/sql/sql_alias.asp"
     },
     {
      "type": "qcm",
@@ -373,9 +248,8 @@
       "Une chaîne vide",
       "La valeur false"
      ],
-     "explication": "La bonne réponse est « Une donnée inconnue, absente ou non applicable ».",
-     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
-     "preuve": "unknown, missing"
+     "explication": "NULL représente une donnée inconnue, absente ou non applicable. Ce n'est pas une valeur à proprement parler, mais l'absence de valeur.",
+     "source": "https://www.w3schools.com/sql/sql_null_values.asp"
     },
     {
      "type": "qcm",
@@ -387,65 +261,34 @@
       "Oui, c'est identique à une chaîne vide",
       "Seulement pour les nombres"
      ],
-     "explication": "La bonne réponse est « Non, c'est différent ».",
-     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
-     "preuve": "different from zero"
+     "explication": "NULL n'est ni 0 ni une chaîne vide : 0 est un nombre, '' est un texte vide, et NULL signifie qu'il n'y a pas de valeur.",
+     "source": "https://www.w3schools.com/sql/sql_null_values.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Peut-on tester NULL avec = ou <> ?",
+     "enonce": "Quelle fonction renvoie la date et l'heure actuelles ?",
      "code": null,
      "choix": [
-      "Non, il faut IS NULL ou IS NOT NULL",
-      "Oui, avec =",
-      "Oui, avec <>",
-      "Oui, avec =="
+      "NOW()",
+      "TODAYTIME()",
+      "CURRENT()",
+      "CLOCK()"
      ],
-     "explication": "La bonne réponse est « Non, il faut IS NULL ou IS NOT NULL ».",
-     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
-     "preuve": "comparison operators"
+     "explication": "NOW() renvoie la date et l'heure actuelles. CURRENT_DATE, lui, ne renvoie que la date.",
+     "source": "https://www.w3schools.com/sql/sql_like.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Que représente % dans un LIKE ?",
+     "enonce": "Que renvoie SELECT 1 + 1 ?",
      "code": null,
      "choix": [
-      "Zéro, un ou plusieurs caractères",
-      "Un seul caractère",
-      "Un chiffre",
-      "Le caractère % lui-même"
+      "2",
+      "11",
+      "1+1",
+      "Une erreur"
      ],
-     "explication": "La bonne réponse est « Zéro, un ou plusieurs caractères ».",
-     "source": "https://www.w3schools.com/sql/sql_like.asp",
-     "preuve": "zero, one, or multiple"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que représente _ dans un LIKE ?",
-     "code": null,
-     "choix": [
-      "Un seul caractère",
-      "Zéro ou plusieurs caractères",
-      "Un espace",
-      "Un tiret"
-     ],
-     "explication": "La bonne réponse est « Un seul caractère ».",
-     "source": "https://www.w3schools.com/sql/sql_like.asp",
-     "preuve": "single character"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que sélectionne LIKE 'a%' ?",
-     "code": null,
-     "choix": [
-      "Les valeurs qui commencent par a",
-      "Les valeurs qui finissent par a",
-      "Les valeurs qui contiennent a",
-      "Les valeurs d'un seul caractère"
-     ],
-     "explication": "La bonne réponse est « Les valeurs qui commencent par a ».",
-     "source": "https://www.w3schools.com/sql/sql_like.asp",
-     "preuve": "starts with the letter"
+     "explication": "SELECT 1 + 1 renvoie 2 : SQL peut calculer des expressions, même sans lire de table. Les nombres s'additionnent, ils ne se concatènent pas.",
+     "source": "https://www.w3schools.com/sql/sql_like.asp"
     },
     {
      "type": "qcm",
@@ -457,9 +300,8 @@
       "Aucun caractère",
       "Une suite quelconque"
      ],
-     "explication": "La bonne réponse est « Un caractère parmi ceux entre crochets ».",
-     "source": "https://www.w3schools.com/sql/sql_wildcards.asp",
-     "preuve": "within the brackets"
+     "explication": "[] représente un caractère parmi ceux listés entre crochets, par exemple [abc]. Cette syntaxe n'existe pas dans tous les SGBD (SQL Server la gère, PostgreSQL non).",
+     "source": "https://www.w3schools.com/sql/sql_wildcards.asp"
     },
     {
      "type": "qcm",
@@ -471,9 +313,8 @@
       "BETWEEN",
       "IS"
      ],
-     "explication": "La bonne réponse est « LIKE ».",
-     "source": "https://www.w3schools.com/sql/sql_wildcards.asp",
-     "preuve": "LIKE operator"
+     "explication": "Les caractères génériques (% et _) s'utilisent avec l'opérateur LIKE dans une clause WHERE.",
+     "source": "https://www.w3schools.com/sql/sql_wildcards.asp"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/sql-select.html"
@@ -492,7 +333,7 @@
       "IF",
       "ONLY"
      ],
-     "explication": "WHERE filtre avec une condition."
+     "explication": "WHERE filtre les lignes selon une condition, avant tout regroupement. Seules les lignes pour lesquelles la condition est vraie sont gardées."
     },
     {
      "type": "trou",
@@ -504,19 +345,7 @@
       "GROUP BY",
       "ARRANGE"
      ],
-     "explication": "ORDER BY trie, DESC du plus grand au plus petit."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle clause limite le résultat à 10 lignes ?",
-     "code": null,
-     "choix": [
-      "LIMIT 10",
-      "MAX 10",
-      "FIRST 10",
-      "ROWS 10"
-     ],
-     "explication": "LIMIT restreint le nombre de lignes."
+     "explication": "ORDER BY trie le résultat selon une ou plusieurs colonnes. ASC (croissant) est le sens par défaut, DESC trie du plus grand au plus petit."
     },
     {
      "type": "qcm",
@@ -528,7 +357,7 @@
       "WITHIN",
       "ANY-OF"
      ],
-     "explication": "IN accepte une liste de valeurs."
+     "explication": "IN vérifie qu'une valeur figure dans une liste : WHERE pays IN ('Bénin', 'Togo'). C'est un raccourci plus lisible que plusieurs OR."
     },
     {
      "type": "qcm",
@@ -540,9 +369,8 @@
       "WITHIN",
       "SPAN"
      ],
-     "explication": "La bonne réponse est « BETWEEN ».",
-     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
-     "preuve": "between"
+     "explication": "BETWEEN 10 AND 20 teste si une valeur est comprise entre deux bornes, bornes incluses. Il fonctionne avec des nombres, du texte et des dates.",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html"
     },
     {
      "type": "qcm",
@@ -554,23 +382,8 @@
       "XOR",
       "ALSO"
      ],
-     "explication": "La bonne réponse est « AND ».",
-     "source": "https://www.postgresql.org/docs/current/functions-logical.html",
-     "preuve": "and"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur exige qu'au moins une condition soit vraie ?",
-     "code": null,
-     "choix": [
-      "OR",
-      "AND",
-      "NOT",
-      "ANY"
-     ],
-     "explication": "La bonne réponse est « OR ».",
-     "source": "https://www.postgresql.org/docs/current/functions-logical.html",
-     "preuve": "or"
+     "explication": "AND exige que toutes les conditions soient vraies pour garder une ligne. OR en exige au moins une.",
+     "source": "https://www.postgresql.org/docs/current/functions-logical.html"
     },
     {
      "type": "qcm",
@@ -582,9 +395,8 @@
       "ASC BY",
       "ARRANGE"
      ],
-     "explication": "La bonne réponse est « ORDER BY ».",
-     "source": "https://www.postgresql.org/docs/current/queries-order.html",
-     "preuve": "asc"
+     "explication": "ORDER BY trie le résultat. Sans précision, le tri est croissant (ASC).",
+     "source": "https://www.postgresql.org/docs/current/queries-order.html"
     },
     {
      "type": "qcm",
@@ -596,9 +408,8 @@
       "SORT score DESC THEN pseudo",
       "ORDER score DESC pseudo"
      ],
-     "explication": "La bonne réponse est « ORDER BY score DESC, pseudo ».",
-     "source": "https://www.postgresql.org/docs/current/queries-order.html",
-     "preuve": "desc"
+     "explication": "On enchaîne les critères séparés par des virgules : d'abord score en ordre décroissant, puis pseudo en ordre croissant pour départager les égalités.",
+     "source": "https://www.postgresql.org/docs/current/queries-order.html"
     },
     {
      "type": "qcm",
@@ -610,23 +421,8 @@
       "Ajoute 10 au score",
       "Décale une colonne"
      ],
-     "explication": "La bonne réponse est « Saute les 10 premières lignes ».",
-     "source": "https://www.postgresql.org/docs/current/queries-limit.html",
-     "preuve": "offset"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle combinaison prend 10 lignes à partir de la 21e ?",
-     "code": null,
-     "choix": [
-      "LIMIT 10 OFFSET 20",
-      "LIMIT 20 OFFSET 10",
-      "LIMIT 21 TO 30",
-      "TOP 10 SKIP 20"
-     ],
-     "explication": "La bonne réponse est « LIMIT 10 OFFSET 20 ».",
-     "source": "https://www.postgresql.org/docs/current/queries-limit.html",
-     "preuve": "limit"
+     "explication": "OFFSET 10 saute les 10 premières lignes du résultat. On l'associe à LIMIT pour paginer.",
+     "source": "https://www.postgresql.org/docs/current/queries-limit.html"
     },
     {
      "type": "qcm",
@@ -638,9 +434,8 @@
       "=!",
       "NOT="
      ],
-     "explication": "La bonne réponse est « <> ».",
-     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
-     "preuve": "<>"
+     "explication": "<> est l'opérateur standard de différence. Beaucoup de SGBD acceptent aussi !=, mais <> est celui du standard SQL.",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html"
     },
     {
      "type": "qcm",
@@ -652,9 +447,8 @@
       "Compte ces valeurs",
       "Trie ces valeurs"
      ],
-     "explication": "La bonne réponse est « Exclut ces valeurs ».",
-     "source": "https://www.postgresql.org/docs/current/functions-comparisons.html",
-     "preuve": "not in"
+     "explication": "NOT IN (1, 2) exclut les lignes dont la valeur est 1 ou 2. Attention : si la liste contient un NULL, le résultat est vide.",
+     "source": "https://www.postgresql.org/docs/current/functions-comparisons.html"
     },
     {
      "type": "qcm",
@@ -666,23 +460,8 @@
       "LIKE NOCASE",
       "ICASE"
      ],
-     "explication": "La bonne réponse est « ILIKE ».",
-     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
-     "preuve": "ilike"
-    },
-    {
-     "type": "trou",
-     "enonce": "Quel opérateur cherche les pseudos commençant par K ?",
-     "code": "SELECT * FROM joueurs\nWHERE pseudo ______ 'K%';",
-     "choix": [
-      "LIKE",
-      "IN",
-      "BETWEEN",
-      "IS"
-     ],
-     "explication": "La bonne réponse est « LIKE ».",
-     "source": "https://www.postgresql.org/docs/current/functions-matching.html",
-     "preuve": "like"
+     "explication": "ILIKE est la version de LIKE de PostgreSQL qui ignore la casse : 'k%' trouve aussi « Kofi ». LIKE, lui, distingue majuscules et minuscules.",
+     "source": "https://www.postgresql.org/docs/current/functions-matching.html"
     },
     {
      "type": "qcm",
@@ -694,9 +473,8 @@
       "SINGLE ON",
       "ONLY ON"
      ],
-     "explication": "La bonne réponse est « DISTINCT ON ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "distinct on"
+     "explication": "DISTINCT ON (colonne) garde la première ligne de chaque valeur de la colonne, selon l'ordre défini par ORDER BY. C'est une particularité de PostgreSQL.",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html"
     },
     {
      "type": "qcm",
@@ -708,23 +486,8 @@
       "Toutes les lignes",
       "Aucune ligne"
      ],
-     "explication": "La bonne réponse est « Les lignes dont le score est renseigné ».",
-     "source": "https://www.postgresql.org/docs/current/functions-comparison.html",
-     "preuve": "is not null"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment placer les NULL en dernier lors d'un tri ?",
-     "code": null,
-     "choix": [
-      "ORDER BY col NULLS LAST",
-      "ORDER BY col NULL LAST",
-      "ORDER BY col LAST NULL",
-      "ORDER BY ISNULL(col)"
-     ],
-     "explication": "La bonne réponse est « ORDER BY col NULLS LAST ».",
-     "source": "https://www.postgresql.org/docs/current/queries-order.html",
-     "preuve": "nulls last"
+     "explication": "IS NOT NULL garde les lignes pour lesquelles la colonne contient une valeur, donc un score renseigné.",
+     "source": "https://www.postgresql.org/docs/current/functions-comparison.html"
     },
     {
      "type": "qcm",
@@ -736,9 +499,8 @@
       "Trie les lignes",
       "Supprime une table"
      ],
-     "explication": "La bonne réponse est « Combine les résultats de deux requêtes sans doublons ».",
-     "source": "https://www.postgresql.org/docs/current/queries-union.html",
-     "preuve": "union"
+     "explication": "UNION combine les résultats de deux requêtes et supprime les doublons. Les deux requêtes doivent avoir le même nombre de colonnes.",
+     "source": "https://www.postgresql.org/docs/current/queries-union.html"
     },
     {
      "type": "qcm",
@@ -750,9 +512,8 @@
       "UNION FULL",
       "MERGE ALL"
      ],
-     "explication": "La bonne réponse est « UNION ALL ».",
-     "source": "https://www.postgresql.org/docs/current/queries-union.html",
-     "preuve": "union all"
+     "explication": "UNION ALL combine les résultats de deux requêtes sans supprimer les doublons. Il est plus rapide que UNION, car il évite la détection des doublons.",
+     "source": "https://www.postgresql.org/docs/current/queries-union.html"
     },
     {
      "type": "qcm",
@@ -764,51 +525,34 @@
       "À regrouper les lignes",
       "À joindre les tables"
      ],
-     "explication": "La bonne réponse est « À filtrer les enregistrements ».",
-     "source": "https://www.w3schools.com/sql/sql_where.asp",
-     "preuve": "filter records"
+     "explication": "WHERE filtre les enregistrements : seules les lignes qui remplissent la condition sont gardées. Il s'applique aussi à UPDATE et DELETE.",
+     "source": "https://www.w3schools.com/sql/sql_where.asp"
     },
     {
      "type": "qcm",
-     "enonce": "WHERE ne sert-il qu'avec SELECT ?",
+     "enonce": "Quel opérateur exige qu'au moins une condition soit vraie ?",
      "code": null,
      "choix": [
-      "Non, aussi avec UPDATE et DELETE",
-      "Oui, seulement avec SELECT",
-      "Oui, avec INSERT seulement",
-      "Non, seulement avec DROP"
+      "OR",
+      "AND",
+      "NOT",
+      "XOR"
      ],
-     "explication": "La bonne réponse est « Non, aussi avec UPDATE et DELETE ».",
-     "source": "https://www.w3schools.com/sql/sql_where.asp",
-     "preuve": "UPDATE"
+     "explication": "AND ne garde la ligne que si toutes les conditions sont vraies. Avec OR, une seule suffit.",
+     "source": "https://www.w3schools.com/sql/sql_and_or.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Quand l'opérateur AND affiche-t-il une ligne ?",
+     "enonce": "Que fait LIMIT 5 ?",
      "code": null,
      "choix": [
-      "Quand toutes les conditions sont vraies",
-      "Quand une seule condition est vraie",
-      "Quand aucune condition n'est vraie",
-      "Quand la première est fausse"
+      "Renvoie au plus 5 lignes",
+      "Supprime 5 lignes",
+      "Compte 5 lignes",
+      "Ajoute 5 lignes"
      ],
-     "explication": "La bonne réponse est « Quand toutes les conditions sont vraies ».",
-     "source": "https://www.w3schools.com/sql/sql_and_or.asp",
-     "preuve": "all the conditions are TRUE"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel est l'ordre de tri par défaut de ORDER BY ?",
-     "code": null,
-     "choix": [
-      "Croissant (ASC)",
-      "Décroissant (DESC)",
-      "Aléatoire",
-      "Alphabétique inversé"
-     ],
-     "explication": "La bonne réponse est « Croissant (ASC) ».",
-     "source": "https://www.w3schools.com/sql/sql_orderby.asp",
-     "preuve": "ascending order"
+     "explication": "LIMIT 5 limite le résultat à 5 lignes au plus. Sans ORDER BY, l'ordre des lignes n'est pas garanti.",
+     "source": "https://www.w3schools.com/sql/sql_orderby.asp"
     },
     {
      "type": "qcm",
@@ -820,23 +564,8 @@
       "REVERSE",
       "LOW"
      ],
-     "explication": "La bonne réponse est « DESC ».",
-     "source": "https://www.w3schools.com/sql/sql_orderby.asp",
-     "preuve": "DESC"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait SELECT TOP 3 * FROM Customers ?",
-     "code": null,
-     "choix": [
-      "Renvoie les 3 premières lignes",
-      "Renvoie la 3e ligne seulement",
-      "Supprime 3 lignes",
-      "Compte 3 clients"
-     ],
-     "explication": "La bonne réponse est « Renvoie les 3 premières lignes ».",
-     "source": "https://www.w3schools.com/sql/sql_top.asp",
-     "preuve": "first 3 records"
+     "explication": "DESC trie du plus grand au plus petit. ASC, la valeur par défaut, trie du plus petit au plus grand.",
+     "source": "https://www.w3schools.com/sql/sql_orderby.asp"
     },
     {
      "type": "qcm",
@@ -848,9 +577,8 @@
       "Seulement MySQL",
       "Seulement Oracle"
      ],
-     "explication": "La bonne réponse est « Non, MySQL utilise LIMIT et Oracle FETCH FIRST ».",
-     "source": "https://www.w3schools.com/sql/sql_top.asp",
-     "preuve": "Not all database systems"
+     "explication": "Les SGBD n'utilisent pas tous la même syntaxe : SQL Server utilise TOP, MySQL et PostgreSQL utilisent LIMIT, Oracle utilise FETCH FIRST.",
+     "source": "https://www.w3schools.com/sql/sql_top.asp"
     },
     {
      "type": "qcm",
@@ -862,9 +590,8 @@
       "FETCH",
       "ROWNUM"
      ],
-     "explication": "La bonne réponse est « LIMIT ».",
-     "source": "https://www.w3schools.com/sql/sql_top.asp",
-     "preuve": "LIMIT clause"
+     "explication": "En MySQL (et PostgreSQL), LIMIT restreint le nombre de lignes renvoyées. TOP est la syntaxe de SQL Server.",
+     "source": "https://www.w3schools.com/sql/sql_top.asp"
     },
     {
      "type": "qcm",
@@ -876,23 +603,8 @@
       "À trier des valeurs",
       "À compter des lignes"
      ],
-     "explication": "La bonne réponse est « À vérifier qu'une valeur appartient à une liste ».",
-     "source": "https://www.w3schools.com/sql/sql_in.asp",
-     "preuve": "matches"
-    },
-    {
-     "type": "qcm",
-     "enonce": "IN est un raccourci pour…",
-     "code": null,
-     "choix": [
-      "Plusieurs conditions OR",
-      "Plusieurs conditions AND",
-      "Une jointure",
-      "Un tri"
-     ],
-     "explication": "La bonne réponse est « Plusieurs conditions OR ».",
-     "source": "https://www.w3schools.com/sql/sql_in.asp",
-     "preuve": "shorthand for multiple OR"
+     "explication": "IN vérifie qu'une valeur figure dans une liste. C'est un raccourci plus lisible que plusieurs conditions OR.",
+     "source": "https://www.w3schools.com/sql/sql_in.asp"
     },
     {
      "type": "qcm",
@@ -904,9 +616,8 @@
       "Seulement la borne basse",
       "Seulement la borne haute"
      ],
-     "explication": "La bonne réponse est « Oui, début et fin sont inclus ».",
-     "source": "https://www.w3schools.com/sql/sql_between.asp",
-     "preuve": "inclusive"
+     "explication": "BETWEEN est inclusif : les deux bornes font partie du résultat. BETWEEN 10 AND 20 contient donc 10 et 20.",
+     "source": "https://www.w3schools.com/sql/sql_between.asp"
     },
     {
      "type": "qcm",
@@ -918,9 +629,8 @@
       "Seulement des dates",
       "Seulement du texte"
      ],
-     "explication": "La bonne réponse est « Des nombres, du texte ou des dates ».",
-     "source": "https://www.w3schools.com/sql/sql_between.asp",
-     "preuve": "numbers, text, or dates"
+     "explication": "BETWEEN fonctionne avec des nombres, du texte et des dates, tant que les deux bornes sont du même type.",
+     "source": "https://www.w3schools.com/sql/sql_between.asp"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/queries-order.html"
@@ -939,7 +649,7 @@
       "APPEND",
       "NEW"
      ],
-     "explication": "INSERT INTO ajoute une ligne."
+     "explication": "INSERT INTO ajoute une nouvelle ligne dans une table, en précisant les colonnes et les valeurs."
     },
     {
      "type": "trou",
@@ -951,19 +661,7 @@
       "ALTER",
       "CHANGE"
      ],
-     "explication": "UPDATE modifie des lignes."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait DELETE FROM joueurs; sans WHERE ?",
-     "code": null,
-     "choix": [
-      "Supprime toutes les lignes",
-      "Ne fait rien",
-      "Supprime seulement la dernière ligne",
-      "Renomme la table"
-     ],
-     "explication": "Sans WHERE, toutes les lignes sont supprimées."
+     "explication": "UPDATE modifie les lignes existantes : UPDATE joueurs SET score = 100 WHERE id = 1. Sans WHERE, toutes les lignes seraient modifiées."
     },
     {
      "type": "qcm",
@@ -975,7 +673,7 @@
       "REMOVE TABLE",
       "CLEAR TABLE"
      ],
-     "explication": "DROP TABLE supprime la structure et les données."
+     "explication": "DROP TABLE supprime la table entière, structure et données comprises. DELETE FROM, lui, ne vide que les lignes et garde la table."
     },
     {
      "type": "qcm",
@@ -987,9 +685,8 @@
       "ADD INTO joueurs pseudo='Lina';",
       "INSERT VALUES joueurs ('Lina', 0);"
      ],
-     "explication": "La bonne réponse est « INSERT INTO joueurs (pseudo, score) VALUES ('Lina', 0); ».",
-     "source": "https://www.postgresql.org/docs/current/sql-insert.html",
-     "preuve": "values"
+     "explication": "On nomme les colonnes puis on donne les valeurs dans le même ordre : INSERT INTO joueurs (pseudo, score) VALUES ('Lina', 0). Les autres écritures ne sont pas valides.",
+     "source": "https://www.postgresql.org/docs/current/sql-insert.html"
     },
     {
      "type": "qcm",
@@ -1001,23 +698,8 @@
       "Supprime l'id",
       "Trie par id"
      ],
-     "explication": "La bonne réponse est « Renvoie l'id de la ligne insérée ou modifiée ».",
-     "source": "https://www.postgresql.org/docs/current/sql-insert.html",
-     "preuve": "returning"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle commande vide rapidement une table ?",
-     "code": null,
-     "choix": [
-      "TRUNCATE",
-      "CLEAR",
-      "EMPTY",
-      "WIPE"
-     ],
-     "explication": "La bonne réponse est « TRUNCATE ».",
-     "source": "https://www.postgresql.org/docs/current/sql-truncate.html",
-     "preuve": "truncate"
+     "explication": "RETURNING (PostgreSQL) renvoie les colonnes de la ligne insérée ou modifiée, par exemple l'id généré automatiquement.",
+     "source": "https://www.postgresql.org/docs/current/sql-insert.html"
     },
     {
      "type": "qcm",
@@ -1029,9 +711,8 @@
       "IF",
       "ONLY ROW"
      ],
-     "explication": "La bonne réponse est « WHERE ».",
-     "source": "https://www.postgresql.org/docs/current/sql-update.html",
-     "preuve": "where"
+     "explication": "WHERE limite l'UPDATE aux lignes qui correspondent. Sans WHERE, toutes les lignes de la table sont modifiées.",
+     "source": "https://www.postgresql.org/docs/current/sql-update.html"
     },
     {
      "type": "qcm",
@@ -1043,9 +724,8 @@
       "APPLY",
       "CONFIRM"
      ],
-     "explication": "La bonne réponse est « COMMIT ».",
-     "source": "https://www.postgresql.org/docs/current/sql-commit.html",
-     "preuve": "commit"
+     "explication": "COMMIT valide définitivement les modifications d'une transaction. Avant lui, elles ne sont pas visibles des autres sessions.",
+     "source": "https://www.postgresql.org/docs/current/sql-commit.html"
     },
     {
      "type": "qcm",
@@ -1057,23 +737,8 @@
       "CANCEL",
       "REVERT"
      ],
-     "explication": "La bonne réponse est « ROLLBACK ».",
-     "source": "https://www.postgresql.org/docs/current/sql-rollback.html",
-     "preuve": "rollback"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle commande démarre une transaction ?",
-     "code": null,
-     "choix": [
-      "BEGIN",
-      "OPEN",
-      "LAUNCH",
-      "TX"
-     ],
-     "explication": "La bonne réponse est « BEGIN ».",
-     "source": "https://www.postgresql.org/docs/current/sql-begin.html",
-     "preuve": "begin"
+     "explication": "ROLLBACK annule toutes les modifications faites depuis le début de la transaction.",
+     "source": "https://www.postgresql.org/docs/current/sql-rollback.html"
     },
     {
      "type": "qcm",
@@ -1085,9 +750,8 @@
       "Que les données sont chiffrées",
       "Que la base est sauvegardée"
      ],
-     "explication": "La bonne réponse est « Que toutes ses opérations réussissent ou qu'aucune n'est appliquée ».",
-     "source": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
-     "preuve": "transaction"
+     "explication": "Une transaction est atomique : toutes ses opérations réussissent ensemble, ou aucune n'est appliquée. C'est essentiel pour un virement, par exemple.",
+     "source": "https://www.postgresql.org/docs/current/tutorial-transactions.html"
     },
     {
      "type": "qcm",
@@ -1099,9 +763,8 @@
       "MODIFY TABLE … ADD",
       "CHANGE TABLE … NEW"
      ],
-     "explication": "La bonne réponse est « ALTER TABLE … ADD COLUMN ».",
-     "source": "https://www.postgresql.org/docs/current/sql-altertable.html",
-     "preuve": "add column"
+     "explication": "ALTER TABLE nom ADD COLUMN colonne type ajoute une colonne à une table existante, sans la recréer.",
+     "source": "https://www.postgresql.org/docs/current/sql-altertable.html"
     },
     {
      "type": "qcm",
@@ -1113,23 +776,8 @@
       "MAKE TABLE",
       "ADD TABLE"
      ],
-     "explication": "La bonne réponse est « CREATE TABLE ».",
-     "source": "https://www.postgresql.org/docs/current/sql-createtable.html",
-     "preuve": "create table"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle contrainte interdit les valeurs NULL ?",
-     "code": null,
-     "choix": [
-      "NOT NULL",
-      "REQUIRED",
-      "MANDATORY",
-      "NO EMPTY"
-     ],
-     "explication": "La bonne réponse est « NOT NULL ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "not null"
+     "explication": "CREATE TABLE crée une nouvelle table, en précisant ses colonnes, leurs types et leurs contraintes.",
+     "source": "https://www.postgresql.org/docs/current/sql-createtable.html"
     },
     {
      "type": "qcm",
@@ -1141,9 +789,8 @@
       "SINGLE",
       "ONLY"
      ],
-     "explication": "La bonne réponse est « UNIQUE ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "unique"
+     "explication": "UNIQUE garantit que deux lignes n'auront pas la même valeur dans la colonne. Contrairement à la clé primaire, il accepte des valeurs NULL.",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
     },
     {
      "type": "qcm",
@@ -1155,23 +802,8 @@
       "ROW ID",
       "FIRST KEY"
      ],
-     "explication": "La bonne réponse est « PRIMARY KEY ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "primary key"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle clause fournit une valeur quand aucune n'est donnée à l'insertion ?",
-     "code": null,
-     "choix": [
-      "DEFAULT",
-      "AUTO",
-      "FILL",
-      "INITIAL"
-     ],
-     "explication": "La bonne réponse est « DEFAULT ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-default.html",
-     "preuve": "default"
+     "explication": "PRIMARY KEY identifie chaque ligne de façon unique : elle combine UNIQUE et NOT NULL. Il n'y en a qu'une par table.",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
     },
     {
      "type": "qcm",
@@ -1183,9 +815,8 @@
       "VALIDATE",
       "RULE"
      ],
-     "explication": "La bonne réponse est « CHECK ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "check"
+     "explication": "CHECK limite les valeurs d'une colonne avec une condition, par exemple CHECK (score >= 0).",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
     },
     {
      "type": "qcm",
@@ -1197,9 +828,8 @@
       "MAKE INDEX",
       "FAST INDEX"
      ],
-     "explication": "La bonne réponse est « CREATE INDEX ».",
-     "source": "https://www.postgresql.org/docs/current/sql-createindex.html",
-     "preuve": "create index"
+     "explication": "CREATE INDEX crée un index sur une colonne, ce qui accélère les recherches et les tris, au prix d'un peu d'espace et de lenteur à l'écriture.",
+     "source": "https://www.postgresql.org/docs/current/sql-createindex.html"
     },
     {
      "type": "qcm",
@@ -1211,23 +841,8 @@
       "Trois",
       "Quatre"
      ],
-     "explication": "La bonne réponse est « Deux : avec ou sans noms de colonnes ».",
-     "source": "https://www.w3schools.com/sql/sql_insert.asp",
-     "preuve": "two ways"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quand peut-on omettre les noms de colonnes d'un INSERT INTO ?",
-     "code": null,
-     "choix": [
-      "Quand on fournit une valeur pour toutes les colonnes, dans l'ordre",
-      "Toujours",
-      "Jamais",
-      "Seulement pour une clé primaire"
-     ],
-     "explication": "La bonne réponse est « Quand on fournit une valeur pour toutes les colonnes, dans l'ordre ».",
-     "source": "https://www.w3schools.com/sql/sql_insert.asp",
-     "preuve": "omit the column names"
+     "explication": "INSERT INTO s'écrit de deux façons : en nommant les colonnes, ou sans les nommer si l'on fournit une valeur pour chaque colonne dans l'ordre de la table.",
+     "source": "https://www.w3schools.com/sql/sql_insert.asp"
     },
     {
      "type": "qcm",
@@ -1239,9 +854,8 @@
       "Seule la dernière ligne est supprimée",
       "Une erreur de syntaxe"
      ],
-     "explication": "La bonne réponse est « Toutes les lignes de la table sont supprimées ».",
-     "source": "https://www.w3schools.com/sql/sql_delete.asp",
-     "preuve": "all records in the table will be deleted"
+     "explication": "Sans clause WHERE, DELETE supprime toutes les lignes de la table. La structure de la table, elle, reste.",
+     "source": "https://www.w3schools.com/sql/sql_delete.asp"
     },
     {
      "type": "qcm",
@@ -1253,9 +867,8 @@
       "À nommer la table",
       "À sauvegarder les lignes"
      ],
-     "explication": "La bonne réponse est « À préciser quelles lignes supprimer ».",
-     "source": "https://www.w3schools.com/sql/sql_delete.asp",
-     "preuve": "which record(s) should be deleted"
+     "explication": "La clause WHERE d'un DELETE précise quelles lignes supprimer. Sans elle, tout est supprimé.",
+     "source": "https://www.w3schools.com/sql/sql_delete.asp"
     },
     {
      "type": "qcm",
@@ -1267,23 +880,8 @@
       "Le nombre de lignes",
       "L'ordre de tri"
      ],
-     "explication": "La bonne réponse est « Le type de données de la colonne ».",
-     "source": "https://www.w3schools.com/sql/sql_create_table.asp",
-     "preuve": "datatype"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quoi servent les contraintes SQL ?",
-     "code": null,
-     "choix": [
-      "À empêcher l'insertion de données invalides",
-      "À accélérer les requêtes",
-      "À créer des sauvegardes",
-      "À chiffrer les colonnes"
-     ],
-     "explication": "La bonne réponse est « À empêcher l'insertion de données invalides ».",
-     "source": "https://www.w3schools.com/sql/sql_constraints.asp",
-     "preuve": "invalid data"
+     "explication": "Le datatype indique le type de données de la colonne (INT, VARCHAR, DATE…). Il détermine ce qu'elle peut contenir.",
+     "source": "https://www.w3schools.com/sql/sql_create_table.asp"
     },
     {
      "type": "qcm",
@@ -1295,9 +893,8 @@
       "Seulement avec UPDATE",
       "Seulement avec SELECT"
      ],
-     "explication": "La bonne réponse est « À la création de la table ou ensuite avec ALTER TABLE ».",
-     "source": "https://www.w3schools.com/sql/sql_constraints.asp",
-     "preuve": "ALTER TABLE"
+     "explication": "On peut définir une contrainte à la création de la table (CREATE TABLE) ou après, avec ALTER TABLE.",
+     "source": "https://www.w3schools.com/sql/sql_constraints.asp"
     },
     {
      "type": "qcm",
@@ -1309,9 +906,8 @@
       "Seulement une fois",
       "Seulement pour du texte"
      ],
-     "explication": "La bonne réponse est « Non ».",
-     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
-     "preuve": "cannot contain NULL"
+     "explication": "Une clé primaire ne peut pas contenir NULL : chaque ligne doit être identifiable.",
+     "source": "https://www.w3schools.com/sql/sql_primarykey.asp"
     },
     {
      "type": "qcm",
@@ -1323,23 +919,8 @@
       "Deux au maximum",
       "Autant que l'on veut"
      ],
-     "explication": "La bonne réponse est « Une seule, éventuellement composée de plusieurs colonnes ».",
-     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
-     "preuve": "only ONE PRIMARY KEY"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Une clé primaire combine quelles contraintes ?",
-     "code": null,
-     "choix": [
-      "UNIQUE et NOT NULL",
-      "CHECK et DEFAULT",
-      "FOREIGN et UNIQUE",
-      "INDEX et NOT NULL"
-     ],
-     "explication": "La bonne réponse est « UNIQUE et NOT NULL ».",
-     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
-     "preuve": "UNIQUE constraint"
+     "explication": "Une table n'a qu'une seule clé primaire, mais elle peut porter sur plusieurs colonnes combinées (clé composée).",
+     "source": "https://www.w3schools.com/sql/sql_primarykey.asp"
     },
     {
      "type": "qcm",
@@ -1351,9 +932,8 @@
       "Un index temporaire",
       "Une vue"
      ],
-     "explication": "La bonne réponse est « La clé primaire d'une autre table ».",
-     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp",
-     "preuve": "refers to the PRIMARY KEY in another table"
+     "explication": "Une clé étrangère contient une valeur qui doit exister comme clé primaire dans une autre table. Elle crée le lien entre les deux.",
+     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp"
     },
     {
      "type": "qcm",
@@ -1365,9 +945,8 @@
       "La table racine",
       "La table vue"
      ],
-     "explication": "La bonne réponse est « La table enfant ».",
-     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp",
-     "preuve": "child table"
+     "explication": "La table qui contient la clé étrangère est la table enfant ; la table qu'elle référence est la table parente.",
+     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/sql-insert.html"
@@ -1386,7 +965,7 @@
       "TOTAL()",
       "NUMBER()"
      ],
-     "explication": "COUNT compte les lignes."
+     "explication": "COUNT() compte les lignes d'un résultat ou d'un groupe. COUNT(*) compte toutes les lignes, y compris celles avec des valeurs NULL."
     },
     {
      "type": "qcm",
@@ -1398,19 +977,7 @@
       "AVERAGE()",
       "MID()"
      ],
-     "explication": "AVG calcule la moyenne."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle clause regroupe les lignes ?",
-     "code": "SELECT parcours, COUNT(*)\nFROM badges\n______ parcours;",
-     "choix": [
-      "GROUP BY",
-      "ORDER BY",
-      "SORT",
-      "SET"
-     ],
-     "explication": "GROUP BY regroupe pour les agrégats."
+     "explication": "AVG() calcule la moyenne des valeurs d'une colonne numérique, en ignorant les NULL."
     },
     {
      "type": "qcm",
@@ -1422,7 +989,7 @@
       "FILTER",
       "AFTER"
      ],
-     "explication": "HAVING filtre les groupes."
+     "explication": "HAVING filtre les groupes après un GROUP BY, ce que WHERE ne peut pas faire, puisqu'il agit avant le regroupement."
     },
     {
      "type": "qcm",
@@ -1434,9 +1001,8 @@
       "BIGGEST()",
       "HIGH()"
      ],
-     "explication": "La bonne réponse est « MAX() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "max"
+     "explication": "MAX() renvoie la plus grande valeur d'une colonne. Avec GROUP BY, il renvoie la plus grande valeur de chaque groupe.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1448,23 +1014,8 @@
       "SMALL()",
       "FLOOR()"
      ],
-     "explication": "La bonne réponse est « MIN() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "min"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction additionne des valeurs ?",
-     "code": null,
-     "choix": [
-      "SUM()",
-      "ADD()",
-      "TOTAL()",
-      "PLUS()"
-     ],
-     "explication": "La bonne réponse est « SUM() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "sum"
+     "explication": "MIN() renvoie la plus petite valeur d'une colonne ou d'un groupe. Il fonctionne aussi avec du texte et des dates.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1476,9 +1027,8 @@
       "Les colonnes",
       "Les tables"
      ],
-     "explication": "La bonne réponse est « Toutes les lignes ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "count(*)"
+     "explication": "COUNT(*) compte toutes les lignes, y compris celles qui contiennent des NULL.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1490,9 +1040,8 @@
       "Les doublons",
       "Les colonnes"
      ],
-     "explication": "La bonne réponse est « Les lignes où la colonne n'est pas NULL ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "count"
+     "explication": "COUNT(colonne) ne compte que les lignes pour lesquelles la colonne n'est pas NULL.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1504,9 +1053,8 @@
       "Les NULL",
       "Toutes les lignes"
      ],
-     "explication": "La bonne réponse est « Les valeurs distinctes non nulles ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "distinct"
+     "explication": "COUNT(DISTINCT colonne) compte les valeurs différentes, sans doublons ni NULL.",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html"
     },
     {
      "type": "qcm",
@@ -1518,23 +1066,8 @@
       "Ensemble",
       "Sans ordre précis"
      ],
-     "explication": "La bonne réponse est « WHERE d'abord, puis GROUP BY ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "group by"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle requête compte les joueurs par parcours ?",
-     "code": null,
-     "choix": [
-      "SELECT parcours, COUNT(*) FROM joueurs GROUP BY parcours;",
-      "SELECT COUNT(*) BY parcours FROM joueurs;",
-      "SELECT parcours COUNT FROM joueurs;",
-      "GROUP parcours COUNT(*) FROM joueurs;"
-     ],
-     "explication": "La bonne réponse est « SELECT parcours, COUNT(*) FROM joueurs GROUP BY parcours; ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "group by"
+     "explication": "WHERE filtre les lignes avant le regroupement ; GROUP BY regroupe ensuite ; HAVING filtre les groupes.",
+     "source": "https://www.postgresql.org/docs/current/sql-select.html"
     },
     {
      "type": "qcm",
@@ -1546,9 +1079,8 @@
       "Seulement avec HAVING",
       "Seulement avec ORDER BY"
      ],
-     "explication": "La bonne réponse est « Oui, sauf dépendance fonctionnelle ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "group by"
+     "explication": "Dans un SELECT avec GROUP BY, chaque colonne doit être dans GROUP BY ou dans une fonction d'agrégation, sauf si elle dépend fonctionnellement des colonnes groupées.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -1560,9 +1092,8 @@
       "JOIN_ALL()",
       "TEXT_SUM()"
      ],
-     "explication": "La bonne réponse est « STRING_AGG() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "string_agg"
+     "explication": "STRING_AGG(colonne, séparateur) concatène les valeurs d'un groupe en un seul texte. En MySQL, la fonction équivalente est GROUP_CONCAT.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1574,23 +1105,8 @@
       "Renvoie NULL toujours",
       "Provoque une erreur"
      ],
-     "explication": "La bonne réponse est « Les ignore ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "null"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle clause filtre les groupes, par exemple COUNT(*) > 5 ?",
-     "code": null,
-     "choix": [
-      "HAVING",
-      "WHERE",
-      "FILTER BY",
-      "GROUP IF"
-     ],
-     "explication": "La bonne réponse est « HAVING ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "having"
+     "explication": "AVG() ignore les valeurs NULL : la moyenne ne porte que sur les valeurs renseignées.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1602,9 +1118,8 @@
       "INDEX()",
       "LINE()"
      ],
-     "explication": "La bonne réponse est « ROW_NUMBER() ».",
-     "source": "https://www.postgresql.org/docs/current/functions-window.html",
-     "preuve": "row_number"
+     "explication": "ROW_NUMBER() numérote les lignes d'un résultat, éventuellement par partition. C'est une fonction de fenêtre, utilisée avec OVER.",
+     "source": "https://www.postgresql.org/docs/current/functions-window.html"
     },
     {
      "type": "qcm",
@@ -1616,9 +1131,8 @@
       "FRAME ON",
       "SPAN BY"
      ],
-     "explication": "La bonne réponse est « OVER ».",
-     "source": "https://www.postgresql.org/docs/current/tutorial-window.html",
-     "preuve": "over"
+     "explication": "OVER définit la fenêtre d'analyse d'une fonction de fenêtre : PARTITION BY pour les groupes, ORDER BY pour l'ordre.",
+     "source": "https://www.postgresql.org/docs/current/tutorial-window.html"
     },
     {
      "type": "qcm",
@@ -1630,23 +1144,8 @@
       "Une erreur",
       "1"
      ],
-     "explication": "La bonne réponse est « 0 ».",
-     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html",
-     "preuve": "count"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle clause filtre les lignes avant le regroupement ?",
-     "code": null,
-     "choix": [
-      "WHERE",
-      "HAVING",
-      "ORDER BY",
-      "LIMIT"
-     ],
-     "explication": "La bonne réponse est « WHERE ».",
-     "source": "https://www.postgresql.org/docs/current/sql-select.html",
-     "preuve": "where"
+     "explication": "COUNT(*) sur une table vide renvoie 0, pas NULL : il y a zéro ligne à compter.",
+     "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
     },
     {
      "type": "qcm",
@@ -1658,9 +1157,8 @@
       "La moyenne d'une colonne",
       "La valeur maximale"
      ],
-     "explication": "La bonne réponse est « Le nombre de lignes qui répondent à un critère ».",
-     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
-     "preuve": "number of rows"
+     "explication": "COUNT() renvoie le nombre de lignes qui répondent à un critère. On peut le combiner avec WHERE pour compter un sous-ensemble.",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp"
     },
     {
      "type": "qcm",
@@ -1672,9 +1170,8 @@
       "La plus grande valeur",
       "La somme"
      ],
-     "explication": "La bonne réponse est « La moyenne d'une colonne numérique ».",
-     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
-     "preuve": "average value"
+     "explication": "AVG() renvoie la moyenne d'une colonne numérique, en ignorant les NULL.",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp"
     },
     {
      "type": "qcm",
@@ -1686,37 +1183,21 @@
       "Le nombre de lignes",
       "Le minimum"
      ],
-     "explication": "La bonne réponse est « La somme totale d'une colonne numérique ».",
-     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
-     "preuve": "total sum"
+     "explication": "SUM() renvoie la somme des valeurs d'une colonne numérique. Les NULL sont ignorés.",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Que renvoie la fonction MIN() ?",
+     "enonce": "Que renvoie SELECT COUNT(*) FROM joueurs WHERE score > 100 ?",
      "code": null,
      "choix": [
-      "La plus petite valeur de la colonne",
-      "La première ligne",
-      "Le nombre de lignes",
-      "La somme"
+      "Le nombre de joueurs dont le score dépasse 100",
+      "La somme des scores",
+      "Le plus grand score",
+      "La liste des joueurs"
      ],
-     "explication": "La bonne réponse est « La plus petite valeur de la colonne ».",
-     "source": "https://www.w3schools.com/sql/sql_min_max.asp",
-     "preuve": "smallest value"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Avec quels types de données MIN() fonctionne-t-il ?",
-     "code": null,
-     "choix": [
-      "Numériques, chaînes et dates",
-      "Seulement numériques",
-      "Seulement dates",
-      "Seulement chaînes"
-     ],
-     "explication": "La bonne réponse est « Numériques, chaînes et dates ».",
-     "source": "https://www.w3schools.com/sql/sql_min_max.asp",
-     "preuve": "numeric, string, and date"
+     "explication": "WHERE filtre d'abord les lignes (score > 100), puis COUNT(*) compte celles qui restent : le résultat est le nombre de joueurs dépassant 100.",
+     "source": "https://www.w3schools.com/sql/sql_min_max.asp"
     },
     {
      "type": "qcm",
@@ -1728,9 +1209,8 @@
       "À filtrer les lignes avant lecture",
       "À joindre deux tables"
      ],
-     "explication": "La bonne réponse est « À regrouper les lignes ayant les mêmes valeurs ».",
-     "source": "https://www.w3schools.com/sql/sql_groupby.asp",
-     "preuve": "same values into summary rows"
+     "explication": "GROUP BY regroupe les lignes qui ont les mêmes valeurs en lignes de synthèse, pour calculer par exemple le nombre de clients par pays.",
+     "source": "https://www.w3schools.com/sql/sql_groupby.asp"
     },
     {
      "type": "qcm",
@@ -1742,9 +1222,8 @@
       "Des contraintes",
       "Des index"
      ],
-     "explication": "La bonne réponse est « Des fonctions d'agrégation ».",
-     "source": "https://www.w3schools.com/sql/sql_groupby.asp",
-     "preuve": "aggregate functions"
+     "explication": "GROUP BY s'utilise presque toujours avec des fonctions d'agrégation (COUNT, SUM, AVG, MIN, MAX), qui calculent une valeur par groupe.",
+     "source": "https://www.w3schools.com/sql/sql_groupby.asp"
     },
     {
      "type": "qcm",
@@ -1756,23 +1235,8 @@
       "Pendant la jointure",
       "Après le tri"
      ],
-     "explication": "La bonne réponse est « Après le regroupement ».",
-     "source": "https://www.w3schools.com/sql/sql_having.asp",
-     "preuve": "after the aggregation"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que filtre WHERE par rapport à HAVING ?",
-     "code": null,
-     "choix": [
-      "Les lignes individuelles, avant le regroupement",
-      "Les groupes après agrégation",
-      "Les colonnes",
-      "Les tables"
-     ],
-     "explication": "La bonne réponse est « Les lignes individuelles, avant le regroupement ».",
-     "source": "https://www.w3schools.com/sql/sql_having.asp",
-     "preuve": "before grouping"
+     "explication": "HAVING filtre après le regroupement, ce qui permet d'utiliser des fonctions d'agrégation dans la condition. WHERE ne le permet pas.",
+     "source": "https://www.w3schools.com/sql/sql_having.asp"
     },
     {
      "type": "qcm",
@@ -1784,9 +1248,8 @@
       "À trier un résultat",
       "À créer une table"
      ],
-     "explication": "La bonne réponse est « À vérifier si une sous-requête renvoie des lignes ».",
-     "source": "https://www.w3schools.com/sql/sql_exists.asp",
-     "preuve": "subquery returns any rows"
+     "explication": "EXISTS teste si la sous-requête renvoie au moins une ligne. Il sert à vérifier l'existence de lignes liées.",
+     "source": "https://www.w3schools.com/sql/sql_exists.asp"
     },
     {
      "type": "qcm",
@@ -1798,9 +1261,8 @@
       "NULL",
       "Le nombre de lignes"
      ],
-     "explication": "La bonne réponse est « TRUE ».",
-     "source": "https://www.w3schools.com/sql/sql_exists.asp",
-     "preuve": "at least one row"
+     "explication": "EXISTS renvoie TRUE dès que la sous-requête renvoie au moins une ligne, et FALSE sinon.",
+     "source": "https://www.w3schools.com/sql/sql_exists.asp"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
@@ -1819,7 +1281,7 @@
       "OUTER JOIN",
       "SELF JOIN"
      ],
-     "explication": "INNER JOIN garde l'intersection."
+     "explication": "INNER JOIN ne garde que les lignes qui ont une correspondance dans les deux tables. Les lignes sans correspondance disparaissent du résultat."
     },
     {
      "type": "qcm",
@@ -1831,19 +1293,7 @@
       "Un alias",
       "Un commentaire"
      ],
-     "explication": "La clé étrangère référence une autre table."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quel mot-clé précise la condition de jointure ?",
-     "code": "SELECT * FROM parties\nJOIN joueurs ______ joueurs.id = parties.joueur_id;",
-     "choix": [
-      "ON",
-      "IF",
-      "BY",
-      "WITH"
-     ],
-     "explication": "ON précise la condition de jointure."
+     "explication": "Une clé étrangère relie deux tables : elle contient la clé primaire d'une autre table et garantit que la valeur référencée existe."
     },
     {
      "type": "qcm",
@@ -1855,35 +1305,20 @@
       "Garde toutes les lignes de la table de droite",
       "Supprime les doublons"
      ],
-     "explication": "LEFT JOIN conserve toute la table de gauche."
+     "explication": "LEFT JOIN garde toutes les lignes de la table de gauche. Quand il n'y a pas de correspondance à droite, les colonnes de droite valent NULL."
     },
     {
      "type": "qcm",
-     "enonce": "Quelle jointure garde toutes les lignes de la table de droite ?",
+     "enonce": "Quelle commande supprime une vue ?",
      "code": null,
      "choix": [
-      "RIGHT JOIN",
-      "LEFT JOIN",
-      "INNER JOIN",
-      "CROSS JOIN"
+      "DROP VIEW",
+      "DELETE VIEW",
+      "REMOVE VIEW",
+      "CLEAR VIEW"
      ],
-     "explication": "La bonne réponse est « RIGHT JOIN ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "right"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle jointure garde toutes les lignes des deux tables ?",
-     "code": null,
-     "choix": [
-      "FULL JOIN",
-      "INNER JOIN",
-      "SIDE JOIN",
-      "DUAL JOIN"
-     ],
-     "explication": "La bonne réponse est « FULL JOIN ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "full"
+     "explication": "DROP VIEW supprime une vue. La vue n'est qu'une requête enregistrée : les tables sous-jacentes ne sont pas touchées.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -1895,9 +1330,8 @@
       "Garde la table de gauche",
       "Supprime les doublons"
      ],
-     "explication": "La bonne réponse est « Produit toutes les combinaisons de lignes ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "cross"
+     "explication": "CROSS JOIN associe chaque ligne d'une table à chaque ligne de l'autre : avec 3 et 4 lignes, on obtient 12 combinaisons. Il n'a pas de condition de jointure.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -1909,9 +1343,8 @@
       "Avec UNION",
       "Avec CROSS ONLY"
      ],
-     "explication": "La bonne réponse est « En utilisant deux alias différents ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "alias"
+     "explication": "Pour joindre une table à elle-même, on lui donne deux alias différents, comme si c'étaient deux tables. C'est utile pour une hiérarchie (employé et chef).",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -1923,23 +1356,21 @@
       "EQUAL",
       "MATCH"
      ],
-     "explication": "La bonne réponse est « USING ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "using"
+     "explication": "USING (colonne) remplace la condition ON quand les deux tables ont une colonne du même nom : la colonne n'apparaît alors qu'une seule fois dans le résultat.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
-     "enonce": "À quel type de jointure correspond JOIN seul ?",
+     "enonce": "Que contiennent les colonnes de droite quand un LEFT JOIN ne trouve pas de correspondance ?",
      "code": null,
      "choix": [
-      "INNER JOIN",
-      "LEFT JOIN",
-      "FULL JOIN",
-      "CROSS JOIN"
+      "NULL",
+      "0",
+      "Une chaîne vide",
+      "La dernière valeur connue"
      ],
-     "explication": "La bonne réponse est « INNER JOIN ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "inner"
+     "explication": "Quand un LEFT JOIN ne trouve pas de correspondance à droite, les colonnes de la table de droite sont remplies par NULL.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -1951,23 +1382,8 @@
       "Une vue",
       "Une table temporaire"
      ],
-     "explication": "La bonne réponse est « Une requête imbriquée dans une autre ».",
-     "source": "https://www.postgresql.org/docs/current/functions-subquery.html",
-     "preuve": "subquery"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle expression teste l'existence de résultats d'une sous-requête ?",
-     "code": null,
-     "choix": [
-      "EXISTS",
-      "HAS",
-      "FOUND",
-      "CONTAINS"
-     ],
-     "explication": "La bonne réponse est « EXISTS ».",
-     "source": "https://www.postgresql.org/docs/current/functions-subquery.html",
-     "preuve": "exists"
+     "explication": "Une sous-requête est une requête imbriquée dans une autre. Elle peut apparaître dans WHERE, FROM ou SELECT.",
+     "source": "https://www.postgresql.org/docs/current/functions-subquery.html"
     },
     {
      "type": "qcm",
@@ -1979,9 +1395,8 @@
       "Un alias",
       "Un snippet"
      ],
-     "explication": "La bonne réponse est « Une vue (VIEW) ».",
-     "source": "https://www.postgresql.org/docs/current/sql-createview.html",
-     "preuve": "view"
+     "explication": "Une vue enregistre une requête sous un nom : on peut ensuite l'interroger comme une table, sans stocker les données séparément.",
+     "source": "https://www.postgresql.org/docs/current/sql-createview.html"
     },
     {
      "type": "qcm",
@@ -1993,23 +1408,8 @@
       "NEW VIEW",
       "ADD VIEW"
      ],
-     "explication": "La bonne réponse est « CREATE VIEW ».",
-     "source": "https://www.postgresql.org/docs/current/sql-createview.html",
-     "preuve": "create view"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que sont les expressions WITH (CTE) ?",
-     "code": null,
-     "choix": [
-      "Des requêtes nommées temporaires",
-      "Des index",
-      "Des vues permanentes",
-      "Des procédures stockées"
-     ],
-     "explication": "La bonne réponse est « Des requêtes nommées temporaires ».",
-     "source": "https://www.postgresql.org/docs/current/queries-with.html",
-     "preuve": "with"
+     "explication": "CREATE VIEW nom AS SELECT ... crée une vue, c'est-à-dire une requête enregistrée sous un nom.",
+     "source": "https://www.postgresql.org/docs/current/sql-createview.html"
     },
     {
      "type": "trou",
@@ -2021,9 +1421,8 @@
       "LET",
       "DEFINE"
      ],
-     "explication": "La bonne réponse est « WITH ».",
-     "source": "https://www.postgresql.org/docs/current/queries-with.html",
-     "preuve": "with"
+     "explication": "WITH introduit une expression de table commune (CTE) : une requête nommée, valable le temps de la requête principale, qui rend le SQL plus lisible.",
+     "source": "https://www.postgresql.org/docs/current/queries-with.html"
     },
     {
      "type": "qcm",
@@ -2035,23 +1434,8 @@
       "Chiffrer la colonne",
       "Compter les lignes"
      ],
-     "explication": "La bonne réponse est « Garantir que la valeur existe dans la table référencée ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "foreign key"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait ON DELETE CASCADE ?",
-     "code": null,
-     "choix": [
-      "Supprime aussi les lignes liées",
-      "Interdit la suppression",
-      "Ignore la suppression",
-      "Renomme la ligne"
-     ],
-     "explication": "La bonne réponse est « Supprime aussi les lignes liées ».",
-     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
-     "preuve": "cascade"
+     "explication": "La clé étrangère garantit l'intégrité : on ne peut pas référencer une valeur qui n'existe pas dans la table parente.",
+     "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
     },
     {
      "type": "qcm",
@@ -2063,9 +1447,8 @@
       "CROSS JOIN … IS EMPTY",
       "FULL JOIN … NOT NULL"
      ],
-     "explication": "La bonne réponse est « LEFT JOIN … WHERE parties.id IS NULL ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "left"
+     "explication": "Le LEFT JOIN garde tous les joueurs, et pour ceux sans partie les colonnes de parties valent NULL. Le filtre WHERE parties.id IS NULL ne garde que ceux-là.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -2077,9 +1460,8 @@
       "Une jointure naturelle",
       "Une jointure à gauche"
      ],
-     "explication": "La bonne réponse est « Une jointure croisée filtrée par la clause WHERE ».",
-     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
-     "preuve": "cross"
+     "explication": "Lister deux tables dans FROM sépare par une virgule produit un produit cartésien ; la clause WHERE filtre ensuite les lignes liées. C'est l'ancienne écriture d'une jointure.",
+     "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
     },
     {
      "type": "qcm",
@@ -2091,23 +1473,8 @@
       "À trier une table",
       "À supprimer des doublons"
      ],
-     "explication": "La bonne réponse est « À combiner des lignes de plusieurs tables selon une colonne liée ».",
-     "source": "https://www.w3schools.com/sql/sql_join.asp",
-     "preuve": "combine rows from two or more tables"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie un INNER JOIN ?",
-     "code": null,
-     "choix": [
-      "Seulement les lignes qui correspondent dans les deux tables",
-      "Toutes les lignes de gauche",
-      "Toutes les lignes de droite",
-      "Toutes les lignes des deux tables"
-     ],
-     "explication": "La bonne réponse est « Seulement les lignes qui correspondent dans les deux tables ».",
-     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
-     "preuve": "matching values in both tables"
+     "explication": "JOIN combine les lignes de plusieurs tables à partir d'une colonne qui les relie, par exemple l'identifiant du client.",
+     "source": "https://www.w3schools.com/sql/sql_join.asp"
     },
     {
      "type": "qcm",
@@ -2119,9 +1486,8 @@
       "Seulement avec LEFT",
       "Seulement avec ON"
      ],
-     "explication": "La bonne réponse est « Oui, INNER est le type par défaut ».",
-     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
-     "preuve": "default join type"
+     "explication": "JOIN seul est un INNER JOIN : INNER est le type de jointure par défaut, donc le mot est facultatif.",
+     "source": "https://www.w3schools.com/sql/sql_join_inner.asp"
     },
     {
      "type": "qcm",
@@ -2133,9 +1499,8 @@
       "À nommer la table",
       "À limiter les lignes"
      ],
-     "explication": "La bonne réponse est « À préciser la condition de correspondance ».",
-     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
-     "preuve": "matching condition"
+     "explication": "ON précise la condition de correspondance entre les deux tables, par exemple clients.id = commandes.client_id.",
+     "source": "https://www.w3schools.com/sql/sql_join_inner.asp"
     },
     {
      "type": "qcm",
@@ -2147,23 +1512,8 @@
       "Toutes les lignes de droite",
       "Aucune ligne"
      ],
-     "explication": "La bonne réponse est « Toutes les lignes de gauche et celles de droite qui correspondent ».",
-     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
-     "preuve": "all rows from the left table"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que contiennent les colonnes de droite quand LEFT JOIN ne trouve pas de correspondance ?",
-     "code": null,
-     "choix": [
-      "NULL",
-      "0",
-      "Une chaîne vide",
-      "La dernière valeur connue"
-     ],
-     "explication": "La bonne réponse est « NULL ».",
-     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
-     "preuve": "will be NULL"
+     "explication": "LEFT JOIN garde toutes les lignes de la table de gauche, avec les colonnes de droite remplies par NULL quand il n'y a pas de correspondance.",
+     "source": "https://www.w3schools.com/sql/sql_join_left.asp"
     },
     {
      "type": "qcm",
@@ -2175,9 +1525,8 @@
       "Seulement en MySQL",
       "Seulement avec ON"
      ],
-     "explication": "La bonne réponse est « Non, LEFT JOIN et LEFT OUTER JOIN sont équivalents ».",
-     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
-     "preuve": "OUTER keyword is optional"
+     "explication": "Le mot OUTER est facultatif : LEFT JOIN et LEFT OUTER JOIN sont équivalents.",
+     "source": "https://www.w3schools.com/sql/sql_join_left.asp"
     },
     {
      "type": "qcm",
@@ -2189,9 +1538,8 @@
       "Seulement les lignes communes",
       "Aucune ligne"
      ],
-     "explication": "La bonne réponse est « Toutes les lignes de droite et celles de gauche qui correspondent ».",
-     "source": "https://www.w3schools.com/sql/sql_join_right.asp",
-     "preuve": "all rows from the right table"
+     "explication": "RIGHT JOIN garde toutes les lignes de la table de droite et les lignes de gauche qui correspondent. C'est le symétrique de LEFT JOIN.",
+     "source": "https://www.w3schools.com/sql/sql_join_right.asp"
     },
     {
      "type": "qcm",
@@ -2203,37 +1551,21 @@
       "Seulement la table de gauche",
       "Seulement la table de droite"
      ],
-     "explication": "La bonne réponse est « Toutes les lignes dès qu'il y a correspondance dans l'une ou l'autre table ».",
-     "source": "https://www.w3schools.com/sql/sql_join_full.asp",
-     "preuve": "match in either the left or right"
+     "explication": "FULL JOIN garde toutes les lignes des deux tables : celles qui correspondent sont associées, les autres sont complétées par des NULL.",
+     "source": "https://www.w3schools.com/sql/sql_join_full.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Qu'est-ce qu'une auto-jointure (self join) ?",
+     "enonce": "Quel opérateur ne garde que les lignes communes à deux requêtes ?",
      "code": null,
      "choix": [
-      "Une jointure d'une table avec elle-même",
-      "Une jointure sans condition",
-      "Une jointure de trois tables",
-      "Une jointure impossible"
+      "INTERSECT",
+      "UNION",
+      "JOIN",
+      "COMMON"
      ],
-     "explication": "La bonne réponse est « Une jointure d'une table avec elle-même ».",
-     "source": "https://www.w3schools.com/sql/sql_join_self.asp",
-     "preuve": "joined with itself"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait UNION des doublons ?",
-     "code": null,
-     "choix": [
-      "Il les supprime automatiquement",
-      "Il les garde",
-      "Il les compte",
-      "Il les trie"
-     ],
-     "explication": "La bonne réponse est « Il les supprime automatiquement ».",
-     "source": "https://www.w3schools.com/sql/sql_union.asp",
-     "preuve": "removes duplicate rows"
+     "explication": "INTERSECT ne garde que les lignes présentes dans les résultats des deux requêtes. UNION les combine, EXCEPT retire celles de la seconde.",
+     "source": "https://www.w3schools.com/sql/sql_union.asp"
     },
     {
      "type": "qcm",
@@ -2245,9 +1577,8 @@
       "Le même nombre de lignes",
       "Un index commun"
      ],
-     "explication": "La bonne réponse est « Le même nombre de colonnes, de types similaires et dans le même ordre ».",
-     "source": "https://www.w3schools.com/sql/sql_union.asp",
-     "preuve": "same number of columns"
+     "explication": "Pour UNION, chaque SELECT doit avoir le même nombre de colonnes, de types compatibles et dans le même ordre.",
+     "source": "https://www.w3schools.com/sql/sql_union.asp"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"

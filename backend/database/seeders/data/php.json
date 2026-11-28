@@ -17,7 +17,7 @@
       "<%",
       "<script php>"
      ],
-     "explication": "Un bloc PHP s'ouvre avec <?php."
+     "explication": "Un bloc PHP s'ouvre avec <?php et se ferme avec ?>. Sans cette balise d'ouverture, le serveur affiche le texte tel quel sans l'exécuter."
     },
     {
      "type": "qcm",
@@ -29,19 +29,7 @@
       "Par #",
       "Par var"
      ],
-     "explication": "Les variables PHP commencent par un dollar."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle instruction affiche du texte ?",
-     "code": "______ 'Bonjour Codly';",
-     "choix": [
-      "echo",
-      "say",
-      "write",
-      "show"
-     ],
-     "explication": "echo affiche du texte."
+     "explication": "Toutes les variables PHP commencent par le signe $, suivi du nom : $nom, $age. Sans le dollar, PHP chercherait une constante."
     },
     {
      "type": "qcm",
@@ -53,7 +41,7 @@
       ":",
       "!"
      ],
-     "explication": "Chaque instruction se termine par un point-virgule."
+     "explication": "Chaque instruction PHP se termine par un point-virgule. Un point-virgule oublié provoque une erreur de syntaxe."
     },
     {
      "type": "qcm",
@@ -65,23 +53,8 @@
       "inspect()",
       "dump_var()"
      ],
-     "explication": "La bonne réponse est « var_dump() ».",
-     "source": "https://www.php.net/manual/en/function.var-dump.php",
-     "preuve": "var_dump"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment écrit-on un commentaire sur une ligne en PHP ?",
-     "code": null,
-     "choix": [
-      "// commentaire",
-      "-- commentaire",
-      "<!-- commentaire -->",
-      "' commentaire"
-     ],
-     "explication": "La bonne réponse est « // commentaire ».",
-     "source": "https://www.php.net/manual/en/language.basic-syntax.comments.php",
-     "preuve": "//"
+     "explication": "var_dump() affiche le type et la valeur d'une variable, y compris le contenu d'un tableau ou d'un objet. C'est l'outil de base pour déboguer en PHP.",
+     "source": "https://www.php.net/manual/en/function.var-dump.php"
     },
     {
      "type": "qcm",
@@ -93,9 +66,8 @@
       "constant NOM = 5;",
       "let NOM = 5;"
      ],
-     "explication": "La bonne réponse est « const NOM = 5; ou define('NOM', 5); ».",
-     "source": "https://www.php.net/manual/en/language.constants.syntax.php",
-     "preuve": "define"
+     "explication": "Une constante se définit avec define('NOM', 5) ou avec le mot-clé const. Une fois définie, elle ne peut plus être modifiée, et son nom n'est pas précédé de $.",
+     "source": "https://www.php.net/manual/en/language.constants.syntax.php"
     },
     {
      "type": "qcm",
@@ -107,23 +79,8 @@
       "import",
       "load"
      ],
-     "explication": "La bonne réponse est « require ».",
-     "source": "https://www.php.net/manual/en/function.require.php",
-     "preuve": "fatal"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle différence entre include et require ?",
-     "code": null,
-     "choix": [
-      "require arrête le script si le fichier manque",
-      "include est plus rapide",
-      "require n'inclut qu'une fois",
-      "Aucune"
-     ],
-     "explication": "La bonne réponse est « require arrête le script si le fichier manque ».",
-     "source": "https://www.php.net/manual/en/function.require.php",
-     "preuve": "fatal"
+     "explication": "require inclut un fichier et arrête le script avec une erreur fatale s'il est introuvable. include, lui, ne produit qu'un avertissement et continue.",
+     "source": "https://www.php.net/manual/en/function.require.php"
     },
     {
      "type": "qcm",
@@ -135,9 +92,8 @@
       "defined()",
       "is_set()"
      ],
-     "explication": "La bonne réponse est « isset() ».",
-     "source": "https://www.php.net/manual/en/function.isset.php",
-     "preuve": "isset"
+     "explication": "isset() renvoie true si la variable existe et n'est pas null. Elle ne provoque pas d'erreur sur une variable non définie.",
+     "source": "https://www.php.net/manual/en/function.isset.php"
     },
     {
      "type": "qcm",
@@ -149,9 +105,8 @@
       "blank()",
       "is_empty()"
      ],
-     "explication": "La bonne réponse est « empty() ».",
-     "source": "https://www.php.net/manual/en/function.empty.php",
-     "preuve": "empty"
+     "explication": "empty() renvoie true si la variable est vide : non définie, 0, \"\", \"0\", null, false ou tableau vide.",
+     "source": "https://www.php.net/manual/en/function.empty.php"
     },
     {
      "type": "qcm",
@@ -163,23 +118,8 @@
       "stop",
       "quit"
      ],
-     "explication": "La bonne réponse est « exit ».",
-     "source": "https://www.php.net/manual/en/function.exit.php",
-     "preuve": "exit"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel nom PHP désigne le type vrai ou faux ?",
-     "code": null,
-     "choix": [
-      "bool",
-      "bit",
-      "flag",
-      "logic"
-     ],
-     "explication": "La bonne réponse est « bool ».",
-     "source": "https://www.php.net/manual/en/language.types.boolean.php",
-     "preuve": "boolean"
+     "explication": "exit termine immédiatement le script, éventuellement en affichant un message. die() est son synonyme.",
+     "source": "https://www.php.net/manual/en/function.exit.php"
     },
     {
      "type": "qcm",
@@ -191,9 +131,8 @@
       "type()",
       "whatis()"
      ],
-     "explication": "La bonne réponse est « gettype() ».",
-     "source": "https://www.php.net/manual/en/function.gettype.php",
-     "preuve": "gettype"
+     "explication": "gettype() renvoie le nom du type d'une variable : \"integer\", \"string\", \"array\"… PHP n'a pas d'opérateur typeof.",
+     "source": "https://www.php.net/manual/en/function.gettype.php"
     },
     {
      "type": "qcm",
@@ -205,23 +144,8 @@
       "parseInt()",
       "integer()"
      ],
-     "explication": "La bonne réponse est « intval() ».",
-     "source": "https://www.php.net/manual/en/function.intval.php",
-     "preuve": "intval"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle superglobale donne des informations sur le serveur ?",
-     "code": null,
-     "choix": [
-      "$_SERVER",
-      "$_HOST",
-      "$_SYS",
-      "$_INFO"
-     ],
-     "explication": "La bonne réponse est « $_SERVER ».",
-     "source": "https://www.php.net/manual/en/reserved.variables.server.php",
-     "preuve": "$_SERVER"
+     "explication": "intval() convertit une valeur en entier : intval(\"42abc\") donne 42. Le transtypage (int) fait la même chose.",
+     "source": "https://www.php.net/manual/en/function.intval.php"
     },
     {
      "type": "qcm",
@@ -233,9 +157,8 @@
       "<%= $x %>",
       "<?php= $x ?>"
      ],
-     "explication": "La bonne réponse est « <?= $x ?> ».",
-     "source": "https://www.php.net/manual/en/language.basic-syntax.phpmode.php",
-     "preuve": "short"
+     "explication": "<?= $x ?> est la forme courte pour afficher une valeur : elle équivaut à <?php echo $x; ?>. Elle est très utilisée dans les gabarits HTML.",
+     "source": "https://www.php.net/manual/en/language.basic-syntax.phpmode.php"
     },
     {
      "type": "qcm",
@@ -247,23 +170,8 @@
       "now()",
       "datetime()"
      ],
-     "explication": "La bonne réponse est « date() ».",
-     "source": "https://www.php.net/manual/en/function.date.php",
-     "preuve": "date"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait die() ?",
-     "code": null,
-     "choix": [
-      "Affiche un message et arrête le script",
-      "Détruit une variable",
-      "Ferme le navigateur",
-      "Renvoie null"
-     ],
-     "explication": "La bonne réponse est « Affiche un message et arrête le script ».",
-     "source": "https://www.php.net/manual/en/function.die.php",
-     "preuve": "exit"
+     "explication": "date('Y-m-d') renvoie la date du jour au format demandé. Les lettres du format (Y, m, d…) indiquent quelles parties afficher.",
+     "source": "https://www.php.net/manual/en/function.date.php"
     },
     {
      "type": "qcm",
@@ -275,9 +183,8 @@
       "print_var()",
       "dump_php()"
      ],
-     "explication": "La bonne réponse est « var_export() ».",
-     "source": "https://www.php.net/manual/en/function.var-export.php",
-     "preuve": "var_export"
+     "explication": "var_export() renvoie une représentation de la variable sous forme de code PHP valide, que l'on peut réutiliser. var_dump(), lui, est plutôt pour le débogage.",
+     "source": "https://www.php.net/manual/en/function.var-export.php"
     },
     {
      "type": "qcm",
@@ -289,23 +196,8 @@
       "Sur le téléphone de l'utilisateur",
       "Dans la base de données"
      ],
-     "explication": "La bonne réponse est « Sur le serveur ».",
-     "source": "https://www.w3schools.com/php/php_syntax.asp",
-     "preuve": "executed on the server"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que reçoit le navigateur après l'exécution d'un script PHP ?",
-     "code": null,
-     "choix": [
-      "Le résultat en HTML simple",
-      "Le code PHP source",
-      "Un fichier binaire",
-      "Une base de données"
-     ],
-     "explication": "La bonne réponse est « Le résultat en HTML simple ».",
-     "source": "https://www.w3schools.com/php/php_syntax.asp",
-     "preuve": "plain HTML result"
+     "explication": "PHP s'exécute sur le serveur : le navigateur ne reçoit que le résultat, en HTML simple, et ne voit jamais le code PHP.",
+     "source": "https://www.w3schools.com/php/php_syntax.asp"
     },
     {
      "type": "qcm",
@@ -317,9 +209,8 @@
       "%>",
       "end;"
      ],
-     "explication": "La bonne réponse est « ?> ».",
-     "source": "https://www.w3schools.com/php/php_syntax.asp",
-     "preuve": "?>"
+     "explication": "Un bloc PHP s'ouvre avec <?php et se ferme avec ?>. Dans un fichier 100 % PHP, on peut omettre la balise fermante.",
+     "source": "https://www.w3schools.com/php/php_syntax.asp"
     },
     {
      "type": "qcm",
@@ -331,9 +222,8 @@
       ".pp",
       ".html"
      ],
-     "explication": "La bonne réponse est « .php ».",
-     "source": "https://www.w3schools.com/php/php_syntax.asp",
-     "preuve": "default file extension"
+     "explication": "Les scripts PHP portent l'extension .php, ce qui indique au serveur de les faire exécuter par PHP.",
+     "source": "https://www.w3schools.com/php/php_syntax.asp"
     },
     {
      "type": "qcm",
@@ -345,23 +235,8 @@
       "Par le signe @",
       "Par un point"
      ],
-     "explication": "La bonne réponse est « Par le signe $ puis une lettre ou un tiret bas ».",
-     "source": "https://www.w3schools.com/php/php_variables.asp",
-     "preuve": "must start with the $ sign"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Les noms de variables PHP sont-ils sensibles à la casse ?",
-     "code": null,
-     "choix": [
-      "Oui : $age et $AGE sont différentes",
-      "Non, ce sont les mêmes",
-      "Seulement pour les tableaux",
-      "Seulement pour les constantes"
-     ],
-     "explication": "La bonne réponse est « Oui : $age et $AGE sont différentes ».",
-     "source": "https://www.w3schools.com/php/php_variables.asp",
-     "preuve": "case-sensitive"
+     "explication": "Une variable PHP commence par $ suivi d'une lettre ou d'un tiret bas. Elle ne peut pas commencer par un chiffre.",
+     "source": "https://www.w3schools.com/php/php_variables.asp"
     },
     {
      "type": "qcm",
@@ -373,9 +248,8 @@
       "L'espace",
       "Le point"
      ],
-     "explication": "La bonne réponse est « Le tiret bas ».",
-     "source": "https://www.w3schools.com/php/php_variables.asp",
-     "preuve": "underscore"
+     "explication": "Un nom de variable peut contenir des lettres, des chiffres et le tiret bas (_) : $nom_complet est valide, $nom-complet ne l'est pas.",
+     "source": "https://www.w3schools.com/php/php_variables.asp"
     },
     {
      "type": "qcm",
@@ -387,23 +261,8 @@
       "print accepte plusieurs paramètres",
       "Aucune"
      ],
-     "explication": "La bonne réponse est « print renvoie la valeur 1, pas echo ».",
-     "source": "https://www.w3schools.com/php/php_echo_print.asp",
-     "preuve": "return value of 1"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Combien de paramètres print accepte-t-il ?",
-     "code": null,
-     "choix": [
-      "Un seul",
-      "Plusieurs",
-      "Aucun",
-      "Deux exactement"
-     ],
-     "explication": "La bonne réponse est « Un seul ».",
-     "source": "https://www.w3schools.com/php/php_echo_print.asp",
-     "preuve": "only one argument"
+     "explication": "print renvoie toujours la valeur 1, ce qui permet de l'utiliser dans une expression ; echo ne renvoie rien. echo accepte aussi plusieurs paramètres.",
+     "source": "https://www.w3schools.com/php/php_echo_print.asp"
     },
     {
      "type": "qcm",
@@ -415,9 +274,8 @@
       "decimal",
       "real"
      ],
-     "explication": "La bonne réponse est « float ».",
-     "source": "https://www.w3schools.com/php/php_datatypes.asp",
-     "preuve": "float"
+     "explication": "Les nombres décimaux ont le type float en PHP. Les nombres entiers sont de type int.",
+     "source": "https://www.w3schools.com/php/php_datatypes.asp"
     },
     {
      "type": "qcm",
@@ -429,23 +287,8 @@
       "void",
       "nil"
      ],
-     "explication": "La bonne réponse est « null ».",
-     "source": "https://www.w3schools.com/php/php_datatypes.asp",
-     "preuve": "null (empty variable)"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie var_dump(5) ?",
-     "code": null,
-     "choix": [
-      "int(5)",
-      "5",
-      "number(5)",
-      "\"5\""
-     ],
-     "explication": "La bonne réponse est « int(5) ».",
-     "source": "https://www.w3schools.com/php/php_datatypes.asp",
-     "preuve": "int(5)"
+     "explication": "null représente une variable sans valeur. Une variable non définie ou affectée à null a ce type.",
+     "source": "https://www.w3schools.com/php/php_datatypes.asp"
     },
     {
      "type": "qcm",
@@ -457,9 +300,8 @@
       "Seulement dans une fonction",
       "Seulement en début de script"
      ],
-     "explication": "La bonne réponse est « Non ».",
-     "source": "https://www.w3schools.com/php/php_constants.asp",
-     "preuve": "cannot be changed"
+     "explication": "Une constante ne peut être ni modifiée ni supprimée après sa définition, à la différence d'une variable.",
+     "source": "https://www.w3schools.com/php/php_constants.asp"
     },
     {
      "type": "qcm",
@@ -471,9 +313,8 @@
       "final ou static",
       "set() ou fix()"
      ],
-     "explication": "La bonne réponse est « define() ou le mot-clé const ».",
-     "source": "https://www.w3schools.com/php/php_constants.asp",
-     "preuve": "define() function"
+     "explication": "On définit une constante avec la fonction define() ou le mot-clé const. define() peut s'utiliser dans un bloc conditionnel, pas const.",
+     "source": "https://www.w3schools.com/php/php_constants.asp"
     }
    ],
    "source": "https://www.php.net/manual/en/language.variables.php"
@@ -492,7 +333,7 @@
       "&",
       "||"
      ],
-     "explication": "Le point concatène les chaînes."
+     "explication": "En PHP, la concaténation se fait avec le point : \"Bonjour \" . $nom. Le + est réservé aux calculs."
     },
     {
      "type": "qcm",
@@ -504,19 +345,7 @@
       "count()",
       "size()"
      ],
-     "explication": "strlen compte les octets de la chaîne."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle syntaxe insère la valeur de $nom dans une chaîne entre guillemets doubles ?",
-     "code": "$nom = 'Lina';\necho \"Bonjour ______\";",
-     "choix": [
-      "$nom",
-      "{nom}",
-      "%nom%",
-      "#nom"
-     ],
-     "explication": "Les variables sont interprétées entre guillemets doubles."
+     "explication": "strlen() renvoie le nombre d'octets d'une chaîne. Pour compter les caractères d'un texte UTF-8 avec des accents, on préfère mb_strlen()."
     },
     {
      "type": "qcm",
@@ -528,7 +357,7 @@
       "int(10)",
       "string(2) \"10\""
      ],
-     "explication": "== compare après conversion de type."
+     "explication": "== compare après conversion de type : le nombre 10 et la chaîne '10' sont jugés égaux, donc var_dump affiche bool(true). === renverrait false."
     },
     {
      "type": "qcm",
@@ -540,9 +369,8 @@
       "upper()",
       "toUpper()"
      ],
-     "explication": "La bonne réponse est « strtoupper() ».",
-     "source": "https://www.php.net/manual/en/function.strtoupper.php",
-     "preuve": "strtoupper"
+     "explication": "strtoupper() convertit une chaîne en majuscules. strtolower() fait l'inverse, et ucfirst() ne met en majuscule que la première lettre.",
+     "source": "https://www.php.net/manual/en/function.strtoupper.php"
     },
     {
      "type": "qcm",
@@ -554,23 +382,8 @@
       "swap()",
       "change_str()"
      ],
-     "explication": "La bonne réponse est « str_replace() ».",
-     "source": "https://www.php.net/manual/en/function.str-replace.php",
-     "preuve": "str_replace"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction extrait une partie d'une chaîne ?",
-     "code": null,
-     "choix": [
-      "substr()",
-      "slice()",
-      "cut()",
-      "part()"
-     ],
-     "explication": "La bonne réponse est « substr() ».",
-     "source": "https://www.php.net/manual/en/function.substr.php",
-     "preuve": "substr"
+     "explication": "str_replace(recherche, remplacement, chaîne) remplace toutes les occurrences d'un texte par un autre.",
+     "source": "https://www.php.net/manual/en/function.str-replace.php"
     },
     {
      "type": "qcm",
@@ -582,9 +395,8 @@
       "search()",
       "indexOf()"
      ],
-     "explication": "La bonne réponse est « strpos() ».",
-     "source": "https://www.php.net/manual/en/function.strpos.php",
-     "preuve": "strpos"
+     "explication": "strpos() renvoie la position de la première occurrence du texte recherché, ou false s'il est absent. La première position est 0, donc il faut comparer avec ===.",
+     "source": "https://www.php.net/manual/en/function.strpos.php"
     },
     {
      "type": "qcm",
@@ -596,9 +408,8 @@
       "cut()",
       "divide()"
      ],
-     "explication": "La bonne réponse est « explode() ».",
-     "source": "https://www.php.net/manual/en/function.explode.php",
-     "preuve": "explode"
+     "explication": "explode(séparateur, chaîne) découpe une chaîne en tableau, en coupant à chaque séparateur.",
+     "source": "https://www.php.net/manual/en/function.explode.php"
     },
     {
      "type": "qcm",
@@ -610,23 +421,8 @@
       "concat()",
       "merge_str()"
      ],
-     "explication": "La bonne réponse est « implode() ».",
-     "source": "https://www.php.net/manual/en/function.implode.php",
-     "preuve": "implode"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction retire les espaces au début et à la fin ?",
-     "code": null,
-     "choix": [
-      "trim()",
-      "strip()",
-      "clean()",
-      "cut_space()"
-     ],
-     "explication": "La bonne réponse est « trim() ».",
-     "source": "https://www.php.net/manual/en/function.trim.php",
-     "preuve": "trim"
+     "explication": "implode(séparateur, tableau) assemble les éléments d'un tableau en une seule chaîne. C'est l'inverse d'explode().",
+     "source": "https://www.php.net/manual/en/function.implode.php"
     },
     {
      "type": "qcm",
@@ -638,9 +434,8 @@
       "'53'",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « 8 ».",
-     "source": "https://www.php.net/manual/en/language.types.numeric-strings.php",
-     "preuve": "numeric"
+     "explication": "Avec l'opérateur +, PHP convertit les chaînes numériques en nombres : '5' + '3' donne 8. La concaténation se fait avec le point.",
+     "source": "https://www.php.net/manual/en/language.types.numeric-strings.php"
     },
     {
      "type": "qcm",
@@ -652,9 +447,8 @@
       "||?",
       "?."
      ],
-     "explication": "La bonne réponse est « ?? ».",
-     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
-     "preuve": "??"
+     "explication": "?? est l'opérateur de coalescence nulle : $a ?? 'défaut' renvoie $a s'il existe et n'est pas null, sinon 'défaut'.",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php"
     },
     {
      "type": "qcm",
@@ -666,23 +460,8 @@
       "json_stringify()",
       "array_json()"
      ],
-     "explication": "La bonne réponse est « json_encode() ».",
-     "source": "https://www.php.net/manual/en/function.json-encode.php",
-     "preuve": "json_encode"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction transforme du JSON en tableau ou en objet ?",
-     "code": null,
-     "choix": [
-      "json_decode()",
-      "parse_json()",
-      "from_json()",
-      "json_parse()"
-     ],
-     "explication": "La bonne réponse est « json_decode() ».",
-     "source": "https://www.php.net/manual/en/function.json-decode.php",
-     "preuve": "json_decode"
+     "explication": "json_encode() transforme un tableau ou un objet PHP en texte JSON. json_decode() fait l'opération inverse.",
+     "source": "https://www.php.net/manual/en/function.json-encode.php"
     },
     {
      "type": "qcm",
@@ -694,9 +473,8 @@
       "upper()",
       "floor()"
      ],
-     "explication": "La bonne réponse est « ceil() ».",
-     "source": "https://www.php.net/manual/en/function.ceil.php",
-     "preuve": "ceil"
+     "explication": "ceil() arrondit à l'entier supérieur : ceil(4.1) donne 5. floor() arrondit à l'inférieur.",
+     "source": "https://www.php.net/manual/en/function.ceil.php"
     },
     {
      "type": "qcm",
@@ -708,23 +486,8 @@
       "random()",
       "dice()"
      ],
-     "explication": "La bonne réponse est « random_int() ».",
-     "source": "https://www.php.net/manual/en/function.random-int.php",
-     "preuve": "random_int"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction affiche un nombre avec séparateurs de milliers ?",
-     "code": null,
-     "choix": [
-      "number_format()",
-      "format_number()",
-      "thousand()",
-      "num_fmt()"
-     ],
-     "explication": "La bonne réponse est « number_format() ».",
-     "source": "https://www.php.net/manual/en/function.number-format.php",
-     "preuve": "number_format"
+     "explication": "random_int(min, max) renvoie un entier aléatoire sûr du point de vue cryptographique. rand() existe aussi, mais est moins fiable.",
+     "source": "https://www.php.net/manual/en/function.random-int.php"
     },
     {
      "type": "qcm",
@@ -736,9 +499,8 @@
       "Backticks",
       "Raw mode"
      ],
-     "explication": "La bonne réponse est « Nowdoc ».",
-     "source": "https://www.php.net/manual/en/language.types.string.php",
-     "preuve": "nowdoc"
+     "explication": "Nowdoc (<<<'FIN') écrit une chaîne sur plusieurs lignes sans interpréter les variables. Heredoc (<<<FIN) les interprète.",
+     "source": "https://www.php.net/manual/en/language.types.string.php"
     },
     {
      "type": "qcm",
@@ -750,9 +512,8 @@
       "strlen8()",
       "char_count()"
      ],
-     "explication": "La bonne réponse est « mb_strlen() ».",
-     "source": "https://www.php.net/manual/en/function.mb-strlen.php",
-     "preuve": "mb_strlen"
+     "explication": "mb_strlen() compte les caractères d'une chaîne multi-octets comme l'UTF-8. strlen() compte les octets : un « é » en vaut deux.",
+     "source": "https://www.php.net/manual/en/function.mb-strlen.php"
     },
     {
      "type": "qcm",
@@ -764,23 +525,8 @@
       "Par des backticks seulement",
       "Par des chevrons"
      ],
-     "explication": "La bonne réponse est « Par des guillemets simples ou doubles ».",
-     "source": "https://www.w3schools.com/php/php_string.asp",
-     "preuve": "double quotes, or single quotes"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait une chaîne entre guillemets doubles ?",
-     "code": null,
-     "choix": [
-      "Elle remplace les variables par leur valeur",
-      "Elle ignore les variables",
-      "Elle interdit \\n",
-      "Elle convertit en nombre"
-     ],
-     "explication": "La bonne réponse est « Elle remplace les variables par leur valeur ».",
-     "source": "https://www.w3schools.com/php/php_string.asp",
-     "preuve": "substitute the value of variables"
+     "explication": "Une chaîne PHP s'écrit entre guillemets simples ou doubles. Les guillemets doubles interprètent les variables et les séquences comme \\n.",
+     "source": "https://www.w3schools.com/php/php_string.asp"
     },
     {
      "type": "qcm",
@@ -792,9 +538,8 @@
       "Integer, Double et Long",
       "Natural, Real et Complex"
      ],
-     "explication": "La bonne réponse est « Integer, Float et chaîne numérique ».",
-     "source": "https://www.w3schools.com/php/php_numbers.asp",
-     "preuve": "three main numeric types"
+     "explication": "PHP distingue trois types numériques principaux : entier (int), flottant (float) et chaîne numérique (comme \"25\").",
+     "source": "https://www.w3schools.com/php/php_numbers.asp"
     },
     {
      "type": "qcm",
@@ -806,9 +551,8 @@
       "Que la variable est positive",
       "Que la variable est une chaîne"
      ],
-     "explication": "La bonne réponse est « Que le type d'une variable est entier ».",
-     "source": "https://www.w3schools.com/php/php_numbers.asp",
-     "preuve": "is_int"
+     "explication": "is_int() renvoie true si le type de la variable est entier. is_numeric() est plus large : elle accepte aussi les chaînes numériques.",
+     "source": "https://www.w3schools.com/php/php_numbers.asp"
     },
     {
      "type": "qcm",
@@ -820,23 +564,8 @@
       "math_pi()",
       "circle()"
      ],
-     "explication": "La bonne réponse est « pi() ».",
-     "source": "https://www.w3schools.com/php/php_math.asp",
-     "preuve": "pi()"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelles fonctions trouvent la plus petite et la plus grande valeur d'une liste ?",
-     "code": null,
-     "choix": [
-      "min() et max()",
-      "low() et high()",
-      "first() et last()",
-      "smallest() et biggest()"
-     ],
-     "explication": "La bonne réponse est « min() et max() ».",
-     "source": "https://www.w3schools.com/php/php_math.asp",
-     "preuve": "min()"
+     "explication": "pi() renvoie la valeur de π (3.14159…). On peut aussi utiliser la constante M_PI.",
+     "source": "https://www.w3schools.com/php/php_math.asp"
     },
     {
      "type": "qcm",
@@ -848,9 +577,8 @@
       "positive()",
       "plus()"
      ],
-     "explication": "La bonne réponse est « abs() ».",
-     "source": "https://www.w3schools.com/php/php_math.asp",
-     "preuve": "abs()"
+     "explication": "abs() renvoie la valeur absolue d'un nombre, c'est-à-dire sa valeur sans le signe : abs(-6.7) donne 6.7.",
+     "source": "https://www.w3schools.com/php/php_math.asp"
     },
     {
      "type": "qcm",
@@ -862,9 +590,8 @@
       "square()",
       "rac()"
      ],
-     "explication": "La bonne réponse est « sqrt() ».",
-     "source": "https://www.w3schools.com/php/php_math.asp",
-     "preuve": "sqrt()"
+     "explication": "sqrt() renvoie la racine carrée d'un nombre : sqrt(64) donne 8.",
+     "source": "https://www.w3schools.com/php/php_math.asp"
     },
     {
      "type": "qcm",
@@ -876,23 +603,8 @@
       "Avec <int>",
       "Avec as_int()"
      ],
-     "explication": "La bonne réponse est « Avec (int) devant la valeur ».",
-     "source": "https://www.w3schools.com/php/php_casting.asp",
-     "preuve": "(int)"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait le transtypage (float) ?",
-     "code": null,
-     "choix": [
-      "Convertit une valeur en nombre décimal",
-      "Convertit en entier",
-      "Convertit en tableau",
-      "Convertit en booléen"
-     ],
-     "explication": "La bonne réponse est « Convertit une valeur en nombre décimal ».",
-     "source": "https://www.w3schools.com/php/php_casting.asp",
-     "preuve": "(float)"
+     "explication": "Pour convertir explicitement en entier, on place (int) devant la valeur : (int) 3.9 donne 3.",
+     "source": "https://www.w3schools.com/php/php_casting.asp"
     },
     {
      "type": "qcm",
@@ -904,9 +616,8 @@
       "En ajoutant .type",
       "En utilisant as"
      ],
-     "explication": "La bonne réponse est « En plaçant le type entre parenthèses avant la valeur ».",
-     "source": "https://www.w3schools.com/php/php_casting.asp",
-     "preuve": "parentheses"
+     "explication": "Le transtypage se fait en plaçant le type entre parenthèses devant la valeur : (string), (int), (float), (bool), (array), (object).",
+     "source": "https://www.w3schools.com/php/php_casting.asp"
     },
     {
      "type": "qcm",
@@ -918,9 +629,8 @@
       "Max et Min",
       "Null et Void"
      ],
-     "explication": "La bonne réponse est « Infinity et NaN ».",
-     "source": "https://www.w3schools.com/php/php_numbers.asp",
-     "preuve": "Infinity"
+     "explication": "PHP possède aussi deux valeurs numériques spéciales : l'infini (INF) et NaN (Not a Number).",
+     "source": "https://www.w3schools.com/php/php_numbers.asp"
     }
    ],
    "source": "https://www.php.net/manual/en/control-structures.if.php"
@@ -939,7 +649,7 @@
       "switch",
       "echo"
      ],
-     "explication": "while boucle tant que la condition est vraie."
+     "explication": "while répète un bloc tant que sa condition est vraie. La condition est testée avant chaque tour."
     },
     {
      "type": "trou",
@@ -951,19 +661,7 @@
       "of",
       "with"
      ],
-     "explication": "foreach ($tableau as $element)."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur est « identique » (valeur et type) ?",
-     "code": null,
-     "choix": [
-      "===",
-      "==",
-      "=",
-      "!="
-     ],
-     "explication": "=== compare valeur et type."
+     "explication": "La syntaxe est foreach ($tableau as $element) : le mot-clé as relie le tableau parcouru à la variable qui reçoit chaque élément."
     },
     {
      "type": "qcm",
@@ -975,7 +673,7 @@
       "Il relance la boucle",
       "Il arrête le serveur"
      ],
-     "explication": "break sort immédiatement de la boucle."
+     "explication": "break quitte immédiatement la boucle en cours. continue, lui, passe seulement à l'itération suivante."
     },
     {
      "type": "qcm",
@@ -987,23 +685,8 @@
       "foreach",
       "goto"
      ],
-     "explication": "La bonne réponse est « match ».",
-     "source": "https://www.php.net/manual/en/control-structures.match.php",
-     "preuve": "match"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait continue dans une boucle ?",
-     "code": null,
-     "choix": [
-      "Passe à l'itération suivante",
-      "Quitte la boucle",
-      "Relance le script",
-      "Ignore le script"
-     ],
-     "explication": "La bonne réponse est « Passe à l'itération suivante ».",
-     "source": "https://www.php.net/manual/en/control-structures.continue.php",
-     "preuve": "continue"
+     "explication": "match compare une valeur à plusieurs cas de façon stricte (===) et renvoie une valeur. Il n'a pas besoin de break et lève une erreur si aucun cas ne correspond.",
+     "source": "https://www.php.net/manual/en/control-structures.match.php"
     },
     {
      "type": "qcm",
@@ -1015,9 +698,8 @@
       "do-while",
       "goto"
      ],
-     "explication": "La bonne réponse est « for ».",
-     "source": "https://www.php.net/manual/en/control-structures.for.php",
-     "preuve": "for"
+     "explication": "La boucle for convient quand on connaît le nombre de tours : elle regroupe initialisation, condition et incrément dans une seule ligne.",
+     "source": "https://www.php.net/manual/en/control-structures.for.php"
     },
     {
      "type": "qcm",
@@ -1029,23 +711,8 @@
       "for",
       "foreach"
      ],
-     "explication": "La bonne réponse est « do-while ».",
-     "source": "https://www.php.net/manual/en/control-structures.do.while.php",
-     "preuve": "do-while"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur signifie « différent en valeur ou en type » ?",
-     "code": null,
-     "choix": [
-      "!==",
-      "!=",
-      "<>",
-      "=!"
-     ],
-     "explication": "La bonne réponse est « !== ».",
-     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
-     "preuve": "not identical"
+     "explication": "do-while exécute le bloc puis teste la condition : il s'exécute donc au moins une fois, même si la condition est fausse dès le départ.",
+     "source": "https://www.php.net/manual/en/control-structures.do.while.php"
     },
     {
      "type": "qcm",
@@ -1057,9 +724,8 @@
       "<->",
       "==="
      ],
-     "explication": "La bonne réponse est « <=> ».",
-     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
-     "preuve": "<=>"
+     "explication": "<=> est l'opérateur « vaisseau spatial » : il renvoie -1, 0 ou 1 selon que la valeur de gauche est plus petite, égale ou plus grande que celle de droite.",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php"
     },
     {
      "type": "qcm",
@@ -1071,9 +737,8 @@
       "-1",
       "true"
      ],
-     "explication": "La bonne réponse est « 1 ».",
-     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
-     "preuve": "<=>"
+     "explication": "10 <=> 5 renvoie 1, car 10 est plus grand que 5. Il renverrait 0 si les valeurs étaient égales et -1 si 10 était plus petit.",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php"
     },
     {
      "type": "qcm",
@@ -1085,23 +750,8 @@
       "fi;",
       "stop;"
      ],
-     "explication": "La bonne réponse est « endif; ».",
-     "source": "https://www.php.net/manual/en/control-structures.alternative-syntax.php",
-     "preuve": "endif"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction vérifie qu'une valeur est un entier ?",
-     "code": null,
-     "choix": [
-      "is_int()",
-      "is_number()",
-      "isint()",
-      "int_check()"
-     ],
-     "explication": "La bonne réponse est « is_int() ».",
-     "source": "https://www.php.net/manual/en/function.is-int.php",
-     "preuve": "is_int"
+     "explication": "La syntaxe alternative remplace les accolades par un deux-points et un mot de fin : if (...): ... endif; Elle est pratique quand on mélange PHP et HTML.",
+     "source": "https://www.php.net/manual/en/control-structures.alternative-syntax.php"
     },
     {
      "type": "qcm",
@@ -1113,9 +763,8 @@
       "contains()",
       "has_value()"
      ],
-     "explication": "La bonne réponse est « in_array() ».",
-     "source": "https://www.php.net/manual/en/function.in-array.php",
-     "preuve": "in_array"
+     "explication": "in_array(valeur, tableau) renvoie true si la valeur se trouve dans le tableau. Un troisième paramètre à true active la comparaison stricte.",
+     "source": "https://www.php.net/manual/en/function.in-array.php"
     },
     {
      "type": "qcm",
@@ -1127,23 +776,8 @@
       "Supprime les clés",
       "Compte les valeurs"
      ],
-     "explication": "La bonne réponse est « Parcourt les clés et les valeurs ».",
-     "source": "https://www.php.net/manual/en/control-structures.foreach.php",
-     "preuve": "foreach"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel opérateur est le « ou exclusif » logique ?",
-     "code": null,
-     "choix": [
-      "xor",
-      "orx",
-      "^^",
-      "exor"
-     ],
-     "explication": "La bonne réponse est « xor ».",
-     "source": "https://www.php.net/manual/en/language.operators.logical.php",
-     "preuve": "xor"
+     "explication": "foreach ($a as $cle => $valeur) parcourt le tableau en donnant à chaque tour la clé et la valeur de l'élément.",
+     "source": "https://www.php.net/manual/en/control-structures.foreach.php"
     },
     {
      "type": "trou",
@@ -1155,9 +789,8 @@
       "if",
       "option"
      ],
-     "explication": "La bonne réponse est « case ».",
-     "source": "https://www.php.net/manual/en/control-structures.switch.php",
-     "preuve": "case"
+     "explication": "case introduit chaque cas d'un switch. Chaque case compare sa valeur à l'expression du switch, et break évite d'enchaîner sur le suivant.",
+     "source": "https://www.php.net/manual/en/control-structures.switch.php"
     },
     {
      "type": "qcm",
@@ -1169,23 +802,8 @@
       "Concatène deux chaînes",
       "Boucle sur un tableau"
      ],
-     "explication": "La bonne réponse est « Renvoie la première valeur si elle est vraie, sinon la seconde ».",
-     "source": "https://www.php.net/manual/en/language.operators.comparison.php",
-     "preuve": "ternary"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle boucle teste sa condition avant chaque tour ?",
-     "code": null,
-     "choix": [
-      "while",
-      "do-while",
-      "foreach",
-      "loop"
-     ],
-     "explication": "La bonne réponse est « while ».",
-     "source": "https://www.php.net/manual/en/control-structures.while.php",
-     "preuve": "while"
+     "explication": "L'opérateur ?: renvoie la première valeur si elle est « vraie » (truthy), sinon la seconde : $a ?: 'défaut'.",
+     "source": "https://www.php.net/manual/en/language.operators.comparison.php"
     },
     {
      "type": "qcm",
@@ -1197,9 +815,8 @@
       "Décrémente",
       "Double la valeur"
      ],
-     "explication": "La bonne réponse est « Lit la valeur puis l'incrémente ».",
-     "source": "https://www.php.net/manual/en/language.operators.increment.php",
-     "preuve": "increment"
+     "explication": "$i++ est la post-incrémentation : PHP utilise la valeur actuelle de $i puis l'augmente de 1. ++$i fait l'inverse.",
+     "source": "https://www.php.net/manual/en/language.operators.increment.php"
     },
     {
      "type": "qcm",
@@ -1211,23 +828,8 @@
       "switch",
       "for"
      ],
-     "explication": "La bonne réponse est « if ».",
-     "source": "https://www.w3schools.com/php/php_if_else.asp",
-     "preuve": "if statement"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quoi sert if…elseif…else ?",
-     "code": null,
-     "choix": [
-      "À gérer plus de deux conditions",
-      "À répéter un bloc",
-      "À définir une fonction",
-      "À déclarer une constante"
-     ],
-     "explication": "La bonne réponse est « À gérer plus de deux conditions ».",
-     "source": "https://www.w3schools.com/php/php_if_else.asp",
-     "preuve": "more than two conditions"
+     "explication": "if exécute un bloc seulement si la condition est vraie. On peut le compléter avec elseif et else.",
+     "source": "https://www.w3schools.com/php/php_if_else.asp"
     },
     {
      "type": "qcm",
@@ -1239,9 +841,8 @@
       "Deux fois",
       "Jamais"
      ],
-     "explication": "La bonne réponse est « Une seule fois ».",
-     "source": "https://www.w3schools.com/php/php_switch.asp",
-     "preuve": "evaluated once"
+     "explication": "L'expression d'un switch n'est évaluée qu'une seule fois, puis comparée à chaque case.",
+     "source": "https://www.w3schools.com/php/php_switch.asp"
     },
     {
      "type": "qcm",
@@ -1253,9 +854,8 @@
       "return-all",
       "exit-case"
      ],
-     "explication": "La bonne réponse est « break ».",
-     "source": "https://www.w3schools.com/php/php_switch.asp",
-     "preuve": "break"
+     "explication": "break sort du switch. Sans lui, PHP continue d'exécuter les case suivants, même s'ils ne correspondent pas.",
+     "source": "https://www.w3schools.com/php/php_switch.asp"
     },
     {
      "type": "qcm",
@@ -1267,23 +867,8 @@
       "Une erreur est levée",
       "La boucle devient infinie"
      ],
-     "explication": "La bonne réponse est « Le bloc ne s'exécute jamais ».",
-     "source": "https://www.w3schools.com/php/php_looping_while.asp",
-     "preuve": "not run even once"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quel moment la condition d'un while est-elle vérifiée ?",
-     "code": null,
-     "choix": [
-      "Au début de chaque itération",
-      "À la fin de chaque itération",
-      "Une seule fois",
-      "Jamais"
-     ],
-     "explication": "La bonne réponse est « Au début de chaque itération ».",
-     "source": "https://www.w3schools.com/php/php_looping_while.asp",
-     "preuve": "beginning of each iteration"
+     "explication": "Un while teste sa condition avant chaque tour : si elle est fausse dès le début, le bloc ne s'exécute jamais.",
+     "source": "https://www.w3schools.com/php/php_looping_while.asp"
     },
     {
      "type": "qcm",
@@ -1295,9 +880,8 @@
       "Le script saute la boucle",
       "Une constante est créée"
      ],
-     "explication": "La bonne réponse est « La boucle ne s'arrête jamais ».",
-     "source": "https://www.w3schools.com/php/php_looping_while.asp",
-     "preuve": "increment the counter"
+     "explication": "Sans incrément, la condition ne change jamais : la boucle ne s'arrête pas et le script finit par dépasser son temps d'exécution maximal.",
+     "source": "https://www.w3schools.com/php/php_looping_while.asp"
     },
     {
      "type": "qcm",
@@ -1309,23 +893,8 @@
       "Pour parcourir une chaîne uniquement",
       "Pour définir une fonction"
      ],
-     "explication": "La bonne réponse est « Quand on sait combien de fois répéter le code ».",
-     "source": "https://www.w3schools.com/php/php_looping_for.asp",
-     "preuve": "know how many times"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quand l'initialisation d'une boucle for est-elle évaluée ?",
-     "code": null,
-     "choix": [
-      "Une seule fois",
-      "À chaque itération",
-      "Après chaque itération",
-      "Jamais"
-     ],
-     "explication": "La bonne réponse est « Une seule fois ».",
-     "source": "https://www.w3schools.com/php/php_looping_for.asp",
-     "preuve": "evaluated once"
+     "explication": "On utilise for quand on sait à l'avance combien de fois le code doit se répéter. Quand le nombre de tours est inconnu, on préfère while.",
+     "source": "https://www.w3schools.com/php/php_looping_for.asp"
     },
     {
      "type": "qcm",
@@ -1337,9 +906,8 @@
       "Une seule fois",
       "Après chaque incrément"
      ],
-     "explication": "La bonne réponse est « Avant chaque itération ».",
-     "source": "https://www.w3schools.com/php/php_looping_for.asp",
-     "preuve": "before each iteration"
+     "explication": "La condition d'une boucle for est évaluée avant chaque itération. L'initialisation n'est évaluée qu'une seule fois, au début.",
+     "source": "https://www.w3schools.com/php/php_looping_for.asp"
     },
     {
      "type": "qcm",
@@ -1351,23 +919,8 @@
       "Trois",
       "Vingt"
      ],
-     "explication": "La bonne réponse est « Huit ».",
-     "source": "https://www.w3schools.com/php/php_operators.asp",
-     "preuve": "Array operators"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Depuis quelle version PHP dispose-t-il de l'expression match ?",
-     "code": null,
-     "choix": [
-      "PHP 8.0",
-      "PHP 5.6",
-      "PHP 7.4",
-      "PHP 4"
-     ],
-     "explication": "La bonne réponse est « PHP 8.0 ».",
-     "source": "https://www.w3schools.com/php/php_match.asp",
-     "preuve": "PHP 8.0"
+     "explication": "PHP regroupe ses opérateurs en huit familles : arithmétiques, d'affectation, de comparaison, d'incrémentation, logiques, de chaînes, de tableaux et conditionnels.",
+     "source": "https://www.w3schools.com/php/php_operators.asp"
     },
     {
      "type": "qcm",
@@ -1379,9 +932,8 @@
       "Il déclare des fonctions",
       "Il lit des fichiers"
      ],
-     "explication": "La bonne réponse est « Il renvoie une valeur ».",
-     "source": "https://www.w3schools.com/php/php_match.asp",
-     "preuve": "returns a value"
+     "explication": "match renvoie une valeur, qu'on peut affecter directement à une variable. Un switch ne renvoie rien.",
+     "source": "https://www.w3schools.com/php/php_match.asp"
     },
     {
      "type": "qcm",
@@ -1393,9 +945,8 @@
       "Seulement pour default",
       "Seulement avec des tableaux"
      ],
-     "explication": "La bonne réponse est « Non, il s'arrête automatiquement ».",
-     "source": "https://www.w3schools.com/php/php_match.asp",
-     "preuve": "breaks automatically"
+     "explication": "match s'arrête automatiquement après le cas qui correspond, alors qu'un switch demande break pour ne pas continuer dans les cas suivants.",
+     "source": "https://www.w3schools.com/php/php_match.asp"
     }
    ],
    "source": "https://www.php.net/manual/en/language.functions.php"
@@ -1414,7 +965,7 @@
       "('nom', 'Lina')",
       "array{'nom'}"
      ],
-     "explication": "Clés et valeurs se relient avec =>."
+     "explication": "Un tableau associatif relie des clés à des valeurs avec la flèche => : ['nom' => 'Lina']. L'écriture avec accolades est celle d'un objet JSON ou JavaScript."
     },
     {
      "type": "qcm",
@@ -1426,19 +977,7 @@
       "length()",
       "total()"
      ],
-     "explication": "count renvoie le nombre d'éléments."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle fonction ajoute un élément à la fin ?",
-     "code": "$fruits = ['pomme'];\n______($fruits, 'poire');",
-     "choix": [
-      "array_push",
-      "array_add",
-      "push",
-      "append"
-     ],
-     "explication": "array_push ajoute à la fin."
+     "explication": "count() renvoie le nombre d'éléments d'un tableau. strlen() sert pour les chaînes de caractères."
     },
     {
      "type": "qcm",
@@ -1450,7 +989,7 @@
       "La taille du tableau",
       "Une erreur"
      ],
-     "explication": "Les indices commencent à 0."
+     "explication": "Les indices d'un tableau PHP commencent à 0 : $notes[0] est donc le premier élément, et $notes[1] le deuxième."
     },
     {
      "type": "qcm",
@@ -1462,9 +1001,8 @@
       "asc()",
       "sortup()"
      ],
-     "explication": "La bonne réponse est « sort() ».",
-     "source": "https://www.php.net/manual/en/function.sort.php",
-     "preuve": "sort"
+     "explication": "sort() trie un tableau par valeurs croissantes et réindexe les clés. rsort() trie par ordre décroissant.",
+     "source": "https://www.php.net/manual/en/function.sort.php"
     },
     {
      "type": "qcm",
@@ -1476,23 +1014,8 @@
       "sortkey()",
       "kort()"
      ],
-     "explication": "La bonne réponse est « ksort() ».",
-     "source": "https://www.php.net/manual/en/function.ksort.php",
-     "preuve": "ksort"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction renvoie toutes les clés d'un tableau ?",
-     "code": null,
-     "choix": [
-      "array_keys()",
-      "keys()",
-      "get_keys()",
-      "array_index()"
-     ],
-     "explication": "La bonne réponse est « array_keys() ».",
-     "source": "https://www.php.net/manual/en/function.array-keys.php",
-     "preuve": "array_keys"
+     "explication": "ksort() trie un tableau associatif selon ses clés, par ordre croissant. krsort() trie par ordre décroissant.",
+     "source": "https://www.php.net/manual/en/function.ksort.php"
     },
     {
      "type": "qcm",
@@ -1504,9 +1027,8 @@
       "concat()",
       "array_add()"
      ],
-     "explication": "La bonne réponse est « array_merge() ».",
-     "source": "https://www.php.net/manual/en/function.array-merge.php",
-     "preuve": "array_merge"
+     "explication": "array_merge() fusionne plusieurs tableaux en un seul. Pour des clés de type chaîne, les valeurs du dernier tableau écrasent les précédentes.",
+     "source": "https://www.php.net/manual/en/function.array-merge.php"
     },
     {
      "type": "qcm",
@@ -1518,9 +1040,8 @@
       "apply()",
       "map()"
      ],
-     "explication": "La bonne réponse est « array_map() ».",
-     "source": "https://www.php.net/manual/en/function.array-map.php",
-     "preuve": "array_map"
+     "explication": "array_map(fonction, tableau) applique la fonction à chaque élément et renvoie un nouveau tableau avec les résultats.",
+     "source": "https://www.php.net/manual/en/function.array-map.php"
     },
     {
      "type": "qcm",
@@ -1532,23 +1053,8 @@
       "array_select()",
       "grep()"
      ],
-     "explication": "La bonne réponse est « array_filter() ».",
-     "source": "https://www.php.net/manual/en/function.array-filter.php",
-     "preuve": "array_filter"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction retire le dernier élément d'un tableau ?",
-     "code": null,
-     "choix": [
-      "array_pop()",
-      "array_last()",
-      "pop()",
-      "array_cut()"
-     ],
-     "explication": "La bonne réponse est « array_pop() ».",
-     "source": "https://www.php.net/manual/en/function.array-pop.php",
-     "preuve": "array_pop"
+     "explication": "array_filter(tableau, fonction) garde les éléments pour lesquels la fonction renvoie true. Sans fonction, il retire les valeurs « vides ».",
+     "source": "https://www.php.net/manual/en/function.array-filter.php"
     },
     {
      "type": "qcm",
@@ -1560,9 +1066,8 @@
       "shift()",
       "array_head()"
      ],
-     "explication": "La bonne réponse est « array_shift() ».",
-     "source": "https://www.php.net/manual/en/function.array-shift.php",
-     "preuve": "array_shift"
+     "explication": "array_shift() retire le premier élément du tableau, le renvoie et réindexe les clés numériques. array_pop() retire le dernier.",
+     "source": "https://www.php.net/manual/en/function.array-shift.php"
     },
     {
      "type": "qcm",
@@ -1574,9 +1079,8 @@
       "key_exists()",
       "isset_key()"
      ],
-     "explication": "La bonne réponse est « array_key_exists() ».",
-     "source": "https://www.php.net/manual/en/function.array-key-exists.php",
-     "preuve": "array_key_exists"
+     "explication": "array_key_exists(clé, tableau) vérifie qu'une clé existe, même si sa valeur est null. isset() renverrait false dans ce cas.",
+     "source": "https://www.php.net/manual/en/function.array-key-exists.php"
     },
     {
      "type": "qcm",
@@ -1588,23 +1092,8 @@
       "unique()",
       "array_dedupe()"
      ],
-     "explication": "La bonne réponse est « array_unique() ».",
-     "source": "https://www.php.net/manual/en/function.array-unique.php",
-     "preuve": "array_unique"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction additionne les valeurs d'un tableau ?",
-     "code": null,
-     "choix": [
-      "array_sum()",
-      "sum()",
-      "array_total()",
-      "add_all()"
-     ],
-     "explication": "La bonne réponse est « array_sum() ».",
-     "source": "https://www.php.net/manual/en/function.array-sum.php",
-     "preuve": "array_sum"
+     "explication": "array_unique() supprime les valeurs en double d'un tableau. Seule la première occurrence est conservée.",
+     "source": "https://www.php.net/manual/en/function.array-unique.php"
     },
     {
      "type": "qcm",
@@ -1616,9 +1105,8 @@
       "array_flip()",
       "flip()"
      ],
-     "explication": "La bonne réponse est « array_reverse() ».",
-     "source": "https://www.php.net/manual/en/function.array-reverse.php",
-     "preuve": "array_reverse"
+     "explication": "array_reverse() renvoie un tableau dont les éléments sont dans l'ordre inverse.",
+     "source": "https://www.php.net/manual/en/function.array-reverse.php"
     },
     {
      "type": "qcm",
@@ -1630,23 +1118,8 @@
       "column()",
       "array_pluck()"
      ],
-     "explication": "La bonne réponse est « array_column() ».",
-     "source": "https://www.php.net/manual/en/function.array-column.php",
-     "preuve": "array_column"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction mélange un tableau ?",
-     "code": null,
-     "choix": [
-      "shuffle()",
-      "mix()",
-      "random()",
-      "array_mix()"
-     ],
-     "explication": "La bonne réponse est « shuffle() ».",
-     "source": "https://www.php.net/manual/en/function.shuffle.php",
-     "preuve": "shuffle"
+     "explication": "array_column() extrait les valeurs d'une même colonne d'un tableau de tableaux, par exemple tous les noms d'une liste de clients.",
+     "source": "https://www.php.net/manual/en/function.array-column.php"
     },
     {
      "type": "qcm",
@@ -1658,9 +1131,8 @@
       "< >",
       "( )( )"
      ],
-     "explication": "La bonne réponse est « [ ] ».",
-     "source": "https://www.php.net/manual/en/language.types.array.php",
-     "preuve": "array"
+     "explication": "On écrit aujourd'hui les tableaux avec les crochets [1, 2, 3], qui remplacent la forme array(1, 2, 3) plus ancienne mais toujours valide.",
+     "source": "https://www.php.net/manual/en/language.types.array.php"
     },
     {
      "type": "trou",
@@ -1672,9 +1144,8 @@
       "size",
       "total"
      ],
-     "explication": "La bonne réponse est « count ».",
-     "source": "https://www.php.net/manual/en/function.count.php",
-     "preuve": "count"
+     "explication": "count() renvoie le nombre d'éléments d'un tableau. strlen() sert pour les chaînes, pas pour les tableaux.",
+     "source": "https://www.php.net/manual/en/function.count.php"
     },
     {
      "type": "qcm",
@@ -1686,23 +1157,8 @@
       "Numériques, textuels et mixtes",
       "Statiques, dynamiques et globaux"
      ],
-     "explication": "La bonne réponse est « Indexés, associatifs et multidimensionnels ».",
-     "source": "https://www.w3schools.com/php/php_arrays.asp",
-     "preuve": "three types of arrays"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Qu'est-ce qu'un tableau associatif ?",
-     "code": null,
-     "choix": [
-      "Un tableau avec des clés nommées",
-      "Un tableau avec des index numériques",
-      "Un tableau de tableaux",
-      "Un tableau vide"
-     ],
-     "explication": "La bonne réponse est « Un tableau avec des clés nommées ».",
-     "source": "https://www.w3schools.com/php/php_arrays_associative.asp",
-     "preuve": "named keys"
+     "explication": "PHP distingue les tableaux indexés (clés numériques), associatifs (clés nommées) et multidimensionnels (tableaux de tableaux).",
+     "source": "https://www.w3schools.com/php/php_arrays.asp"
     },
     {
      "type": "qcm",
@@ -1714,9 +1170,8 @@
       "$car(model)",
       "$car.model"
      ],
-     "explication": "La bonne réponse est « $car[\"model\"] ».",
-     "source": "https://www.w3schools.com/php/php_arrays_associative.asp",
-     "preuve": "key name"
+     "explication": "Dans un tableau associatif, on accède à une valeur par sa clé : $car[\"model\"] renvoie \"Mustang\".",
+     "source": "https://www.w3schools.com/php/php_arrays_associative.asp"
     },
     {
      "type": "qcm",
@@ -1728,9 +1183,8 @@
       "Un tableau trié",
       "Un tableau de constantes"
      ],
-     "explication": "La bonne réponse est « Un tableau contenant un ou plusieurs tableaux ».",
-     "source": "https://www.w3schools.com/php/php_arrays_multidimensional.asp",
-     "preuve": "array containing one or more arrays"
+     "explication": "Un tableau multidimensionnel contient un ou plusieurs autres tableaux, comme une table avec des lignes et des colonnes.",
+     "source": "https://www.w3schools.com/php/php_arrays_multidimensional.asp"
     },
     {
      "type": "qcm",
@@ -1742,23 +1196,8 @@
       "asort()",
       "ksort()"
      ],
-     "explication": "La bonne réponse est « rsort() ».",
-     "source": "https://www.w3schools.com/php/php_arrays_sort.asp",
-     "preuve": "rsort()"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction trie un tableau associatif par valeur, ordre croissant ?",
-     "code": null,
-     "choix": [
-      "asort()",
-      "ksort()",
-      "sort()",
-      "rsort()"
-     ],
-     "explication": "La bonne réponse est « asort() ».",
-     "source": "https://www.w3schools.com/php/php_arrays_sort.asp",
-     "preuve": "asort()"
+     "explication": "rsort() trie un tableau indexé par ordre décroissant. sort() trie par ordre croissant.",
+     "source": "https://www.w3schools.com/php/php_arrays_sort.asp"
     },
     {
      "type": "qcm",
@@ -1770,9 +1209,8 @@
       "ksort()",
       "rsort()"
      ],
-     "explication": "La bonne réponse est « krsort() ».",
-     "source": "https://www.w3schools.com/php/php_arrays_sort.asp",
-     "preuve": "krsort()"
+     "explication": "krsort() trie un tableau associatif selon ses clés, de la plus grande à la plus petite. ksort() fait l'inverse.",
+     "source": "https://www.w3schools.com/php/php_arrays_sort.asp"
     },
     {
      "type": "qcm",
@@ -1784,9 +1222,8 @@
       "krsort()",
       "sort()"
      ],
-     "explication": "La bonne réponse est « arsort() ».",
-     "source": "https://www.w3schools.com/php/php_arrays_sort.asp",
-     "preuve": "arsort()"
+     "explication": "arsort() trie un tableau associatif selon ses valeurs, de la plus grande à la plus petite, en conservant les clés.",
+     "source": "https://www.w3schools.com/php/php_arrays_sort.asp"
     },
     {
      "type": "qcm",
@@ -1798,23 +1235,8 @@
       "Trie les éléments",
       "Compte les éléments"
      ],
-     "explication": "La bonne réponse est « Affecte l'élément courant à une variable ».",
-     "source": "https://www.w3schools.com/php/php_looping_foreach.asp",
-     "preuve": "current array element"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que parcourt foreach ?",
-     "code": null,
-     "choix": [
-      "Chaque élément d'un tableau ou chaque propriété d'un objet",
-      "Seulement les nombres",
-      "Seulement les chaînes",
-      "Seulement les fichiers"
-     ],
-     "explication": "La bonne réponse est « Chaque élément d'un tableau ou chaque propriété d'un objet ».",
-     "source": "https://www.w3schools.com/php/php_looping_foreach.asp",
-     "preuve": "each element in an array"
+     "explication": "À chaque tour, foreach affecte l'élément courant à la variable indiquée, jusqu'à la fin du tableau. Le tableau d'origine n'est pas modifié.",
+     "source": "https://www.w3schools.com/php/php_looping_foreach.asp"
     },
     {
      "type": "qcm",
@@ -1826,9 +1248,8 @@
       "Seulement des tableaux",
       "Seulement des objets"
      ],
-     "explication": "La bonne réponse est « N'importe quel type de données ».",
-     "source": "https://www.w3schools.com/php/php_arrays.asp",
-     "preuve": "any data type"
+     "explication": "Les éléments d'un tableau PHP peuvent être de n'importe quel type : chaînes, nombres, booléens, tableaux, objets…",
+     "source": "https://www.w3schools.com/php/php_arrays.asp"
     },
     {
      "type": "qcm",
@@ -1840,9 +1261,8 @@
       "Plus de dix niveaux",
       "Dès deux niveaux"
      ],
-     "explication": "La bonne réponse est « Plus de trois niveaux ».",
-     "source": "https://www.w3schools.com/php/php_arrays_multidimensional.asp",
-     "preuve": "three levels deep"
+     "explication": "Au-delà de trois niveaux d'imbrication, les tableaux multidimensionnels deviennent difficiles à lire et à gérer.",
+     "source": "https://www.w3schools.com/php/php_arrays_multidimensional.asp"
     }
    ],
    "source": "https://www.php.net/manual/en/language.types.array.php"
@@ -1861,7 +1281,7 @@
       "$_SEND",
       "$_DATA"
      ],
-     "explication": "$_POST contient les champs envoyés en POST."
+     "explication": "$_POST contient les champs envoyés par un formulaire dont la méthode est POST. Les paramètres d'URL arrivent, eux, dans $_GET."
     },
     {
      "type": "qcm",
@@ -1873,19 +1293,7 @@
       "escape_all()",
       "addslashes()"
      ],
-     "explication": "htmlspecialchars neutralise les balises."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment stocker un mot de passe de façon sûre ?",
-     "code": null,
-     "choix": [
-      "Avec password_hash()",
-      "En clair dans la base",
-      "Avec md5()",
-      "Dans un cookie"
-     ],
-     "explication": "password_hash utilise un algorithme adapté."
+     "explication": "htmlspecialchars() remplace <, >, & et les guillemets par des entités HTML. Un script injecté dans un champ s'affiche alors comme du texte au lieu de s'exécuter (faille XSS)."
     },
     {
      "type": "qcm",
@@ -1897,7 +1305,7 @@
       "Le JavaScript",
       "Les cookies"
      ],
-     "explication": "Les requêtes préparées séparent le code des données."
+     "explication": "Les requêtes préparées séparent le code SQL des données : les valeurs saisies ne sont jamais interprétées comme du SQL, ce qui bloque l'injection."
     },
     {
      "type": "qcm",
@@ -1909,9 +1317,8 @@
       "$_QUERY",
       "$_PARAMS"
      ],
-     "explication": "La bonne réponse est « $_GET ».",
-     "source": "https://www.php.net/manual/en/reserved.variables.get.php",
-     "preuve": "$_GET"
+     "explication": "$_GET contient les paramètres passés dans l'URL, après le point d'interrogation, par exemple page.php?id=5.",
+     "source": "https://www.php.net/manual/en/reserved.variables.get.php"
     },
     {
      "type": "qcm",
@@ -1923,23 +1330,8 @@
       "$_DOCS",
       "$_FILE"
      ],
-     "explication": "La bonne réponse est « $_FILES ».",
-     "source": "https://www.php.net/manual/en/reserved.variables.files.php",
-     "preuve": "$_FILES"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction démarre ou reprend une session ?",
-     "code": null,
-     "choix": [
-      "session_start()",
-      "start_session()",
-      "session_open()",
-      "new_session()"
-     ],
-     "explication": "La bonne réponse est « session_start() ».",
-     "source": "https://www.php.net/manual/en/function.session-start.php",
-     "preuve": "session_start"
+     "explication": "$_FILES contient les informations sur les fichiers téléversés par un formulaire (nom, type, taille, emplacement temporaire).",
+     "source": "https://www.php.net/manual/en/reserved.variables.files.php"
     },
     {
      "type": "qcm",
@@ -1951,9 +1343,8 @@
       "cookie()",
       "make_cookie()"
      ],
-     "explication": "La bonne réponse est « setcookie() ».",
-     "source": "https://www.php.net/manual/en/function.setcookie.php",
-     "preuve": "setcookie"
+     "explication": "setcookie() crée un cookie. Elle doit être appelée avant toute sortie HTML, car elle envoie un en-tête HTTP.",
+     "source": "https://www.php.net/manual/en/function.setcookie.php"
     },
     {
      "type": "qcm",
@@ -1965,9 +1356,8 @@
       "password_check()",
       "hash_equals_pwd()"
      ],
-     "explication": "La bonne réponse est « password_verify() ».",
-     "source": "https://www.php.net/manual/en/function.password-verify.php",
-     "preuve": "password_verify"
+     "explication": "password_verify(mot de passe, empreinte) vérifie qu'un mot de passe saisi correspond à l'empreinte créée par password_hash().",
+     "source": "https://www.php.net/manual/en/function.password-verify.php"
     },
     {
      "type": "qcm",
@@ -1979,23 +1369,8 @@
       "email_check()",
       "is_email()"
      ],
-     "explication": "La bonne réponse est « filter_var() ».",
-     "source": "https://www.php.net/manual/en/function.filter-var.php",
-     "preuve": "filter_var"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle constante de filtre valide une adresse e-mail ?",
-     "code": null,
-     "choix": [
-      "FILTER_VALIDATE_EMAIL",
-      "FILTER_EMAIL_OK",
-      "VALID_EMAIL",
-      "EMAIL_CHECK"
-     ],
-     "explication": "La bonne réponse est « FILTER_VALIDATE_EMAIL ».",
-     "source": "https://www.php.net/manual/en/function.filter-var.php",
-     "preuve": "FILTER_VALIDATE_EMAIL"
+     "explication": "filter_var() valide ou nettoie une valeur selon un filtre, par exemple FILTER_VALIDATE_EMAIL pour une adresse e-mail.",
+     "source": "https://www.php.net/manual/en/function.filter-var.php"
     },
     {
      "type": "qcm",
@@ -2007,9 +1382,8 @@
       "SQLHelper",
       "DBSecure"
      ],
-     "explication": "La bonne réponse est « PDO ».",
-     "source": "https://www.php.net/manual/en/book.pdo.php",
-     "preuve": "pdo"
+     "explication": "PDO est l'interface moderne d'accès aux bases de données en PHP. Elle fonctionne avec plusieurs SGBD et gère les requêtes préparées.",
+     "source": "https://www.php.net/manual/en/book.pdo.php"
     },
     {
      "type": "qcm",
@@ -2021,9 +1395,8 @@
       "compile()",
       "bind_query()"
      ],
-     "explication": "La bonne réponse est « prepare() ».",
-     "source": "https://www.php.net/manual/en/pdo.prepare.php",
-     "preuve": "prepare"
+     "explication": "prepare() envoie un modèle de requête avec des paramètres et renvoie un objet que l'on exécute ensuite avec execute().",
+     "source": "https://www.php.net/manual/en/pdo.prepare.php"
     },
     {
      "type": "qcm",
@@ -2035,23 +1408,8 @@
       "crypt_pwd()",
       "secure()"
      ],
-     "explication": "La bonne réponse est « password_hash() ».",
-     "source": "https://www.php.net/manual/en/function.password-hash.php",
-     "preuve": "password_hash"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction retire les balises HTML d'une chaîne ?",
-     "code": null,
-     "choix": [
-      "strip_tags()",
-      "remove_tags()",
-      "clean_html()",
-      "no_html()"
-     ],
-     "explication": "La bonne réponse est « strip_tags() ».",
-     "source": "https://www.php.net/manual/en/function.strip-tags.php",
-     "preuve": "strip_tags"
+     "explication": "password_hash() calcule une empreinte sécurisée avec un algorithme adapté et un sel aléatoire. On ne stocke jamais un mot de passe en clair.",
+     "source": "https://www.php.net/manual/en/function.password-hash.php"
     },
     {
      "type": "qcm",
@@ -2063,9 +1421,8 @@
       "Crée un cookie",
       "Inclut un fichier"
      ],
-     "explication": "La bonne réponse est « Redirige le navigateur ».",
-     "source": "https://www.php.net/manual/en/function.header.php",
-     "preuve": "location"
+     "explication": "header('Location: /accueil') envoie un en-tête qui demande au navigateur de se rendre sur une autre adresse. Il faut l'appeler avant toute sortie, puis arrêter le script avec exit.",
+     "source": "https://www.php.net/manual/en/function.header.php"
     },
     {
      "type": "qcm",
@@ -2077,23 +1434,8 @@
       "upload()",
       "copy_upload()"
      ],
-     "explication": "La bonne réponse est « move_uploaded_file() ».",
-     "source": "https://www.php.net/manual/en/function.move-uploaded-file.php",
-     "preuve": "move_uploaded_file"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle directive affiche les erreurs pendant le développement ?",
-     "code": null,
-     "choix": [
-      "display_errors",
-      "show_errors",
-      "debug_mode",
-      "print_errors"
-     ],
-     "explication": "La bonne réponse est « display_errors ».",
-     "source": "https://www.php.net/manual/en/errorfunc.configuration.php",
-     "preuve": "display_errors"
+     "explication": "move_uploaded_file() déplace le fichier téléversé de son emplacement temporaire vers sa destination définitive, en vérifiant qu'il vient bien d'un envoi HTTP.",
+     "source": "https://www.php.net/manual/en/function.move-uploaded-file.php"
     },
     {
      "type": "qcm",
@@ -2105,9 +1447,8 @@
       "escape_html()",
       "html_safe()"
      ],
-     "explication": "La bonne réponse est « htmlspecialchars() ».",
-     "source": "https://www.php.net/manual/en/function.htmlspecialchars.php",
-     "preuve": "htmlspecialchars"
+     "explication": "htmlspecialchars() remplace les caractères spéciaux (<, >, &, \") par des entités HTML. Cela empêche l'injection de code dans la page (faille XSS).",
+     "source": "https://www.php.net/manual/en/function.htmlspecialchars.php"
     },
     {
      "type": "qcm",
@@ -2119,9 +1460,8 @@
       "session_clear()",
       "close_session()"
      ],
-     "explication": "La bonne réponse est « session_destroy() ».",
-     "source": "https://www.php.net/manual/en/function.session-destroy.php",
-     "preuve": "session_destroy"
+     "explication": "session_destroy() détruit toutes les données de la session courante, par exemple à la déconnexion. Il faut aussi vider $_SESSION.",
+     "source": "https://www.php.net/manual/en/function.session-destroy.php"
     },
     {
      "type": "qcm",
@@ -2133,23 +1473,8 @@
       "$_INPUT et $_OUT",
       "$_SEND et $_RECV"
      ],
-     "explication": "La bonne réponse est « $_GET et $_POST ».",
-     "source": "https://www.w3schools.com/php/php_forms.asp",
-     "preuve": "$_POST"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que contient $_POST ?",
-     "code": null,
-     "choix": [
-      "Les variables reçues par la méthode HTTP POST",
-      "Les cookies",
-      "Les fichiers du serveur",
-      "Les variables d'environnement"
-     ],
-     "explication": "La bonne réponse est « Les variables reçues par la méthode HTTP POST ».",
-     "source": "https://www.w3schools.com/php/php_superglobals_post.asp",
-     "preuve": "HTTP POST method"
+     "explication": "$_GET et $_POST sont les superglobales qui récupèrent les données d'un formulaire, selon la méthode d'envoi choisie.",
+     "source": "https://www.w3schools.com/php/php_forms.asp"
     },
     {
      "type": "qcm",
@@ -2161,9 +1486,8 @@
       "Seulement dans les classes",
       "Seulement dans le fichier principal"
      ],
-     "explication": "La bonne réponse est « Dans toutes les portées ».",
-     "source": "https://www.w3schools.com/php/php_superglobals_post.asp",
-     "preuve": "all scopes"
+     "explication": "Les superglobales sont accessibles dans toutes les portées : dans les fonctions et les classes, sans avoir à les passer en paramètre.",
+     "source": "https://www.w3schools.com/php/php_superglobals_post.asp"
     },
     {
      "type": "qcm",
@@ -2175,9 +1499,8 @@
       "form",
       "body"
      ],
-     "explication": "La bonne réponse est « post ».",
-     "source": "https://www.w3schools.com/php/php_superglobals_post.asp",
-     "preuve": "method attribute"
+     "explication": "method=\"post\" envoie les données dans le corps de la requête HTTP, ce qui permet de les récupérer avec $_POST.",
+     "source": "https://www.w3schools.com/php/php_superglobals_post.asp"
     },
     {
      "type": "qcm",
@@ -2189,23 +1512,8 @@
       "Des fichiers temporaires",
       "Des mots de passe en clair"
      ],
-     "explication": "La bonne réponse est « Des informations sur un seul utilisateur, disponibles dans toutes les pages ».",
-     "source": "https://www.w3schools.com/php/php_sessions.asp",
-     "preuve": "one single user"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel problème les sessions résolvent-elles ?",
-     "code": null,
-     "choix": [
-      "Le serveur web ne sait pas qui est l'utilisateur d'une page à l'autre",
-      "Le chargement lent des images",
-      "Le CSS non supporté",
-      "Les erreurs JavaScript"
-     ],
-     "explication": "La bonne réponse est « Le serveur web ne sait pas qui est l'utilisateur d'une page à l'autre ».",
-     "source": "https://www.w3schools.com/php/php_sessions.asp",
-     "preuve": "does not know who you are"
+     "explication": "Les variables de session conservent des informations sur un seul utilisateur et restent disponibles sur toutes les pages, car HTTP seul ne garde pas la mémoire.",
+     "source": "https://www.w3schools.com/php/php_sessions.asp"
     },
     {
      "type": "qcm",
@@ -2217,9 +1525,8 @@
       "Une table de base de données",
       "Une image"
      ],
-     "explication": "La bonne réponse est « Un petit fichier texte stocké par le serveur dans le navigateur ».",
-     "source": "https://www.w3schools.com/php/php_cookies.asp",
-     "preuve": "small text file"
+     "explication": "Un cookie est un petit fichier texte que le serveur demande au navigateur de stocker ; il est renvoyé avec chaque requête suivante.",
+     "source": "https://www.w3schools.com/php/php_cookies.asp"
     },
     {
      "type": "qcm",
@@ -2231,9 +1538,8 @@
       "expire",
       "path"
      ],
-     "explication": "La bonne réponse est « name ».",
-     "source": "https://www.w3schools.com/php/php_cookies.asp",
-     "preuve": "Only the name parameter is required"
+     "explication": "Seul le paramètre name de setcookie() est obligatoire. Les autres (valeur, expiration, chemin, domaine…) sont facultatifs.",
+     "source": "https://www.w3schools.com/php/php_cookies.asp"
     },
     {
      "type": "qcm",
@@ -2245,23 +1551,8 @@
       "Compiler du PHP",
       "Chiffrer des fichiers"
      ],
-     "explication": "La bonne réponse est « Mémoriser une préférence de langue ou le statut de connexion ».",
-     "source": "https://www.w3schools.com/php/php_cookies.asp",
-     "preuve": "Language preferences"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quoi servent surtout les requêtes préparées ?",
-     "code": null,
-     "choix": [
-      "À empêcher les injections SQL",
-      "À mettre en forme du HTML",
-      "À compresser les données",
-      "À envoyer des e-mails"
-     ],
-     "explication": "La bonne réponse est « À empêcher les injections SQL ».",
-     "source": "https://www.w3schools.com/php/php_mysql_prepared_statements.asp",
-     "preuve": "SQL injection"
+     "explication": "Les cookies conviennent à de petites données comme la langue préférée, le statut de connexion ou le contenu d'un panier.",
+     "source": "https://www.w3schools.com/php/php_cookies.asp"
     },
     {
      "type": "qcm",
@@ -2273,9 +1564,8 @@
       "Elles les chiffrent",
       "Elles les suppriment"
      ],
-     "explication": "La bonne réponse est « Elles les séparent ».",
-     "source": "https://www.w3schools.com/php/php_mysql_prepared_statements.asp",
-     "preuve": "separate the data"
+     "explication": "Les requêtes préparées séparent les commandes SQL des données : les valeurs ne sont jamais interprétées comme du code, ce qui bloque l'injection SQL.",
+     "source": "https://www.w3schools.com/php/php_mysql_prepared_statements.asp"
     },
     {
      "type": "qcm",
@@ -2287,9 +1577,8 @@
       "Le résultat",
       "Le mot de passe"
      ],
-     "explication": "La bonne réponse est « Des espaces réservés (?) à la place des valeurs ».",
-     "source": "https://www.w3schools.com/php/php_mysql_prepared_statements.asp",
-     "preuve": "placeholders"
+     "explication": "À l'étape « préparer », on envoie un modèle de requête avec des espaces réservés (? ou :nom) à la place des valeurs, qui seront liées plus tard.",
+     "source": "https://www.w3schools.com/php/php_mysql_prepared_statements.asp"
     }
    ],
    "source": "https://www.php.net/manual/en/tutorial.forms.php"

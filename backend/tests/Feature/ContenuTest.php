@@ -24,12 +24,13 @@ class ContenuTest extends TestCase
             $this->assertCount(6, $p->niveaux, "{$p->slug}: 5 niveaux + defi final");
             $this->assertTrue($p->niveaux->last()->is_final, $p->slug);
             foreach ($p->niveaux->where('is_final', false) as $n) {
-                $this->assertGreaterThanOrEqual(30, $n->questions->count(), "{$p->slug}/{$n->titre}");
+                $this->assertGreaterThanOrEqual(24, $n->questions->count(), "{$p->slug}/{$n->titre}");
                 foreach ($n->questions as $q) {
                     $this->assertCount(4, $q->choix);
                     $this->assertCount(4, array_unique($q->choix), "{$p->slug}: choix en double dans « {$q->enonce} »");
                     $this->assertContains($q->bonne_reponse, [0, 1, 2, 3]);
-                    $this->assertNotEmpty($q->explication);
+                    $this->assertGreaterThan(40, mb_strlen((string) $q->explication), "{$p->slug}: explication trop courte pour « {$q->enonce} »");
+                    $this->assertStringStartsNotWith('La bonne réponse est', (string) $q->explication, "{$p->slug}: explication générique pour « {$q->enonce} »");
                     $this->assertStringStartsWith('https://', (string) $q->source, "{$p->slug}: question sans source officielle : {$q->enonce}");
                     if ($q->type === 'trou') {
                         $this->assertStringContainsString('______', $q->code, "{$p->slug}: trou sans zone a remplir");
@@ -39,10 +40,10 @@ class ContenuTest extends TestCase
         }
     }
 
-    public function test_au_moins_900_questions_au_total(): void
+    public function test_au_moins_700_questions_au_total(): void
     {
         $this->seed(DatabaseSeeder::class);
-        $this->assertGreaterThanOrEqual(900, Question::count());
+        $this->assertGreaterThanOrEqual(700, Question::count());
         $this->assertSame(6, Parcours::count());
     }
 

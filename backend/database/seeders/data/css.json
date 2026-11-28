@@ -17,7 +17,7 @@
       "carte",
       "*carte"
      ],
-     "explication": "Une classe se sélectionne avec un point."
+     "explication": "Un sélecteur de classe commence par un point : .carte cible tous les éléments dont l'attribut class contient « carte ». Plusieurs éléments peuvent partager la même classe."
     },
     {
      "type": "qcm",
@@ -29,19 +29,7 @@
       "menu#",
       "@menu"
      ],
-     "explication": "Un id se sélectionne avec un dièse."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quel sélecteur cible tous les paragraphes ?",
-     "code": "______ {\n  color: red;\n}",
-     "choix": [
-      "p",
-      ".p",
-      "#p",
-      "<p>"
-     ],
-     "explication": "Un nom de balise sans symbole cible tous les éléments de ce type."
+     "explication": "Un sélecteur d'id commence par un dièse : #menu cible l'élément dont l'id est « menu ». Un id doit être unique dans la page."
     },
     {
      "type": "qcm",
@@ -53,7 +41,7 @@
       ".all",
       "@"
      ],
-     "explication": "L'étoile est le sélecteur universel."
+     "explication": "L'étoile * est le sélecteur universel : elle cible tous les éléments de la page. On l'utilise souvent pour une remise à zéro des marges."
     },
     {
      "type": "qcm",
@@ -65,23 +53,8 @@
       "nav, a",
       "nav ~ a"
      ],
-     "explication": "La bonne réponse est « nav a ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Descendant_combinator",
-     "preuve": "descendant"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel combinateur cible uniquement les enfants directs ?",
-     "code": null,
-     "choix": [
-      ">",
-      "+",
-      "~",
-      "|"
-     ],
-     "explication": "La bonne réponse est « > ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Child_combinator",
-     "preuve": "child"
+     "explication": "L'espace entre deux sélecteurs est le combinateur de descendance : nav a cible tous les liens situés dans un <nav>, à n'importe quelle profondeur. nav > a ne ciblerait que les enfants directs.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Descendant_combinator"
     },
     {
      "type": "qcm",
@@ -93,9 +66,8 @@
       "h1 + h2",
       "h1 > h2"
      ],
-     "explication": "La bonne réponse est « h1, h2 ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Selector_list",
-     "preuve": "comma"
+     "explication": "La virgule sépare plusieurs sélecteurs qui partagent les mêmes règles : h1, h2 applique le style aux deux. Sans virgule, h1 h2 cibleraient un h2 à l'intérieur d'un h1.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Selector_list"
     },
     {
      "type": "qcm",
@@ -107,23 +79,8 @@
       "a.hover",
       "a:over"
      ],
-     "explication": "La bonne réponse est « a:hover ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover",
-     "preuve": "hover"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel sélecteur cible le premier enfant d'un élément ?",
-     "code": null,
-     "choix": [
-      ":first-child",
-      ":first",
-      ":child(1)",
-      ":initial"
-     ],
-     "explication": "La bonne réponse est « :first-child ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:first-child",
-     "preuve": "first"
+     "explication": ":hover est une pseudo-classe qui s'applique quand la souris survole l'élément. On l'écrit avec un seul deux-points, contrairement aux pseudo-éléments.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover"
     },
     {
      "type": "qcm",
@@ -135,9 +92,8 @@
       "::pre",
       "::start"
      ],
-     "explication": "La bonne réponse est « ::before ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/::before",
-     "preuve": "before"
+     "explication": "::before est un pseudo-élément : il crée du contenu généré avant le contenu de l'élément, avec la propriété content. Il s'écrit avec deux deux-points.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/::before"
     },
     {
      "type": "qcm",
@@ -149,9 +105,8 @@
       "input.type=email",
       "input{type:email}"
      ],
-     "explication": "La bonne réponse est « input[type=\"email\"] ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors",
-     "preuve": "attribute"
+     "explication": "Un sélecteur d'attribut s'écrit entre crochets : input[type=\"email\"] cible seulement les champs dont le type est email.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors"
     },
     {
      "type": "qcm",
@@ -163,23 +118,8 @@
       "La plus courte l'emporte",
       "Le navigateur choisit au hasard"
      ],
-     "explication": "La bonne réponse est « La dernière déclarée l'emporte ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity",
-     "preuve": "specificity"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel sélecteur a la spécificité la plus forte ?",
-     "code": null,
-     "choix": [
-      "Un id (#menu)",
-      "Une classe (.menu)",
-      "Une balise (div)",
-      "Le sélecteur universel (*)"
-     ],
-     "explication": "La bonne réponse est « Un id (#menu) ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity",
-     "preuve": "id"
+     "explication": "À spécificité égale, la dernière règle écrite dans la feuille de style l'emporte. C'est ce qu'on appelle la cascade.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity"
     },
     {
      "type": "qcm",
@@ -191,9 +131,8 @@
       "Rend la propriété obligatoire en HTML",
       "Ignore la cascade du parent"
      ],
-     "explication": "La bonne réponse est « Donne la priorité maximale à la déclaration ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/important",
-     "preuve": "important"
+     "explication": "!important donne la priorité maximale à une déclaration, au-dessus de la spécificité normale. À utiliser avec parcimonie, car il rend le CSS difficile à maintenir.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/important"
     },
     {
      "type": "trou",
@@ -205,23 +144,8 @@
       "typing",
       "selected"
      ],
-     "explication": "La bonne réponse est « focus ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus",
-     "preuve": "focus"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle syntaxe cible un élément ayant à la fois les classes a et b ?",
-     "code": null,
-     "choix": [
-      ".a.b",
-      ".a .b",
-      ".a, .b",
-      ".a > .b"
-     ],
-     "explication": "La bonne réponse est « .a.b ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors",
-     "preuve": "class"
+     "explication": ":focus s'applique à l'élément qui a le focus, par exemple un champ dans lequel on est en train d'écrire. Les autres noms n'existent pas en CSS.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus"
     },
     {
      "type": "qcm",
@@ -233,9 +157,8 @@
       ":last-sibling",
       ":final"
      ],
-     "explication": "La bonne réponse est « :last-of-type ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:last-of-type",
-     "preuve": "last"
+     "explication": ":last-of-type cible l'élément qui est le dernier de son type parmi ses frères. Il ne s'agit donc pas forcément du dernier enfant tout court.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:last-of-type"
     },
     {
      "type": "qcm",
@@ -247,23 +170,8 @@
       "Dans <meta>",
       "Dans <script type=\"css\">"
      ],
-     "explication": "La bonne réponse est « Dans une balise <style> ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style",
-     "preuve": "style"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel attribut applique du CSS directement sur une balise ?",
-     "code": null,
-     "choix": [
-      "style",
-      "css",
-      "class-style",
-      "inline"
-     ],
-     "explication": "La bonne réponse est « style ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/style",
-     "preuve": "style"
+     "explication": "Du CSS interne s'écrit dans une balise <style>, généralement dans le <head>. Il n'existe pas de balise <css>.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style"
     },
     {
      "type": "qcm",
@@ -275,9 +183,8 @@
       "h1 p",
       "h1 | p"
      ],
-     "explication": "La bonne réponse est « h1 + p ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Next-sibling_combinator",
-     "preuve": "next"
+     "explication": "Le combinateur + cible le frère qui suit immédiatement : h1 + p sélectionne le premier paragraphe placé juste après un h1.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Next-sibling_combinator"
     },
     {
      "type": "qcm",
@@ -289,23 +196,8 @@
       "Sept",
       "Dix"
      ],
-     "explication": "La bonne réponse est « Cinq ».",
-     "source": "https://www.w3schools.com/css/css_selectors.asp",
-     "preuve": "five categories"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que sélectionne un sélecteur de balise comme p ?",
-     "code": null,
-     "choix": [
-      "Tous les éléments <p> de la page",
-      "Seulement le premier <p>",
-      "Les éléments de classe p",
-      "L'élément d'id p"
-     ],
-     "explication": "La bonne réponse est « Tous les éléments <p> de la page ».",
-     "source": "https://www.w3schools.com/css/css_selectors.asp",
-     "preuve": "element selector"
+     "explication": "On distingue cinq catégories de sélecteurs : simples, combinateurs, pseudo-classes, pseudo-éléments et sélecteurs d'attribut.",
+     "source": "https://www.w3schools.com/css/css_selectors.asp"
     },
     {
      "type": "qcm",
@@ -317,9 +209,8 @@
       "Six",
       "Huit"
      ],
-     "explication": "La bonne réponse est « Quatre ».",
-     "source": "https://www.w3schools.com/css/css_combinators.asp",
-     "preuve": "four different combinators"
+     "explication": "Il y a quatre combinateurs : descendance (espace), enfant direct (>), frère suivant (+) et frères suivants (~).",
+     "source": "https://www.w3schools.com/css/css_combinators.asp"
     },
     {
      "type": "qcm",
@@ -331,9 +222,8 @@
       "Le combinateur de frère suivant",
       "Le combinateur de frères suivants"
      ],
-     "explication": "La bonne réponse est « Le combinateur de descendance ».",
-     "source": "https://www.w3schools.com/css/css_combinators.asp",
-     "preuve": "Descendant combinator (space)"
+     "explication": "Un espace entre deux sélecteurs est le combinateur de descendance : il cible tous les descendants, pas seulement les enfants directs. L'enfant direct s'écrit >.",
+     "source": "https://www.w3schools.com/css/css_combinators.asp"
     },
     {
      "type": "qcm",
@@ -345,23 +235,8 @@
       ">",
       "*"
      ],
-     "explication": "La bonne réponse est « ~ ».",
-     "source": "https://www.w3schools.com/css/css_combinators.asp",
-     "preuve": "Subsequent-sibling"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment note-t-on une pseudo-classe ?",
-     "code": null,
-     "choix": [
-      "Avec un seul deux-points (:)",
-      "Avec deux deux-points (::)",
-      "Avec un dièse (#)",
-      "Avec un point (.)"
-     ],
-     "explication": "La bonne réponse est « Avec un seul deux-points (:) ».",
-     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
-     "preuve": "single colon"
+     "explication": "Le tilde ~ cible tous les frères suivants d'un élément, alors que + ne cible que le frère immédiatement suivant.",
+     "source": "https://www.w3schools.com/css/css_combinators.asp"
     },
     {
      "type": "qcm",
@@ -373,9 +248,8 @@
       "Avec un arobase",
       "Avec un tiret"
      ],
-     "explication": "La bonne réponse est « Avec deux deux-points (::) ».",
-     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp",
-     "preuve": "double colon"
+     "explication": "Un pseudo-élément se note avec deux deux-points (::before, ::first-letter). Une pseudo-classe n'en prend qu'un (:hover).",
+     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp"
     },
     {
      "type": "qcm",
@@ -387,23 +261,8 @@
       "::initial",
       "::letter"
      ],
-     "explication": "La bonne réponse est « ::first-letter ».",
-     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp",
-     "preuve": "first-letter"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle pseudo-classe cible un lien non visité ?",
-     "code": null,
-     "choix": [
-      ":link",
-      ":unvisited",
-      ":new",
-      ":href"
-     ],
-     "explication": "La bonne réponse est « :link ».",
-     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
-     "preuve": "unvisited links"
+     "explication": "::first-letter met en forme la première lettre d'un texte, ce qui permet par exemple de faire une lettrine.",
+     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp"
     },
     {
      "type": "qcm",
@@ -415,9 +274,8 @@
       ":pressed",
       ":down"
      ],
-     "explication": "La bonne réponse est « :active ».",
-     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
-     "preuve": ":active"
+     "explication": ":active s'applique pendant qu'un élément est activé, par exemple le temps d'un clic maintenu sur un bouton ou un lien.",
+     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp"
     },
     {
      "type": "qcm",
@@ -429,23 +287,8 @@
       "Les éléments dont href contient https",
       "Les éléments sans href"
      ],
-     "explication": "La bonne réponse est « Les éléments dont href commence par https ».",
-     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
-     "preuve": "starts with"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que sélectionne [href$=\".pdf\"] ?",
-     "code": null,
-     "choix": [
-      "Les éléments dont href se termine par .pdf",
-      "Les éléments dont href commence par .pdf",
-      "Les éléments qui contiennent .pdf n'importe où",
-      "Les éléments pdf"
-     ],
-     "explication": "La bonne réponse est « Les éléments dont href se termine par .pdf ».",
-     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
-     "preuve": "ends with"
+     "explication": "L'opérateur ^= signifie « commence par » : [href^=\"https\"] sélectionne les éléments dont href débute par https, par exemple les liens sécurisés.",
+     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp"
     },
     {
      "type": "qcm",
@@ -457,9 +300,8 @@
       "Des accolades {}",
       "Des chevrons <>"
      ],
-     "explication": "La bonne réponse est « Des crochets [] ».",
-     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
-     "preuve": "square brackets"
+     "explication": "Les sélecteurs d'attribut s'écrivent entre crochets : [attribut], [attribut=\"valeur\"], [attribut^=\"début\"]…",
+     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp"
     },
     {
      "type": "qcm",
@@ -471,9 +313,8 @@
       "La vitesse d'affichage",
       "La taille du fichier CSS"
      ],
-     "explication": "La bonne réponse est « Quelle déclaration est finalement appliquée à un élément ».",
-     "source": "https://www.w3schools.com/css/css_specificity.asp",
-     "preuve": "algorithm"
+     "explication": "La spécificité est l'algorithme qui détermine quelle règle s'applique quand plusieurs ciblent le même élément : un id pèse plus qu'une classe, qui pèse plus qu'une balise.",
+     "source": "https://www.w3schools.com/css/css_specificity.asp"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors"
@@ -492,7 +333,7 @@
       "font-color",
       "foreground"
      ],
-     "explication": "color définit la couleur du texte."
+     "explication": "color définit la couleur du texte d'un élément. Pour la couleur de fond, il faut background-color."
     },
     {
      "type": "qcm",
@@ -504,19 +345,7 @@
       "color-back",
       "fill"
      ],
-     "explication": "background-color colore l'arrière-plan."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle propriété définit la taille du texte ?",
-     "code": "p {\n  ______: 18px;\n}",
-     "choix": [
-      "font-size",
-      "text-size",
-      "size",
-      "font-height"
-     ],
-     "explication": "font-size règle la taille de la police."
+     "explication": "background-color colore l'arrière-plan d'un élément. La couleur du texte se règle, elle, avec color."
     },
     {
      "type": "qcm",
@@ -528,7 +357,7 @@
       "font: bolder-text",
       "bold: true"
      ],
-     "explication": "font-weight contrôle l'épaisseur."
+     "explication": "font-weight règle l'épaisseur du texte : bold le met en gras, normal le remet en épaisseur standard, et on peut aussi donner un nombre de 100 à 900."
     },
     {
      "type": "qcm",
@@ -540,23 +369,8 @@
       "#0000ff",
       "#ffff00"
      ],
-     "explication": "La bonne réponse est « #ff0000 ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color",
-     "preuve": "hex"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que représente rgb(0, 0, 255) ?",
-     "code": null,
-     "choix": [
-      "Du bleu",
-      "Du vert",
-      "Du rouge",
-      "Du noir"
-     ],
-     "explication": "La bonne réponse est « Du bleu ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgb",
-     "preuve": "rgb"
+     "explication": "En hexadécimal, #ff0000 vaut rouge au maximum, vert et bleu à zéro. Chaque paire de chiffres (rr gg bb) règle l'intensité d'une couleur de 00 à ff.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color"
     },
     {
      "type": "qcm",
@@ -568,9 +382,8 @@
       "transparency",
       "visible"
      ],
-     "explication": "La bonne réponse est « opacity ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/opacity",
-     "preuve": "opacity"
+     "explication": "opacity règle la transparence de l'élément entier, contenu compris, entre 0 (invisible) et 1 (opaque). rgba() ne rend transparente que la couleur.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/opacity"
     },
     {
      "type": "qcm",
@@ -582,23 +395,8 @@
       "font-align: center",
       "text-position: center"
      ],
-     "explication": "La bonne réponse est « text-align: center ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-align",
-     "preuve": "center"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle déclaration retire le soulignement d'un lien ?",
-     "code": null,
-     "choix": [
-      "text-decoration: none",
-      "underline: none",
-      "text-style: none",
-      "link-line: none"
-     ],
-     "explication": "La bonne réponse est « text-decoration: none ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration",
-     "preuve": "underline"
+     "explication": "text-align: center centre le texte horizontalement dans son conteneur. Les autres propriétés proposées n'existent pas.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-align"
     },
     {
      "type": "qcm",
@@ -610,9 +408,8 @@
       "text-font",
       "typeface"
      ],
-     "explication": "La bonne réponse est « font-family ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-family",
-     "preuve": "font-family"
+     "explication": "font-family définit la police. On y met plusieurs noms séparés par des virgules, du plus souhaité à une famille générique de secours.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-family"
     },
     {
      "type": "qcm",
@@ -624,9 +421,8 @@
       "text-gap",
       "row-height"
      ],
-     "explication": "La bonne réponse est « line-height ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
-     "preuve": "line-height"
+     "explication": "line-height règle la hauteur de ligne, donc l'espace entre les lignes d'un texte. Une valeur autour de 1.5 améliore la lisibilité.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height"
     },
     {
      "type": "qcm",
@@ -638,23 +434,8 @@
       "text-space",
       "word-gap"
      ],
-     "explication": "La bonne réponse est « letter-spacing ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing",
-     "preuve": "letter-spacing"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle déclaration met le texte en majuscules sans le retaper ?",
-     "code": null,
-     "choix": [
-      "text-transform: uppercase",
-      "font-case: upper",
-      "text-case: caps",
-      "uppercase: true"
-     ],
-     "explication": "La bonne réponse est « text-transform: uppercase ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-transform",
-     "preuve": "uppercase"
+     "explication": "letter-spacing règle l'espace entre les lettres, alors que word-spacing règle celui entre les mots.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing"
     },
     {
      "type": "qcm",
@@ -666,9 +447,8 @@
       "text-glow",
       "shadow-text"
      ],
-     "explication": "La bonne réponse est « text-shadow ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow",
-     "preuve": "shadow"
+     "explication": "text-shadow ajoute une ombre au texte, avec un décalage horizontal, un décalage vertical, un flou et une couleur. box-shadow s'applique à la boîte.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow"
     },
     {
      "type": "trou",
@@ -680,23 +460,8 @@
       "curved",
       "tilt"
      ],
-     "explication": "La bonne réponse est « italic ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-style",
-     "preuve": "italic"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle unité est relative à la taille de police de l'élément ?",
-     "code": null,
-     "choix": [
-      "em",
-      "px",
-      "vh",
-      "cm"
-     ],
-     "explication": "La bonne réponse est « em ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
-     "preuve": "em"
+     "explication": "font-style: italic met le texte en italique. La valeur oblique existe aussi, mais les autres propositions ne sont pas valides.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-style"
     },
     {
      "type": "qcm",
@@ -708,9 +473,8 @@
       "pt",
       "cm"
      ],
-     "explication": "La bonne réponse est « rem ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
-     "preuve": "rem"
+     "explication": "rem est relative à la taille de police de l'élément racine <html>, alors que em dépend de l'élément courant. rem évite les effets en cascade.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/length"
     },
     {
      "type": "qcm",
@@ -722,23 +486,8 @@
       "line-fade()",
       "fade-linear()"
      ],
-     "explication": "La bonne réponse est « linear-gradient() ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient",
-     "preuve": "linear-gradient"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété définit une image de fond ?",
-     "code": null,
-     "choix": [
-      "background-image",
-      "bg-picture",
-      "image-background",
-      "back-image"
-     ],
-     "explication": "La bonne réponse est « background-image ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/background-image",
-     "preuve": "background-image"
+     "explication": "linear-gradient() crée une transition de couleurs en ligne droite. On l'utilise dans background-image, avec au moins deux couleurs.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient"
     },
     {
      "type": "qcm",
@@ -750,9 +499,8 @@
       "@typeface",
       "@load-font"
      ],
-     "explication": "La bonne réponse est « @font-face ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face",
-     "preuve": "font-face"
+     "explication": "@font-face déclare une police personnalisée : on y indique son nom et le fichier à charger avec src. On l'emploie ensuite dans font-family.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face"
     },
     {
      "type": "qcm",
@@ -764,23 +512,8 @@
       "256",
       "1000"
      ],
-     "explication": "La bonne réponse est « 140 ».",
-     "source": "https://www.w3schools.com/css/css_colors.asp",
-     "preuve": "140 standard color names"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quels formats permettent de définir une couleur en CSS ?",
-     "code": null,
-     "choix": [
-      "Nom, HEX, RGB, HSL, RGBA et HSLA",
-      "Seulement HEX",
-      "Seulement les noms",
-      "Seulement RGB et CMYK"
-     ],
-     "explication": "La bonne réponse est « Nom, HEX, RGB, HSL, RGBA et HSLA ».",
-     "source": "https://www.w3schools.com/css/css_colors.asp",
-     "preuve": "HSLA"
+     "explication": "CSS et HTML reconnaissent 140 noms de couleurs standard, comme tomato ou dodgerblue.",
+     "source": "https://www.w3schools.com/css/css_colors.asp"
     },
     {
      "type": "qcm",
@@ -792,9 +525,8 @@
       "Dans le sélecteur title",
       "Dans le sélecteur html::root"
      ],
-     "explication": "La bonne réponse est « Dans le sélecteur body ».",
-     "source": "https://www.w3schools.com/css/css_text.asp",
-     "preuve": "body selector"
+     "explication": "La couleur de texte par défaut de la page se règle avec color sur le sélecteur body : tous les éléments la reprennent par héritage.",
+     "source": "https://www.w3schools.com/css/css_text.asp"
     },
     {
      "type": "qcm",
@@ -806,9 +538,8 @@
       "Avec des tirets",
       "Sans espace"
      ],
-     "explication": "La bonne réponse est « Entre guillemets ».",
-     "source": "https://www.w3schools.com/css/css_font.asp",
-     "preuve": "quotation marks"
+     "explication": "Un nom de police de plusieurs mots s'écrit entre guillemets, par exemple font-family: \"Times New Roman\", serif.",
+     "source": "https://www.w3schools.com/css/css_font.asp"
     },
     {
      "type": "qcm",
@@ -820,23 +551,8 @@
       "Une police payante",
       "Une famille d'emojis"
      ],
-     "explication": "La bonne réponse est « Une famille générique comme serif ou sans-serif ».",
-     "source": "https://www.w3schools.com/css/css_font.asp",
-     "preuve": "generic family"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment sépare-t-on les noms de polices dans font-family ?",
-     "code": null,
-     "choix": [
-      "Par des virgules",
-      "Par des points-virgules",
-      "Par des espaces",
-      "Par des barres verticales"
-     ],
-     "explication": "La bonne réponse est « Par des virgules ».",
-     "source": "https://www.w3schools.com/css/css_font.asp",
-     "preuve": "comma"
+     "explication": "La liste de polices se termine par une famille générique (serif, sans-serif, monospace…) : si aucune police nommée n'est disponible, le navigateur choisit une police similaire.",
+     "source": "https://www.w3schools.com/css/css_font.asp"
     },
     {
      "type": "qcm",
@@ -848,9 +564,8 @@
       "image-repeat",
       "background-tile"
      ],
-     "explication": "La bonne réponse est « background-repeat ».",
-     "source": "https://www.w3schools.com/css/css_background.asp",
-     "preuve": "background-repeat"
+     "explication": "background-repeat décide si l'image de fond se répète. Par défaut elle se répète dans les deux directions ; no-repeat l'affiche une seule fois.",
+     "source": "https://www.w3schools.com/css/css_background.asp"
     },
     {
      "type": "qcm",
@@ -862,23 +577,8 @@
       "background-place",
       "image-position"
      ],
-     "explication": "La bonne réponse est « background-position ».",
-     "source": "https://www.w3schools.com/css/css_background.asp",
-     "preuve": "background-position"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété raccourcie regroupe toutes les propriétés de fond ?",
-     "code": null,
-     "choix": [
-      "background",
-      "bg",
-      "back",
-      "background-all"
-     ],
-     "explication": "La bonne réponse est « background ».",
-     "source": "https://www.w3schools.com/css/css_background.asp",
-     "preuve": "shorthand"
+     "explication": "background-position fixe l'emplacement de l'image de fond dans l'élément, avec des mots-clés (center, top…) ou des valeurs.",
+     "source": "https://www.w3schools.com/css/css_background.asp"
     },
     {
      "type": "qcm",
@@ -890,9 +590,8 @@
       "Seulement les points",
       "Seulement les centimètres"
      ],
-     "explication": "La bonne réponse est « Les unités relatives ».",
-     "source": "https://www.w3schools.com/css/css_units.asp",
-     "preuve": "Relative length units"
+     "explication": "Les unités relatives (%, em, rem, vw…) s'adaptent à la taille de l'écran ou de la police. Les unités absolues comme px ne bougent pas.",
+     "source": "https://www.w3schools.com/css/css_units.asp"
     },
     {
      "type": "qcm",
@@ -904,23 +603,8 @@
       "mm",
       "in"
      ],
-     "explication": "La bonne réponse est « px ».",
-     "source": "https://www.w3schools.com/css/css_units.asp",
-     "preuve": "most used absolute unit"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Combien de types de dégradés CSS définit-on ?",
-     "code": null,
-     "choix": [
-      "Trois : linéaire, radial et conique",
-      "Deux : linéaire et radial",
-      "Un seul : linéaire",
-      "Quatre"
-     ],
-     "explication": "La bonne réponse est « Trois : linéaire, radial et conique ».",
-     "source": "https://www.w3schools.com/css/css3_gradients.asp",
-     "preuve": "three types of gradients"
+     "explication": "Le pixel (px) est l'unité absolue la plus répandue sur le web. cm, mm ou in sont surtout utiles pour l'impression.",
+     "source": "https://www.w3schools.com/css/css_units.asp"
     },
     {
      "type": "qcm",
@@ -932,9 +616,8 @@
       "border-style",
       "font-family"
      ],
-     "explication": "La bonne réponse est « background-image ».",
-     "source": "https://www.w3schools.com/css/css3_gradients.asp",
-     "preuve": "background-image property"
+     "explication": "Un dégradé est une image générée : on l'emploie donc comme valeur de background-image, pas de color.",
+     "source": "https://www.w3schools.com/css/css3_gradients.asp"
     },
     {
      "type": "qcm",
@@ -946,9 +629,8 @@
       "Trois",
       "Quatre"
      ],
-     "explication": "La bonne réponse est « Deux ».",
-     "source": "https://www.w3schools.com/css/css3_gradients.asp",
-     "preuve": "at least two color stops"
+     "explication": "Un dégradé linéaire a besoin d'au moins deux arrêts de couleur, le point de départ et le point d'arrivée de la transition.",
+     "source": "https://www.w3schools.com/css/css3_gradients.asp"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/color"
@@ -967,7 +649,7 @@
       "spacing",
       "gap"
      ],
-     "explication": "padding est la marge intérieure."
+     "explication": "padding est la marge intérieure : l'espace entre le contenu et la bordure. L'arrière-plan de l'élément s'étend dessous."
     },
     {
      "type": "qcm",
@@ -979,19 +661,7 @@
       "outside",
       "border-spacing"
      ],
-     "explication": "margin est la marge extérieure."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle propriété ajoute une bordure ?",
-     "code": "div {\n  ______: 2px solid black;\n}",
-     "choix": [
-      "border",
-      "outline-box",
-      "stroke",
-      "frame"
-     ],
-     "explication": "border accepte épaisseur, style et couleur."
+     "explication": "margin est la marge extérieure : l'espace autour de l'élément, au-delà de sa bordure. Elle sépare l'élément de ses voisins."
     },
     {
      "type": "qcm",
@@ -1003,7 +673,7 @@
       "uniquement la marge",
       "le contenu et la marge"
      ],
-     "explication": "border-box inclut padding et bordure dans la largeur."
+     "explication": "Avec box-sizing: border-box, width et height incluent le contenu, le padding et la bordure. C'est plus intuitif : ajouter du padding ne change plus la largeur totale."
     },
     {
      "type": "qcm",
@@ -1015,23 +685,8 @@
       "round",
       "border-round"
      ],
-     "explication": "La bonne réponse est « border-radius ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius",
-     "preuve": "border-radius"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété ajoute une ombre à une boîte ?",
-     "code": null,
-     "choix": [
-      "box-shadow",
-      "shadow",
-      "border-shadow",
-      "drop-box"
-     ],
-     "explication": "La bonne réponse est « box-shadow ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow",
-     "preuve": "shadow"
+     "explication": "border-radius arrondit les angles d'une boîte. Avec la valeur 50 % sur un carré, on obtient un cercle.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius"
     },
     {
      "type": "qcm",
@@ -1043,9 +698,8 @@
       "limit-width",
       "maxwidth"
      ],
-     "explication": "La bonne réponse est « max-width ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/max-width",
-     "preuve": "max-width"
+     "explication": "max-width plafonne la largeur : l'élément peut être plus étroit mais jamais plus large. C'est très utile pour les images et les contenus responsives.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/max-width"
     },
     {
      "type": "qcm",
@@ -1057,9 +711,8 @@
       "10px partout",
       "20px partout"
      ],
-     "explication": "La bonne réponse est « 10px en haut et en bas, 20px à gauche et à droite ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/margin",
-     "preuve": "margin"
+     "explication": "Avec deux valeurs, la première s'applique en haut et en bas, la seconde à gauche et à droite : margin: 10px 20px.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/margin"
     },
     {
      "type": "qcm",
@@ -1071,23 +724,8 @@
       "Haut, bas, gauche, droite",
       "Droite, bas, gauche, haut"
      ],
-     "explication": "La bonne réponse est « Haut, droite, bas, gauche ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/padding",
-     "preuve": "clockwise"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle déclaration centre horizontalement un bloc de largeur fixe ?",
-     "code": null,
-     "choix": [
-      "margin: 0 auto",
-      "margin: center",
-      "align: center",
-      "padding: auto"
-     ],
-     "explication": "La bonne réponse est « margin: 0 auto ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/margin",
-     "preuve": "auto"
+     "explication": "Avec quatre valeurs, on suit le sens des aiguilles d'une montre : haut, droite, bas, gauche.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/padding"
     },
     {
      "type": "qcm",
@@ -1099,9 +737,8 @@
       "clip-content",
       "content-limit"
      ],
-     "explication": "La bonne réponse est « overflow ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow",
-     "preuve": "overflow"
+     "explication": "overflow contrôle ce qui se passe quand le contenu dépasse de sa boîte : visible, hidden, scroll ou auto.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow"
     },
     {
      "type": "qcm",
@@ -1113,23 +750,8 @@
       "collapse",
       "invisible"
      ],
-     "explication": "La bonne réponse est « none ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/display",
-     "preuve": "none"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle différence entre display: none et visibility: hidden ?",
-     "code": null,
-     "choix": [
-      "none retire la place, hidden la conserve",
-      "Aucune",
-      "hidden retire la place, none la conserve",
-      "none supprime aussi le HTML"
-     ],
-     "explication": "La bonne réponse est « none retire la place, hidden la conserve ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/visibility",
-     "preuve": "hidden"
+     "explication": "display: none retire l'élément de la mise en page et ne réserve aucune place. visibility: hidden le cache, mais garde sa place.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/display"
     },
     {
      "type": "qcm",
@@ -1141,9 +763,8 @@
       "block-inline",
       "line-block"
      ],
-     "explication": "La bonne réponse est « inline-block ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/display",
-     "preuve": "inline-block"
+     "explication": "inline-block place l'élément dans le flux du texte comme un élément en ligne, tout en permettant de régler sa largeur et sa hauteur comme un bloc.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/display"
     },
     {
      "type": "trou",
@@ -1155,9 +776,8 @@
       "least-height",
       "min-size"
      ],
-     "explication": "La bonne réponse est « min-height ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/min-height",
-     "preuve": "min-height"
+     "explication": "min-height fixe la hauteur minimale d'un élément : il peut grandir si son contenu l'exige. 100vh correspond à la hauteur de la fenêtre.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/min-height"
     },
     {
      "type": "qcm",
@@ -1169,23 +789,8 @@
       "border-line",
       "border-dash"
      ],
-     "explication": "La bonne réponse est « border-style ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-style",
-     "preuve": "dashed"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété ajoute un contour qui ne modifie pas la taille de la boîte ?",
-     "code": null,
-     "choix": [
-      "outline",
-      "border-outer",
-      "edge",
-      "ring"
-     ],
-     "explication": "La bonne réponse est « outline ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/outline",
-     "preuve": "outline"
+     "explication": "border-style définit l'aspect de la bordure : solid, dashed, dotted, double… Sans style, la bordure n'est pas affichée.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-style"
     },
     {
      "type": "qcm",
@@ -1197,9 +802,8 @@
       "padding-box",
       "margin-box"
      ],
-     "explication": "La bonne réponse est « content-box ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing",
-     "preuve": "content-box"
+     "explication": "Par défaut, box-sizing vaut content-box : width ne compte que le contenu, sans padding ni bordure. border-box les inclut dans la largeur.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing"
     },
     {
      "type": "qcm",
@@ -1211,9 +815,8 @@
       "Elles s'annulent",
       "Elles sont ignorées"
      ],
-     "explication": "La bonne réponse est « Elles fusionnent ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing",
-     "preuve": "collapsing"
+     "explication": "La fusion de marges : quand deux marges verticales de blocs adjacents se touchent, elles fusionnent et c'est la plus grande qui s'applique, au lieu de s'additionner.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing"
     },
     {
      "type": "qcm",
@@ -1225,23 +828,8 @@
       "img-size: cover",
       "fit: crop"
      ],
-     "explication": "La bonne réponse est « object-fit: cover ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit",
-     "preuve": "cover"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelles sont les quatre parties du modèle de boîte, de l'intérieur vers l'extérieur ?",
-     "code": null,
-     "choix": [
-      "Contenu, padding, bordure, marge",
-      "Marge, bordure, padding, contenu",
-      "Contenu, bordure, marge, padding",
-      "Padding, contenu, marge, bordure"
-     ],
-     "explication": "La bonne réponse est « Contenu, padding, bordure, marge ».",
-     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
-     "preuve": "four parts"
+     "explication": "object-fit: cover redimensionne l'image pour couvrir tout son conteneur en gardant ses proportions, quitte à la rogner.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit"
     },
     {
      "type": "qcm",
@@ -1253,9 +841,8 @@
       "Non, il est noir",
       "Seulement avec opacity"
      ],
-     "explication": "La bonne réponse est « Oui ».",
-     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
-     "preuve": "padding is transparent"
+     "explication": "Le padding est transparent : on voit à travers lui la couleur de fond de l'élément. La bordure se place autour du padding.",
+     "source": "https://www.w3schools.com/css/css_boxmodel.asp"
     },
     {
      "type": "qcm",
@@ -1267,23 +854,8 @@
       "Non, elle est blanche",
       "Seulement avec margin: auto"
      ],
-     "explication": "La bonne réponse est « Oui ».",
-     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
-     "preuve": "transparent"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété définit uniquement la marge du haut ?",
-     "code": null,
-     "choix": [
-      "margin-top",
-      "top-margin",
-      "margin-up",
-      "space-top"
-     ],
-     "explication": "La bonne réponse est « margin-top ».",
-     "source": "https://www.w3schools.com/css/css_margin.asp",
-     "preuve": "margin-top"
+     "explication": "La marge est toujours transparente : elle crée de l'espace à l'extérieur de la bordure et n'a pas de couleur propre.",
+     "source": "https://www.w3schools.com/css/css_boxmodel.asp"
     },
     {
      "type": "qcm",
@@ -1295,9 +867,8 @@
       "L'épaisseur de la bordure",
       "La taille du texte"
      ],
-     "explication": "La bonne réponse est « La distance entre la bordure de l'élément et les éléments voisins ».",
-     "source": "https://www.w3schools.com/css/css_margin.asp",
-     "preuve": "distance between an element's border"
+     "explication": "La marge crée de l'espace autour de l'élément, à l'extérieur de sa bordure, et le sépare des éléments voisins.",
+     "source": "https://www.w3schools.com/css/css_margin.asp"
     },
     {
      "type": "qcm",
@@ -1309,9 +880,8 @@
       "La couleur de fond",
       "L'alignement du texte"
      ],
-     "explication": "La bonne réponse est « L'espace autour du contenu, à l'intérieur des bordures ».",
-     "source": "https://www.w3schools.com/css/css_padding.asp",
-     "preuve": "inside of any defined borders"
+     "explication": "Le padding crée de l'espace entre le contenu et la bordure, à l'intérieur de la boîte.",
+     "source": "https://www.w3schools.com/css/css_padding.asp"
     },
     {
      "type": "qcm",
@@ -1323,23 +893,8 @@
       "line",
       "broken"
      ],
-     "explication": "La bonne réponse est « dashed ».",
-     "source": "https://www.w3schools.com/css/css_border.asp",
-     "preuve": "dashed"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle valeur de border-style dessine des points ?",
-     "code": null,
-     "choix": [
-      "dotted",
-      "dots",
-      "point",
-      "round"
-     ],
-     "explication": "La bonne réponse est « dotted ».",
-     "source": "https://www.w3schools.com/css/css_border.asp",
-     "preuve": "dotted"
+     "explication": "dashed dessine une bordure en tirets. dotted dessine des points, solid une ligne continue et double deux lignes.",
+     "source": "https://www.w3schools.com/css/css_border.asp"
     },
     {
      "type": "qcm",
@@ -1351,9 +906,8 @@
       "pair",
       "two"
      ],
-     "explication": "La bonne réponse est « double ».",
-     "source": "https://www.w3schools.com/css/css_border.asp",
-     "preuve": "double"
+     "explication": "double dessine une bordure formée de deux lignes parallèles. Elle doit être assez épaisse (3 px ou plus) pour que les deux lignes soient visibles.",
+     "source": "https://www.w3schools.com/css/css_border.asp"
     },
     {
      "type": "qcm",
@@ -1365,23 +919,8 @@
       "Il est invisible",
       "Il a toujours une largeur fixe"
      ],
-     "explication": "La bonne réponse est « Il commence sur une nouvelle ligne et prend toute la largeur ».",
-     "source": "https://www.w3schools.com/css/css_display_visibility.asp",
-     "preuve": "ALWAYS starts on a new line"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle est la valeur par défaut de overflow ?",
-     "code": null,
-     "choix": [
-      "visible",
-      "hidden",
-      "scroll",
-      "auto"
-     ],
-     "explication": "La bonne réponse est « visible ».",
-     "source": "https://www.w3schools.com/css/css_overflow.asp",
-     "preuve": "Default"
+     "explication": "Un élément de type bloc commence sur une nouvelle ligne et occupe toute la largeur disponible. C'est le cas de <div>, <p> et <h1>.",
+     "source": "https://www.w3schools.com/css/css_display_visibility.asp"
     },
     {
      "type": "qcm",
@@ -1393,9 +932,8 @@
       "hidden",
       "visible"
      ],
-     "explication": "La bonne réponse est « auto ».",
-     "source": "https://www.w3schools.com/css/css_overflow.asp",
-     "preuve": "only when necessary"
+     "explication": "overflow: auto n'ajoute des barres de défilement que si le contenu dépasse. scroll les affiche toujours.",
+     "source": "https://www.w3schools.com/css/css_overflow.asp"
     },
     {
      "type": "qcm",
@@ -1407,9 +945,8 @@
       "Affiche le contenu hors de la boîte",
       "Réduit la taille du texte"
      ],
-     "explication": "La bonne réponse est « Coupe le contenu qui dépasse ».",
-     "source": "https://www.w3schools.com/css/css_overflow.asp",
-     "preuve": "clipped"
+     "explication": "overflow: hidden coupe le contenu qui dépasse de la boîte et ne montre pas de barre de défilement.",
+     "source": "https://www.w3schools.com/css/css_overflow.asp"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model"
@@ -1428,7 +965,7 @@
       "layout: flex",
       "position: flex"
      ],
-     "explication": "display: flex transforme le conteneur en boîte flexible."
+     "explication": "display: flex transforme l'élément en conteneur flexible : ses enfants directs deviennent des éléments flex que l'on aligne et répartit facilement."
     },
     {
      "type": "trou",
@@ -1440,19 +977,7 @@
       "center-items",
       "flex-center"
      ],
-     "explication": "justify-content gère l'axe principal."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété aligne les éléments sur l'axe secondaire ?",
-     "code": null,
-     "choix": [
-      "align-items",
-      "align-main",
-      "flex-cross",
-      "justify-axis"
-     ],
-     "explication": "align-items gère l'axe secondaire."
+     "explication": "justify-content répartit les éléments le long de l'axe principal du conteneur flex (horizontal par défaut). align-items gère l'axe secondaire."
     },
     {
      "type": "qcm",
@@ -1464,7 +989,7 @@
       "flex-wrap: column",
       "direction: down"
      ],
-     "explication": "flex-direction: column empile verticalement."
+     "explication": "flex-direction: column place les éléments les uns sous les autres. La valeur par défaut, row, les place côte à côte."
     },
     {
      "type": "qcm",
@@ -1476,9 +1001,8 @@
       "wrap: auto",
       "flex-flow: break"
      ],
-     "explication": "La bonne réponse est « flex-wrap: wrap ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap",
-     "preuve": "wrap"
+     "explication": "flex-wrap: wrap permet aux éléments de passer à la ligne suivante quand la place manque. La valeur par défaut, nowrap, les garde sur une seule ligne.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap"
     },
     {
      "type": "qcm",
@@ -1490,9 +1014,8 @@
       "flex-gap-size",
       "spacing"
      ],
-     "explication": "La bonne réponse est « gap ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/gap",
-     "preuve": "gap"
+     "explication": "gap règle l'espace entre les éléments d'un conteneur flex ou grid, sans avoir à ajouter de marges sur chaque élément.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/gap"
     },
     {
      "type": "qcm",
@@ -1504,23 +1027,8 @@
       "space-edges",
       "distribute"
      ],
-     "explication": "La bonne réponse est « space-between ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content",
-     "preuve": "space-between"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété permet à un élément flex de grandir pour occuper l'espace libre ?",
-     "code": null,
-     "choix": [
-      "flex-grow",
-      "flex-expand",
-      "flex-fill",
-      "grow-space"
-     ],
-     "explication": "La bonne réponse est « flex-grow ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-grow",
-     "preuve": "flex-grow"
+     "explication": "space-between place le premier élément au début et le dernier à la fin, avec l'espace réparti à égalité entre eux. space-around ajoute aussi de l'espace aux bords.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content"
     },
     {
      "type": "qcm",
@@ -1532,9 +1040,8 @@
       "no-shrink: true",
       "flex-lock: 0"
      ],
-     "explication": "La bonne réponse est « flex-shrink: 0 ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-shrink",
-     "preuve": "flex-shrink"
+     "explication": "flex-shrink: 0 empêche l'élément de rétrécir quand la place manque. La valeur par défaut, 1, l'autorise à se réduire.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-shrink"
     },
     {
      "type": "qcm",
@@ -1546,9 +1053,8 @@
       "flex-sort",
       "sequence"
      ],
-     "explication": "La bonne réponse est « order ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/order",
-     "preuve": "order"
+     "explication": "order change l'ordre visuel d'un élément flex sans modifier le HTML. La valeur par défaut est 0 ; les plus petites valeurs passent en premier.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/order"
     },
     {
      "type": "qcm",
@@ -1560,9 +1066,8 @@
       "Une seule colonne",
       "Un seul élément par ligne"
      ],
-     "explication": "La bonne réponse est « L'élément occupe une part égale de l'espace disponible ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex",
-     "preuve": "flex"
+     "explication": "flex: 1 est un raccourci : l'élément peut grandir et occupe une part égale de l'espace libre, avec les autres éléments qui ont la même valeur.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex"
     },
     {
      "type": "qcm",
@@ -1574,23 +1079,8 @@
       "flex-self",
       "item-align"
      ],
-     "explication": "La bonne réponse est « align-self ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/align-self",
-     "preuve": "align-self"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle est la valeur par défaut de flex-direction ?",
-     "code": null,
-     "choix": [
-      "row",
-      "column",
-      "row-reverse",
-      "wrap"
-     ],
-     "explication": "La bonne réponse est « row ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/flex-direction",
-     "preuve": "row"
+     "explication": "align-self remplace pour un seul élément la valeur d'align-items du conteneur, sur l'axe secondaire.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/align-self"
     },
     {
      "type": "qcm",
@@ -1602,9 +1092,8 @@
       "line-align",
       "cross-lines"
      ],
-     "explication": "La bonne réponse est « align-content ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/align-content",
-     "preuve": "align-content"
+     "explication": "align-content répartit les lignes d'un conteneur flex multi-lignes sur l'axe secondaire. Il n'a d'effet que si les éléments passent à la ligne.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/align-content"
     },
     {
      "type": "trou",
@@ -1616,9 +1105,8 @@
       "auto",
       "both"
      ],
-     "explication": "La bonne réponse est « center ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content",
-     "preuve": "center"
+     "explication": "justify-content: center centre les éléments sur l'axe principal du conteneur flex, donc horizontalement avec le sens par défaut.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content"
     },
     {
      "type": "qcm",
@@ -1630,9 +1118,8 @@
       "grid: on",
       "display: table-grid"
      ],
-     "explication": "La bonne réponse est « display: grid ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
-     "preuve": "grid"
+     "explication": "display: grid transforme un élément en conteneur de grille. On définit ensuite les colonnes et les lignes avec grid-template-columns et grid-template-rows.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"
     },
     {
      "type": "trou",
@@ -1644,23 +1131,8 @@
       "columns-grid",
       "grid-cols"
      ],
-     "explication": "La bonne réponse est « grid-template-columns ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns",
-     "preuve": "grid-template-columns"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que représente l'unité fr en grille ?",
-     "code": null,
-     "choix": [
-      "Une fraction de l'espace disponible",
-      "Un pixel fixe",
-      "Une fréquence",
-      "Une fraction de la fenêtre"
-     ],
-     "explication": "La bonne réponse est « Une fraction de l'espace disponible ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
-     "preuve": "fr"
+     "explication": "grid-template-columns définit les colonnes. repeat(3, 1fr) crée trois colonnes de même largeur, chaque fr étant une part de l'espace disponible.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns"
     },
     {
      "type": "qcm",
@@ -1672,9 +1144,8 @@
       "col-span",
       "grid-width"
      ],
-     "explication": "La bonne réponse est « grid-column ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column",
-     "preuve": "grid-column"
+     "explication": "grid-column indique sur quelles colonnes s'étend un élément de grille, par exemple grid-column: 1 / 3.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column"
     },
     {
      "type": "qcm",
@@ -1686,9 +1157,8 @@
       "row-items",
       "line-items"
      ],
-     "explication": "La bonne réponse est « justify-items ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items",
-     "preuve": "justify-items"
+     "explication": "justify-items aligne le contenu de chaque cellule sur l'axe de la ligne, donc horizontalement. align-items fait de même verticalement.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items"
     },
     {
      "type": "qcm",
@@ -1700,9 +1170,8 @@
       "Fast Box Layout",
       "Float Box"
      ],
-     "explication": "La bonne réponse est « Flexible Box Layout ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
-     "preuve": "Flexible Box Layout"
+     "explication": "Flexbox est l'abréviation de Flexible Box Layout, le module CSS d'organisation flexible des éléments dans un conteneur.",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp"
     },
     {
      "type": "qcm",
@@ -1714,23 +1183,8 @@
       "Tridimensionnelle",
       "Uniquement les tableaux"
      ],
-     "explication": "La bonne réponse est « Unidimensionnelle : des lignes OU des colonnes ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
-     "preuve": "one-dimensional"
-    },
-    {
-     "type": "qcm",
-     "enonce": "La grille CSS est conçue pour quel type de mise en page ?",
-     "code": null,
-     "choix": [
-      "Bidimensionnelle : des lignes ET des colonnes",
-      "Unidimensionnelle",
-      "Uniquement horizontale",
-      "Uniquement verticale"
-     ],
-     "explication": "La bonne réponse est « Bidimensionnelle : des lignes ET des colonnes ».",
-     "source": "https://www.w3schools.com/css/css_grid.asp",
-     "preuve": "two-dimensional"
+     "explication": "Flexbox est conçu pour une mise en page à une dimension : des lignes OU des colonnes. La grille CSS gère deux dimensions à la fois.",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp"
     },
     {
      "type": "qcm",
@@ -1742,9 +1196,8 @@
       "D'une ligne et d'une colonne fixes",
       "D'un float et d'une position"
      ],
-     "explication": "La bonne réponse est « D'un conteneur flex et d'éléments flex ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
-     "preuve": "Flex Container"
+     "explication": "Une mise en page Flexbox comprend toujours un conteneur flex (le parent avec display: flex) et des éléments flex (ses enfants directs).",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp"
     },
     {
      "type": "qcm",
@@ -1756,9 +1209,8 @@
       "block ou inline",
       "flexible ou fluid"
      ],
-     "explication": "La bonne réponse est « flex ou inline-flex ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
-     "preuve": "inline-flex"
+     "explication": "display: flex crée un conteneur flex en bloc et inline-flex un conteneur flex en ligne.",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp"
     },
     {
      "type": "qcm",
@@ -1770,9 +1222,8 @@
       "Seulement les iframes",
       "Seulement JavaScript"
      ],
-     "explication": "La bonne réponse est « Flexbox et Grid ».",
-     "source": "https://www.w3schools.com/css/css_grid.asp",
-     "preuve": "without using"
+     "explication": "Flexbox et Grid permettent de disposer les éléments sans bricoler avec float ou position, ce qui rend les mises en page plus simples et réactives.",
+     "source": "https://www.w3schools.com/css/css_grid.asp"
     },
     {
      "type": "qcm",
@@ -1784,23 +1235,8 @@
       "columns-grid",
       "template-cols"
      ],
-     "explication": "La bonne réponse est « grid-template-columns ».",
-     "source": "https://www.w3schools.com/css/css_grid.asp",
-     "preuve": "grid-template-columns"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété nomme la zone occupée par un élément de grille ?",
-     "code": null,
-     "choix": [
-      "grid-area",
-      "grid-name",
-      "grid-zone",
-      "area-name"
-     ],
-     "explication": "La bonne réponse est « grid-area ».",
-     "source": "https://www.w3schools.com/css/css_grid.asp",
-     "preuve": "grid-area"
+     "explication": "grid-template-columns définit le nombre et la largeur des colonnes de la grille, par exemple 200px 1fr 1fr.",
+     "source": "https://www.w3schools.com/css/css_grid.asp"
     },
     {
      "type": "qcm",
@@ -1812,9 +1248,8 @@
       "direction-flex",
       "item-flow"
      ],
-     "explication": "La bonne réponse est « flex-direction ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp",
-     "preuve": "flex-direction"
+     "explication": "flex-direction définit l'axe principal du conteneur flex : row (par défaut), column, ou leurs variantes inversées.",
+     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp"
     },
     {
      "type": "qcm",
@@ -1826,9 +1261,8 @@
       "Supprime les éléments",
       "Centre les éléments"
      ],
-     "explication": "La bonne réponse est « Place les éléments verticalement dans l'ordre inverse ».",
-     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp",
-     "preuve": "column-reverse"
+     "explication": "column-reverse place les éléments verticalement, du bas vers le haut : l'ordre visuel est inversé par rapport à l'ordre du code.",
+     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout"
@@ -1847,19 +1281,7 @@
       "@responsive 600px",
       "if (width < 600px)"
      ],
-     "explication": "Les media queries utilisent @media."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle unité est relative à la largeur de l'écran ?",
-     "code": null,
-     "choix": [
-      "vw",
-      "px",
-      "pt",
-      "cm"
-     ],
-     "explication": "1vw vaut 1 % de la largeur de la fenêtre."
+     "explication": "@media (max-width: 600px) applique ses règles seulement quand la fenêtre fait 600 px de large ou moins. C'est la base du design adaptatif."
     },
     {
      "type": "trou",
@@ -1871,7 +1293,7 @@
       "inherit",
       "normal"
      ],
-     "explication": "absolute sort l'élément du flux."
+     "explication": "position: absolute retire l'élément du flux et le place par rapport à son ancêtre positionné le plus proche (ou à la page s'il n'y en a pas)."
     },
     {
      "type": "qcm",
@@ -1883,21 +1305,7 @@
       "layer",
       "depth"
      ],
-     "explication": "z-index définit le niveau d'empilement."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle valeur de position fixe l'élément par rapport à la fenêtre ?",
-     "code": null,
-     "choix": [
-      "fixed",
-      "fix",
-      "window",
-      "screen"
-     ],
-     "explication": "La bonne réponse est « fixed ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
-     "preuve": "fixed"
+     "explication": "z-index définit l'ordre d'empilement des éléments positionnés : celui qui a le plus grand z-index passe devant les autres."
     },
     {
      "type": "qcm",
@@ -1909,9 +1317,8 @@
       "stay",
       "hold"
      ],
-     "explication": "La bonne réponse est « sticky ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
-     "preuve": "sticky"
+     "explication": "position: sticky se comporte comme relative jusqu'à un seuil de défilement, puis comme fixed : l'élément reste collé au bord de l'écran.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     },
     {
      "type": "qcm",
@@ -1923,23 +1330,8 @@
       "absolute",
       "fixed"
      ],
-     "explication": "La bonne réponse est « static ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
-     "preuve": "static"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que faut-il pour qu'un élément absolute se place par rapport à son parent ?",
-     "code": null,
-     "choix": [
-      "Que le parent soit positionné, par exemple relative",
-      "Que le parent soit en flex",
-      "Que le parent ait un id",
-      "Que le parent soit un div"
-     ],
-     "explication": "La bonne réponse est « Que le parent soit positionné, par exemple relative ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
-     "preuve": "positioned"
+     "explication": "static est la valeur par défaut de position : l'élément suit le flux normal de la page. Les propriétés top, left, etc. n'ont aucun effet.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/position"
     },
     {
      "type": "qcm",
@@ -1951,9 +1343,8 @@
       "@media landscape",
       "@screen (landscape)"
      ],
-     "explication": "La bonne réponse est « @media (orientation: landscape) ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation",
-     "preuve": "landscape"
+     "explication": "@media (orientation: landscape) applique les règles quand l'écran est plus large que haut. portrait est l'inverse.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation"
     },
     {
      "type": "qcm",
@@ -1965,23 +1356,8 @@
       "ph",
       "wh"
      ],
-     "explication": "La bonne réponse est « vh ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
-     "preuve": "vh"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle démarche conçoit d'abord pour mobile puis élargit ?",
-     "code": null,
-     "choix": [
-      "Mobile first",
-      "Desktop first",
-      "Pixel perfect",
-      "Fluid fixed"
-     ],
-     "explication": "La bonne réponse est « Mobile first ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_design",
-     "preuve": "mobile"
+     "explication": "vh vaut 1 % de la hauteur de la fenêtre et vw 1 % de sa largeur. 100vh représente donc toute la hauteur visible.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/length"
     },
     {
      "type": "qcm",
@@ -1993,9 +1369,8 @@
       "range()",
       "limit()"
      ],
-     "explication": "La bonne réponse est « clamp() ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/clamp",
-     "preuve": "clamp"
+     "explication": "clamp(min, préféré, max) renvoie une valeur qui reste entre un minimum et un maximum. C'est pratique pour des tailles de texte fluides.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/clamp"
     },
     {
      "type": "qcm",
@@ -2007,23 +1382,8 @@
       "math()",
       "sum()"
      ],
-     "explication": "La bonne réponse est « calc() ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/calc",
-     "preuve": "calc"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle déclaration rend une image fluide dans son conteneur ?",
-     "code": null,
-     "choix": [
-      "max-width: 100%",
-      "fluid: true",
-      "img-fluid: on",
-      "width: fit"
-     ],
-     "explication": "La bonne réponse est « max-width: 100% ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/max-width",
-     "preuve": "max-width"
+     "explication": "calc() fait des calculs en mélangeant des unités, par exemple calc(100% - 20px).",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/calc"
     },
     {
      "type": "qcm",
@@ -2035,9 +1395,8 @@
       "ease",
       "morph"
      ],
-     "explication": "La bonne réponse est « transition ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/transition",
-     "preuve": "transition"
+     "explication": "transition fait passer en douceur une propriété d'une valeur à une autre, par exemple au survol, en précisant la durée.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/transition"
     },
     {
      "type": "qcm",
@@ -2049,23 +1408,8 @@
       "@frames",
       "@motion"
      ],
-     "explication": "La bonne réponse est « @keyframes ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes",
-     "preuve": "keyframes"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle propriété déplace visuellement un élément sans changer la mise en page ?",
-     "code": null,
-     "choix": [
-      "transform",
-      "move",
-      "shift",
-      "offset-flow"
-     ],
-     "explication": "La bonne réponse est « transform ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/transform",
-     "preuve": "transform"
+     "explication": "@keyframes décrit les étapes d'une animation. On l'associe à un élément avec la propriété animation-name.",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes"
     },
     {
      "type": "qcm",
@@ -2077,9 +1421,8 @@
       "pointer-style",
       "hover-icon"
      ],
-     "explication": "La bonne réponse est « cursor ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/cursor",
-     "preuve": "cursor"
+     "explication": "cursor change l'apparence du pointeur au-dessus d'un élément : pointer (main), text, not-allowed…",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/cursor"
     },
     {
      "type": "qcm",
@@ -2091,23 +1434,8 @@
       "Avec un arobase : @couleur",
       "Avec un dièse : #couleur"
      ],
-     "explication": "La bonne réponse est « Avec deux tirets : --couleur ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/var",
-     "preuve": "--"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Dans quel sélecteur déclare-t-on souvent les variables CSS globales ?",
-     "code": null,
-     "choix": [
-      ":root",
-      "html-root",
-      "body::root",
-      "@root"
-     ],
-     "explication": "La bonne réponse est « :root ».",
-     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:root",
-     "preuve": "root"
+     "explication": "Les variables CSS se déclarent avec deux tirets (--couleur) et s'utilisent avec var(--couleur).",
+     "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/var"
     },
     {
      "type": "qcm",
@@ -2119,9 +1447,8 @@
       "À créer des animations",
       "À valider un formulaire"
      ],
-     "explication": "La bonne réponse est « À appliquer des styles selon les caractéristiques de l'appareil ».",
-     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
-     "preuve": "characteristics of a"
+     "explication": "Les media queries appliquent des règles seulement si l'appareil ou la fenêtre remplit une condition : largeur, orientation, thème sombre…",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp"
     },
     {
      "type": "qcm",
@@ -2133,23 +1460,8 @@
       "@device",
       "@screen-size"
      ],
-     "explication": "La bonne réponse est « @media ».",
-     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
-     "preuve": "@media rule"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait @media (min-width: 600px) ?",
-     "code": null,
-     "choix": [
-      "Applique les styles à partir de 600 px de largeur",
-      "Applique les styles sous 600 px",
-      "Applique les styles à 600 px exactement",
-      "Désactive les styles à 600 px"
-     ],
-     "explication": "La bonne réponse est « Applique les styles à partir de 600 px de largeur ».",
-     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
-     "preuve": "min-width"
+     "explication": "C'est la règle @media qui déclenche une media query, par exemple @media (min-width: 600px) { ... }.",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp"
     },
     {
      "type": "qcm",
@@ -2161,9 +1473,8 @@
       "Une pause dans une animation",
       "Un sélecteur d'id"
      ],
-     "explication": "La bonne réponse est « Une largeur à laquelle la mise en page change ».",
-     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
-     "preuve": "breakpoint"
+     "explication": "Un point de rupture est la largeur d'écran à partir de laquelle la mise en page change, par exemple de une à trois colonnes.",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp"
     },
     {
      "type": "qcm",
@@ -2175,23 +1486,8 @@
       "Le positionne par rapport à l'ancêtre positionné",
       "Le colle au défilement"
      ],
-     "explication": "La bonne réponse est « Positionne l'élément par rapport à sa position normale ».",
-     "source": "https://www.w3schools.com/css/css_positioning.asp",
-     "preuve": "normal position"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Par rapport à quoi se positionne un élément absolute ?",
-     "code": null,
-     "choix": [
-      "À l'ancêtre positionné le plus proche",
-      "À la fenêtre",
-      "À sa position normale",
-      "Toujours au body"
-     ],
-     "explication": "La bonne réponse est « À l'ancêtre positionné le plus proche ».",
-     "source": "https://www.w3schools.com/css/css_positioning.asp",
-     "preuve": "nearest positioned ancestor"
+     "explication": "position: relative garde l'élément dans le flux mais le décale à partir de sa position normale avec top, left, etc. Il sert aussi de repère aux enfants absolus.",
+     "source": "https://www.w3schools.com/css/css_positioning.asp"
     },
     {
      "type": "qcm",
@@ -2203,9 +1499,8 @@
       "Retire l'élément du flux",
       "Place l'élément derrière les autres"
      ],
-     "explication": "La bonne réponse est « Bascule entre relative et fixed selon le défilement ».",
-     "source": "https://www.w3schools.com/css/css_positioning.asp",
-     "preuve": "toggles between"
+     "explication": "sticky alterne entre relative et fixed selon le défilement : l'élément reste dans le flux, puis se colle au bord quand il l'atteint.",
+     "source": "https://www.w3schools.com/css/css_positioning.asp"
     },
     {
      "type": "qcm",
@@ -2217,23 +1512,8 @@
       "La taille des images",
       "La couleur de fond"
      ],
-     "explication": "La bonne réponse est « L'ordre d'empilement des éléments positionnés ».",
-     "source": "https://www.w3schools.com/css/css_z-index.asp",
-     "preuve": "stack order"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Un z-index peut-il être négatif ?",
-     "code": null,
-     "choix": [
-      "Oui",
-      "Non",
-      "Seulement 0",
-      "Seulement avec fixed"
-     ],
-     "explication": "La bonne réponse est « Oui ».",
-     "source": "https://www.w3schools.com/css/css_z-index.asp",
-     "preuve": "negative"
+     "explication": "z-index définit l'ordre d'empilement des éléments qui se chevauchent : le plus grand passe devant. Il ne fonctionne que sur les éléments positionnés (ou les éléments flex).",
+     "source": "https://www.w3schools.com/css/css_z-index.asp"
     },
     {
      "type": "qcm",
@@ -2245,9 +1525,8 @@
       "Télécharger des polices",
       "Envoyer un formulaire"
      ],
-     "explication": "La bonne réponse est « Changer les valeurs d'une propriété progressivement dans le temps ».",
-     "source": "https://www.w3schools.com/css/css3_transitions.asp",
-     "preuve": "smoothly"
+     "explication": "transition anime le passage d'une valeur à une autre, sur une durée donnée, plutôt que de changer instantanément.",
+     "source": "https://www.w3schools.com/css/css3_transitions.asp"
     },
     {
      "type": "qcm",
@@ -2259,23 +1538,8 @@
       "animation-length",
       "duration-animation"
      ],
-     "explication": "La bonne réponse est « animation-duration ».",
-     "source": "https://www.w3schools.com/css/css3_animations.asp",
-     "preuve": "animation-duration"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que contiennent les keyframes d'une animation ?",
-     "code": null,
-     "choix": [
-      "Les styles de l'élément à certains moments",
-      "Les couleurs du site",
-      "Les polices",
-      "Les images"
-     ],
-     "explication": "La bonne réponse est « Les styles de l'élément à certains moments ».",
-     "source": "https://www.w3schools.com/css/css3_animations.asp",
-     "preuve": "keyframes"
+     "explication": "animation-duration donne le temps que dure l'animation. Sa valeur par défaut est 0s, donc sans elle rien ne bouge.",
+     "source": "https://www.w3schools.com/css/css3_animations.asp"
     },
     {
      "type": "qcm",
@@ -2287,9 +1551,8 @@
       "use()",
       "env()"
      ],
-     "explication": "La bonne réponse est « var() ».",
-     "source": "https://www.w3schools.com/css/css3_variables.asp",
-     "preuve": "var() function"
+     "explication": "var() lit la valeur d'une variable CSS : color: var(--couleur-principale). On peut y ajouter une valeur de secours.",
+     "source": "https://www.w3schools.com/css/css3_variables.asp"
     },
     {
      "type": "qcm",
@@ -2301,23 +1564,8 @@
       "Seulement en JavaScript",
       "Seulement à l'impression"
      ],
-     "explication": "La bonne réponse est « Dans tout le document ».",
-     "source": "https://www.w3schools.com/css/css3_variables.asp",
-     "preuve": "entire document"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction de transform déplace un élément ?",
-     "code": null,
-     "choix": [
-      "translate()",
-      "move()",
-      "shift()",
-      "slide()"
-     ],
-     "explication": "La bonne réponse est « translate() ».",
-     "source": "https://www.w3schools.com/css/css3_2dtransforms.asp",
-     "preuve": "translate()"
+     "explication": "Une variable déclarée dans :root est globale : elle est accessible dans tout le document. Déclarée dans un sélecteur, elle est locale.",
+     "source": "https://www.w3schools.com/css/css3_variables.asp"
     },
     {
      "type": "qcm",
@@ -2329,9 +1577,8 @@
       "spin()",
       "angle()"
      ],
-     "explication": "La bonne réponse est « rotate() ».",
-     "source": "https://www.w3schools.com/css/css3_2dtransforms.asp",
-     "preuve": "rotate"
+     "explication": "rotate() fait pivoter un élément d'un angle donné, par exemple transform: rotate(45deg). translate() le déplace.",
+     "source": "https://www.w3schools.com/css/css3_2dtransforms.asp"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries"

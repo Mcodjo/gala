@@ -17,7 +17,7 @@
       "console.log()",
       "display()"
      ],
-     "explication": "print affiche à l'écran."
+     "explication": "print() affiche une valeur à l'écran, suivie d'un retour à la ligne. echo, console.log et display n'existent pas en Python."
     },
     {
      "type": "qcm",
@@ -29,19 +29,7 @@
       "-- commentaire",
       "/* commentaire */"
      ],
-     "explication": "Les commentaires Python commencent par #."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle fonction lit une saisie au clavier ?",
-     "code": "nom = ______('Ton prénom : ')",
-     "choix": [
-      "input",
-      "read",
-      "scan",
-      "get"
-     ],
-     "explication": "input lit une ligne de texte."
+     "explication": "Un commentaire Python commence par #. Le reste de la ligne est ignoré. // et /* */ sont les commentaires d'autres langages."
     },
     {
      "type": "qcm",
@@ -53,7 +41,7 @@
       "double",
       "decimal"
      ],
-     "explication": "Un nombre à virgule est un float."
+     "explication": "Un nombre avec une partie décimale est de type float : type(3.14) renvoie <class 'float'>. Python n'a pas de type double."
     },
     {
      "type": "qcm",
@@ -65,9 +53,8 @@
       "logic",
       "bit"
      ],
-     "explication": "La bonne réponse est « bool ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "bool"
+     "explication": "Le type bool représente les deux valeurs de vérité True et False. Attention à la majuscule initiale, obligatoire en Python.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -79,23 +66,8 @@
       "<class 'text'>",
       "<class 'string'>"
      ],
-     "explication": "La bonne réponse est « <class 'str'> ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "type"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie 2 ** 3 ?",
-     "code": null,
-     "choix": [
-      "8",
-      "6",
-      "9",
-      "5"
-     ],
-     "explication": "La bonne réponse est « 8 ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "power"
+     "explication": "type('a') renvoie <class 'str'> : en Python, un caractère seul est une chaîne de longueur 1. Il n'existe pas de type char.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -107,9 +79,8 @@
       "'15'",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « '555' ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "repeated"
+     "explication": "Multiplier une chaîne par un entier la répète : '5' * 3 donne '555'. Ce n'est pas un calcul, mais une répétition de texte.",
+     "source": "https://docs.python.org/3/tutorial/introduction.html"
     },
     {
      "type": "qcm",
@@ -121,9 +92,8 @@
       "parseInt('12')",
       "toInt('12')"
      ],
-     "explication": "La bonne réponse est « int('12') ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "int"
+     "explication": "int('12') convertit la chaîne en entier 12. Python utilise des fonctions constructeurs comme int(), float() et str() pour convertir.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -135,23 +105,8 @@
       "Avec un # au début",
       "Avec un \\n obligatoire"
      ],
-     "explication": "La bonne réponse est « Avec des triples guillemets \"\"\" ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "triple-quotes"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait f'Bonjour {nom}' ?",
-     "code": null,
-     "choix": [
-      "Insère la valeur de nom dans la chaîne",
-      "Affiche littéralement {nom}",
-      "Crée une fonction",
-      "Concatène une liste"
-     ],
-     "explication": "La bonne réponse est « Insère la valeur de nom dans la chaîne ».",
-     "source": "https://docs.python.org/3/reference/lexical_analysis.html",
-     "preuve": "f-string"
+     "explication": "Les triples guillemets (\"\"\" ou ''') permettent d'écrire une chaîne sur plusieurs lignes en gardant les retours à la ligne.",
+     "source": "https://docs.python.org/3/tutorial/introduction.html"
     },
     {
      "type": "qcm",
@@ -163,9 +118,8 @@
       "size()",
       "count()"
      ],
-     "explication": "La bonne réponse est « len() ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "len"
+     "explication": "len() renvoie le nombre d'éléments d'une séquence, donc le nombre de caractères d'une chaîne. length() et size() n'existent pas en Python.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -177,9 +131,8 @@
       "uppercase()",
       "caps()"
      ],
-     "explication": "La bonne réponse est « upper() ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "upper"
+     "explication": "upper() est une méthode de chaîne qui renvoie le texte en majuscules : 'codly'.upper() donne 'CODLY'. La chaîne d'origine n'est pas modifiée.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -191,23 +144,8 @@
       "'y'",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « 'C' ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "indices"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie 'Codly'[-1] ?",
-     "code": null,
-     "choix": [
-      "'y'",
-      "'C'",
-      "'l'",
-      "Une erreur"
-     ],
-     "explication": "La bonne réponse est « 'y' ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "negative"
+     "explication": "Les indices commencent à 0 : 'Codly'[0] renvoie 'C', le premier caractère.",
+     "source": "https://docs.python.org/3/tutorial/introduction.html"
     },
     {
      "type": "qcm",
@@ -219,9 +157,8 @@
       "'Co'",
       "'ol'"
      ],
-     "explication": "La bonne réponse est « 'od' ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "slicing"
+     "explication": "Le découpage [1:3] prend du caractère d'indice 1 inclus à celui d'indice 3 exclu : « od ».",
+     "source": "https://docs.python.org/3/tutorial/introduction.html"
     },
     {
      "type": "qcm",
@@ -233,23 +170,8 @@
       "dict",
       "set"
      ],
-     "explication": "La bonne réponse est « tuple ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "immutable"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment écrit-on un tuple ?",
-     "code": null,
-     "choix": [
-      "(1, 2, 3)",
-      "[1, 2, 3]",
-      "{1, 2, 3}",
-      "<1, 2, 3>"
-     ],
-     "explication": "La bonne réponse est « (1, 2, 3) ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "tuple"
+     "explication": "Un tuple est immuable : on ne peut ni modifier ni ajouter d'éléments une fois créé. Les listes, dictionnaires et ensembles sont modifiables.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -261,9 +183,8 @@
       "nil",
       "void"
      ],
-     "explication": "La bonne réponse est « None ».",
-     "source": "https://docs.python.org/3/library/constants.html",
-     "preuve": "None"
+     "explication": "None est la valeur spéciale qui représente l'absence de valeur. Son type est NoneType. null et nil n'existent pas en Python.",
+     "source": "https://docs.python.org/3/library/constants.html"
     },
     {
      "type": "qcm",
@@ -275,9 +196,8 @@
       "None",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « False ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "truth"
+     "explication": "Une chaîne vide est considérée comme fausse : bool('') renvoie False. Les chaînes non vides, même '0', sont vraies.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -289,23 +209,8 @@
       ".pt",
       ".pyt"
      ],
-     "explication": "La bonne réponse est « .py ».",
-     "source": "https://www.w3schools.com/python/python_syntax.asp",
-     "preuve": ".py file extension"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment Python délimite-t-il un bloc de code ?",
-     "code": null,
-     "choix": [
-      "Par l'indentation",
-      "Par des accolades",
-      "Par le mot end",
-      "Par des points-virgules"
-     ],
-     "explication": "La bonne réponse est « Par l'indentation ».",
-     "source": "https://www.w3schools.com/python/python_syntax.asp",
-     "preuve": "Indentation"
+     "explication": "Les fichiers Python portent l'extension .py. On les lance avec la commande python fichier.py.",
+     "source": "https://www.w3schools.com/python/python_syntax.asp"
     },
     {
      "type": "qcm",
@@ -317,9 +222,8 @@
       "Avec le mot-clé let",
       "Avec un type obligatoire"
      ],
-     "explication": "La bonne réponse est « Elle est créée à la première affectation ».",
-     "source": "https://www.w3schools.com/python/python_variables.asp",
-     "preuve": "no command for declaring"
+     "explication": "Python n'a pas de commande de déclaration : une variable est créée à la première affectation, par exemple x = 5.",
+     "source": "https://www.w3schools.com/python/python_variables.asp"
     },
     {
      "type": "qcm",
@@ -331,9 +235,8 @@
       "Seulement de int vers float",
       "Seulement avec un cast"
      ],
-     "explication": "La bonne réponse est « Oui, après avoir été définie ».",
-     "source": "https://www.w3schools.com/python/python_variables.asp",
-     "preuve": "change type"
+     "explication": "Python est à typage dynamique : une variable peut recevoir une valeur d'un autre type, comme x = 4 puis x = \"Sally\".",
+     "source": "https://www.w3schools.com/python/python_variables.asp"
     },
     {
      "type": "qcm",
@@ -345,23 +248,8 @@
       "Le type séquence",
       "Le type ensemble"
      ],
-     "explication": "La bonne réponse est « Le type texte ».",
-     "source": "https://www.w3schools.com/python/python_datatypes.asp",
-     "preuve": "Text Type"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quels sont les types numériques de Python ?",
-     "code": null,
-     "choix": [
-      "int, float et complex",
-      "int, long et double",
-      "number, decimal et real",
-      "int et str"
-     ],
-     "explication": "La bonne réponse est « int, float et complex ».",
-     "source": "https://www.w3schools.com/python/python_numbers.asp",
-     "preuve": "three numeric types"
+     "explication": "str est le type texte (chaînes de caractères). Les types numériques sont int, float et complex.",
+     "source": "https://www.w3schools.com/python/python_datatypes.asp"
     },
     {
      "type": "qcm",
@@ -373,9 +261,8 @@
       "64 bits",
       "256 chiffres"
      ],
-     "explication": "La bonne réponse est « Illimitée ».",
-     "source": "https://www.w3schools.com/python/python_numbers.asp",
-     "preuve": "unlimited length"
+     "explication": "Un entier Python n'a pas de taille maximale : il grandit selon les besoins, dans la limite de la mémoire.",
+     "source": "https://www.w3schools.com/python/python_numbers.asp"
     },
     {
      "type": "qcm",
@@ -387,9 +274,8 @@
       "int",
       "imag"
      ],
-     "explication": "La bonne réponse est « complex ».",
-     "source": "https://www.w3schools.com/python/python_numbers.asp",
-     "preuve": "complex"
+     "explication": "Python gère les nombres complexes : 1j est la partie imaginaire, et son type est complex.",
+     "source": "https://www.w3schools.com/python/python_numbers.asp"
     },
     {
      "type": "qcm",
@@ -401,23 +287,8 @@
       "Oui, les simples sont interdits",
       "Oui, les doubles permettent l'interpolation"
      ],
-     "explication": "La bonne réponse est « Non, 'hello' est identique à \"hello\" ».",
-     "source": "https://www.w3schools.com/python/python_strings.asp",
-     "preuve": "same as"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelles sont les deux valeurs d'un booléen Python ?",
-     "code": null,
-     "choix": [
-      "True et False",
-      "true et false",
-      "1 et 0 uniquement",
-      "yes et no"
-     ],
-     "explication": "La bonne réponse est « True et False ».",
-     "source": "https://www.w3schools.com/python/python_booleans.asp",
-     "preuve": "True or False"
+     "explication": "En Python, 'hello' et \"hello\" sont identiques. On choisit l'un ou l'autre pour pouvoir écrire l'autre type de guillemet à l'intérieur.",
+     "source": "https://www.w3schools.com/python/python_strings.asp"
     },
     {
      "type": "qcm",
@@ -429,9 +300,8 @@
       "Avec le mot as",
       "Avec convert()"
      ],
-     "explication": "La bonne réponse est « Avec des fonctions constructeurs comme int() ou str() ».",
-     "source": "https://www.w3schools.com/python/python_casting.asp",
-     "preuve": "constructor functions"
+     "explication": "La conversion se fait avec des fonctions constructeurs : int(), float(), str(), bool(), list()… Python n'a pas d'opérateur de cast comme d'autres langages.",
+     "source": "https://www.w3schools.com/python/python_casting.asp"
     },
     {
      "type": "qcm",
@@ -443,9 +313,8 @@
       "3.9",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « 3, car les décimales sont retirées ».",
-     "source": "https://www.w3schools.com/python/python_casting.asp",
-     "preuve": "removing"
+     "explication": "int(3.9) donne 3 : la conversion en entier supprime la partie décimale sans arrondir. Pour arrondir, on utilise round().",
+     "source": "https://www.w3schools.com/python/python_casting.asp"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/introduction.html"
@@ -464,7 +333,7 @@
       "Les variables",
       "Les imports"
      ],
-     "explication": "L'indentation délimite les blocs."
+     "explication": "L'indentation délimite les blocs de code en Python : elle remplace les accolades. Un mauvais retrait provoque une IndentationError."
     },
     {
      "type": "trou",
@@ -476,19 +345,7 @@
       "count",
       "iter"
      ],
-     "explication": "range(3) génère 0, 1, 2."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel mot-clé signifie « sinon si » ?",
-     "code": null,
-     "choix": [
-      "elif",
-      "elseif",
-      "else if",
-      "otherwise"
-     ],
-     "explication": "elif est le sinon si de Python."
+     "explication": "range(3) génère les nombres 0, 1 et 2 : le départ est 0 par défaut et la fin (3) est exclue."
     },
     {
      "type": "qcm",
@@ -500,7 +357,7 @@
       "4",
       "1"
      ],
-     "explication": "// est la division entière."
+     "explication": "// est la division entière : 7 // 2 donne 3, car 2 × 3 = 6 et il reste 1. L'opérateur / donnerait 3.5."
     },
     {
      "type": "qcm",
@@ -512,9 +369,8 @@
       "contains",
       "inside"
      ],
-     "explication": "La bonne réponse est « in ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "membership"
+     "explication": "in teste l'appartenance : 'a' in 'banane' ou 3 in [1, 2, 3] renvoient True. not in teste l'absence.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -526,9 +382,8 @@
       "same",
       "equals"
      ],
-     "explication": "La bonne réponse est « is ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "identity"
+     "explication": "is teste si deux noms désignent le même objet en mémoire. == compare seulement les valeurs.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -540,23 +395,8 @@
       "stop",
       "leave"
      ],
-     "explication": "La bonne réponse est « break ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "break"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel mot-clé passe à l'itération suivante ?",
-     "code": null,
-     "choix": [
-      "continue",
-      "next",
-      "skip",
-      "pass"
-     ],
-     "explication": "La bonne réponse est « continue ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "continue"
+     "explication": "break quitte immédiatement la boucle courante. continue, lui, passe au tour suivant.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -568,9 +408,8 @@
       "À sauter une boucle",
       "À quitter le programme"
      ],
-     "explication": "La bonne réponse est « À ne rien faire, c'est une instruction vide ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "pass"
+     "explication": "pass ne fait rien : il sert de remplacement quand la syntaxe exige une instruction, par exemple dans un bloc vide en cours d'écriture.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -582,9 +421,8 @@
       "Provoque une erreur",
       "S'arrête seul"
      ],
-     "explication": "La bonne réponse est « Boucle indéfiniment ».",
-     "source": "https://docs.python.org/3/reference/compound_stmts.html",
-     "preuve": "while"
+     "explication": "while True est toujours vrai : sans break ou return à l'intérieur, la boucle ne s'arrête jamais.",
+     "source": "https://docs.python.org/3/reference/compound_stmts.html"
     },
     {
      "type": "qcm",
@@ -596,9 +434,8 @@
       "[0, 1, 2, 3]",
       "[2, 3, 4]"
      ],
-     "explication": "La bonne réponse est « [1, 2, 3] ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "range"
+     "explication": "range(1, 4) produit 1, 2, 3 : le début est inclus, la fin est exclue. list() convertit ce résultat en liste.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -610,23 +447,8 @@
       "Trie les éléments",
       "Inverse les éléments"
      ],
-     "explication": "La bonne réponse est « Fournit l'indice et la valeur ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "enumerate"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait zip() ?",
-     "code": null,
-     "choix": [
-      "Associe les éléments de plusieurs itérables",
-      "Compresse un fichier",
-      "Trie une liste",
-      "Supprime les doublons"
-     ],
-     "explication": "La bonne réponse est « Associe les éléments de plusieurs itérables ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "zip"
+     "explication": "enumerate() parcourt un itérable en donnant à la fois l'indice et la valeur de chaque élément : for i, x in enumerate(liste).",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -638,9 +460,8 @@
       "plus",
       "both"
      ],
-     "explication": "La bonne réponse est « and ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "and"
+     "explication": "and est le « et » logique de Python. Les opérateurs && et || n'existent pas ; on écrit and, or et not.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -652,9 +473,8 @@
       "0",
       "3"
      ],
-     "explication": "La bonne réponse est « 1 ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "remainder"
+     "explication": "% donne le reste de la division entière : 7 divisé par 3 donne 2 et il reste 1.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -666,9 +486,8 @@
       "None",
       "0"
      ],
-     "explication": "La bonne réponse est « False ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "not"
+     "explication": "not inverse un booléen : not True vaut False et not False vaut True.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -680,23 +499,8 @@
       "select / when",
       "pattern / if"
      ],
-     "explication": "La bonne réponse est « match / case ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "match"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle écriture est une liste en compréhension ?",
-     "code": null,
-     "choix": [
-      "[x * 2 for x in range(3)]",
-      "[for x in range(3): x * 2]",
-      "(x * 2 in range(3))",
-      "{x * 2 for range(3)}"
-     ],
-     "explication": "La bonne réponse est « [x * 2 for x in range(3)] ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "comprehension"
+     "explication": "match / case, apparu en Python 3.10, compare une valeur à plusieurs motifs, à la manière d'un switch plus puissant.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -708,9 +512,8 @@
       "S'exécute avant la boucle",
       "Gère les erreurs"
      ],
-     "explication": "La bonne réponse est « S'exécute si la boucle se termine sans break ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "else"
+     "explication": "Le else d'une boucle for s'exécute quand la boucle va jusqu'au bout sans rencontrer de break. Si break est exécuté, le else est ignoré.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "trou",
@@ -722,9 +525,8 @@
       "%",
       "**"
      ],
-     "explication": "La bonne réponse est « // ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "floor"
+     "explication": "// est la division entière : 9 // 2 donne 4. L'opérateur / donne 4.5, et % donne le reste.",
+     "source": "https://docs.python.org/3/reference/expressions.html"
     },
     {
      "type": "qcm",
@@ -736,9 +538,8 @@
       "=!",
       "not="
      ],
-     "explication": "La bonne réponse est « != ».",
-     "source": "https://www.w3schools.com/python/python_conditions.asp",
-     "preuve": "Not Equals"
+     "explication": "!= signifie « différent de ». Python n'accepte pas l'ancien <> de certains langages.",
+     "source": "https://www.w3schools.com/python/python_conditions.asp"
     },
     {
      "type": "qcm",
@@ -750,23 +551,8 @@
       "gte",
       "≥"
      ],
-     "explication": "La bonne réponse est « >= ».",
-     "source": "https://www.w3schools.com/python/python_conditions.asp",
-     "preuve": "Greater than or equal"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Combien de commandes de boucle primitives Python possède-t-il ?",
-     "code": null,
-     "choix": [
-      "Deux : while et for",
-      "Trois : while, for et do",
-      "Une seule",
-      "Quatre"
-     ],
-     "explication": "La bonne réponse est « Deux : while et for ».",
-     "source": "https://www.w3schools.com/python/python_while_loops.asp",
-     "preuve": "two primitive loop"
+     "explication": ">= signifie « supérieur ou égal à ». L'écriture => n'existe pas en Python.",
+     "source": "https://www.w3schools.com/python/python_conditions.asp"
     },
     {
      "type": "qcm",
@@ -778,9 +564,8 @@
       "La boucle s'exécute une fois",
       "Python incrémente i automatiquement"
      ],
-     "explication": "La bonne réponse est « La boucle continue indéfiniment ».",
-     "source": "https://www.w3schools.com/python/python_while_loops.asp",
-     "preuve": "continue forever"
+     "explication": "Sans incrémentation, la condition reste vraie et la boucle while ne s'arrête jamais.",
+     "source": "https://www.w3schools.com/python/python_while_loops.asp"
     },
     {
      "type": "qcm",
@@ -792,9 +577,8 @@
       "Seulement des listes",
       "Seulement des fichiers"
      ],
-     "explication": "La bonne réponse est « Une séquence : liste, tuple, dictionnaire, ensemble ou chaîne ».",
-     "source": "https://www.w3schools.com/python/python_for_loops.asp",
-     "preuve": "iterating over a sequence"
+     "explication": "La boucle for parcourt une séquence : liste, tuple, dictionnaire, ensemble ou chaîne, en prenant chaque élément à tour de rôle.",
+     "source": "https://www.w3schools.com/python/python_for_loops.asp"
     },
     {
      "type": "qcm",
@@ -806,37 +590,21 @@
       "À un goto",
       "À un switch"
      ],
-     "explication": "La bonne réponse est « À une méthode d'itérateur ».",
-     "source": "https://www.w3schools.com/python/python_for_loops.asp",
-     "preuve": "iterator method"
+     "explication": "La boucle for de Python parcourt les éléments d'un itérable, comme une méthode d'itérateur, plutôt que de compter avec un indice comme en C.",
+     "source": "https://www.w3schools.com/python/python_for_loops.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Que fait break dans un while ?",
+     "enonce": "Que renvoie 10 // 3 ?",
      "code": null,
      "choix": [
-      "Arrête la boucle même si la condition est vraie",
-      "Passe au tour suivant",
-      "Relance la boucle",
-      "Ignore la condition"
+      "3",
+      "3.33",
+      "4",
+      "1"
      ],
-     "explication": "La bonne réponse est « Arrête la boucle même si la condition est vraie ».",
-     "source": "https://www.w3schools.com/python/python_while_loops.asp",
-     "preuve": "stop the loop even if"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quoi sert le mot-clé if ?",
-     "code": null,
-     "choix": [
-      "À exécuter du code selon une condition",
-      "À répéter du code",
-      "À définir une fonction",
-      "À importer un module"
-     ],
-     "explication": "La bonne réponse est « À exécuter du code selon une condition ».",
-     "source": "https://www.w3schools.com/python/python_conditions.asp",
-     "preuve": "if keyword"
+     "explication": "// est la division entière : 10 // 3 donne 3, car 3 × 3 = 9 et il reste 1. L'opérateur / donnerait 3.33.",
+     "source": "https://www.w3schools.com/python/python_while_loops.asp"
     },
     {
      "type": "qcm",
@@ -848,9 +616,8 @@
       "Définit une boucle",
       "Importe un module"
      ],
-     "explication": "La bonne réponse est « Teste une nouvelle condition si les précédentes sont fausses ».",
-     "source": "https://www.w3schools.com/python/python_conditions.asp",
-     "preuve": "elif"
+     "explication": "elif (contraction de else if) teste une nouvelle condition quand les précédentes sont fausses. On peut en enchaîner plusieurs.",
+     "source": "https://www.w3schools.com/python/python_conditions.asp"
     },
     {
      "type": "qcm",
@@ -862,9 +629,8 @@
       "Jamais",
       "Une fois sur deux"
      ],
-     "explication": "La bonne réponse est « Quand aucune condition précédente n'est vraie ».",
-     "source": "https://www.w3schools.com/python/python_conditions.asp",
-     "preuve": "else"
+     "explication": "else s'exécute quand aucune des conditions précédentes (if, elif) n'est vraie. C'est le cas par défaut.",
+     "source": "https://www.w3schools.com/python/python_conditions.asp"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/controlflow.html"
@@ -895,19 +661,7 @@
       "add()",
       "insertEnd()"
      ],
-     "explication": "append ajoute à la fin."
-    },
-    {
-     "type": "trou",
-     "enonce": "Quelle fonction donne le nombre d'éléments ?",
-     "code": "notes = [12, 15]\nprint(______(notes))",
-     "choix": [
-      "len",
-      "size",
-      "count",
-      "length"
-     ],
-     "explication": "len renvoie la taille."
+     "explication": "append() ajoute un élément à la fin de la liste. push() et add() n'existent pas pour les listes Python."
     },
     {
      "type": "qcm",
@@ -919,7 +673,7 @@
       "Une erreur",
       "2"
      ],
-     "explication": "L'indice -1 désigne le dernier élément."
+     "explication": "Un indice négatif compte depuis la fin : -1 est le dernier élément, -2 l'avant-dernier. Ici [1, 2, 3][-1] vaut 3."
     },
     {
      "type": "qcm",
@@ -931,9 +685,8 @@
       "delete()",
       "drop()"
      ],
-     "explication": "La bonne réponse est « pop() ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "pop"
+     "explication": "pop() retire le dernier élément de la liste et le renvoie. Avec un indice, pop(0) retire le premier.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -945,23 +698,8 @@
       "delete()",
       "discard()"
      ],
-     "explication": "La bonne réponse est « remove() ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "remove"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle méthode trie une liste sur place ?",
-     "code": null,
-     "choix": [
-      "sort()",
-      "sorted()",
-      "order()",
-      "arrange()"
-     ],
-     "explication": "La bonne réponse est « sort() ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "sort"
+     "explication": "remove(valeur) retire la première occurrence de la valeur dans la liste. Si elle est absente, une erreur ValueError est levée.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -973,9 +711,8 @@
       "order()",
       "ranked()"
      ],
-     "explication": "La bonne réponse est « sorted() ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "sorted"
+     "explication": "sorted() renvoie une nouvelle liste triée sans modifier l'original. La méthode sort(), elle, trie sur place.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -987,9 +724,8 @@
       "invert()",
       "back()"
      ],
-     "explication": "La bonne réponse est « reverse() ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "reverse"
+     "explication": "reverse() inverse l'ordre des éléments de la liste sur place, sans en créer une nouvelle.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1001,9 +737,8 @@
       "d->cle",
       "d(cle)"
      ],
-     "explication": "La bonne réponse est « d['cle'] ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "dictionaries"
+     "explication": "On accède à une valeur par sa clé entre crochets : d['cle']. Si la clé n'existe pas, une erreur KeyError est levée.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1015,23 +750,8 @@
       "find()",
       "default()"
      ],
-     "explication": "La bonne réponse est « get() ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "get"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie d.keys() ?",
-     "code": null,
-     "choix": [
-      "Les clés du dictionnaire",
-      "Les valeurs",
-      "Les paires",
-      "La taille"
-     ],
-     "explication": "La bonne réponse est « Les clés du dictionnaire ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "keys"
+     "explication": "d.get('cle', défaut) renvoie la valeur de la clé, ou la valeur par défaut si elle manque, sans lever d'erreur.",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -1043,9 +763,8 @@
       "entries()",
       "all()"
      ],
-     "explication": "La bonne réponse est « items() ».",
-     "source": "https://docs.python.org/3/library/stdtypes.html",
-     "preuve": "items"
+     "explication": "items() renvoie les paires (clé, valeur) du dictionnaire, ce qui permet de les parcourir : for k, v in d.items().",
+     "source": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
      "type": "qcm",
@@ -1057,9 +776,8 @@
       "tuple",
       "array"
      ],
-     "explication": "La bonne réponse est « set ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "sets"
+     "explication": "set est un ensemble : il ne garde qu'un exemplaire de chaque élément. C'est pratique pour supprimer les doublons.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1071,23 +789,8 @@
       "[]",
       "()"
      ],
-     "explication": "La bonne réponse est « set() ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "set()"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie [1, 2] + [3] ?",
-     "code": null,
-     "choix": [
-      "[1, 2, 3]",
-      "[4, 5]",
-      "[1, 2, [3]]",
-      "Une erreur"
-     ],
-     "explication": "La bonne réponse est « [1, 2, 3] ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "concatenation"
+     "explication": "{} crée un dictionnaire vide, pas un ensemble. Pour un ensemble vide, il faut écrire set().",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1099,9 +802,8 @@
       "3",
       "4"
      ],
-     "explication": "La bonne réponse est « 2 ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "len"
+     "explication": "len() d'un dictionnaire donne son nombre de paires clé-valeur : ici 2.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -1113,9 +815,8 @@
       "Duplique la liste",
       "Trie la liste"
      ],
-     "explication": "La bonne réponse est « Ajoute tous les éléments d'un itérable ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "extend"
+     "explication": "extend() ajoute à la liste tous les éléments d'un autre itérable, alors que append() ajoute un seul élément (qui peut être une liste).",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1127,23 +828,8 @@
       "Vide la liste",
       "Renvoie le premier élément"
      ],
-     "explication": "La bonne réponse est « Supprime le premier élément ».",
-     "source": "https://docs.python.org/3/tutorial/datastructures.html",
-     "preuve": "del"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie liste[::-1] ?",
-     "code": null,
-     "choix": [
-      "La liste inversée",
-      "La première moitié",
-      "Le dernier élément",
-      "La liste triée"
-     ],
-     "explication": "La bonne réponse est « La liste inversée ».",
-     "source": "https://docs.python.org/3/tutorial/introduction.html",
-     "preuve": "slice"
+     "explication": "del liste[0] supprime l'élément d'indice 0, donc le premier. Les autres éléments sont décalés.",
+     "source": "https://docs.python.org/3/tutorial/datastructures.html"
     },
     {
      "type": "qcm",
@@ -1155,9 +841,8 @@
       "Avec des accolades {}",
       "Avec des chevrons <>"
      ],
-     "explication": "La bonne réponse est « Avec des crochets [] ».",
-     "source": "https://www.w3schools.com/python/python_lists.asp",
-     "preuve": "square brackets"
+     "explication": "Les listes s'écrivent avec des crochets : [\"a\", \"b\", \"c\"]. Les tuples utilisent des parenthèses et les dictionnaires des accolades.",
+     "source": "https://www.w3schools.com/python/python_lists.asp"
     },
     {
      "type": "qcm",
@@ -1169,9 +854,8 @@
       "Trois",
       "Six"
      ],
-     "explication": "La bonne réponse est « Quatre : liste, tuple, ensemble et dictionnaire ».",
-     "source": "https://www.w3schools.com/python/python_lists.asp",
-     "preuve": "4 built-in data types"
+     "explication": "Python propose quatre types de collections intégrés : liste, tuple, ensemble (set) et dictionnaire (dict).",
+     "source": "https://www.w3schools.com/python/python_lists.asp"
     },
     {
      "type": "qcm",
@@ -1183,9 +867,8 @@
       "Oui, mais sans doublons",
       "Non, ils sont désordonnés"
      ],
-     "explication": "La bonne réponse est « Oui, et les doublons sont autorisés ».",
-     "source": "https://www.w3schools.com/python/python_lists.asp",
-     "preuve": "ordered, changeable"
+     "explication": "Une liste est ordonnée et modifiable, et elle accepte les doublons. C'est la collection la plus courante.",
+     "source": "https://www.w3schools.com/python/python_lists.asp"
     },
     {
      "type": "qcm",
@@ -1197,23 +880,8 @@
       "-1",
       "Il n'y en a pas"
      ],
-     "explication": "La bonne réponse est « 0 ».",
-     "source": "https://www.w3schools.com/python/python_lists.asp",
-     "preuve": "index [0]"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Un tuple est…",
-     "code": null,
-     "choix": [
-      "Ordonné et non modifiable",
-      "Désordonné et modifiable",
-      "Ordonné et modifiable",
-      "Sans doublons"
-     ],
-     "explication": "La bonne réponse est « Ordonné et non modifiable ».",
-     "source": "https://www.w3schools.com/python/python_tuples.asp",
-     "preuve": "ordered and unchangeable"
+     "explication": "Les indices commencent à 0 : le premier élément est liste[0].",
+     "source": "https://www.w3schools.com/python/python_lists.asp"
     },
     {
      "type": "qcm",
@@ -1225,9 +893,8 @@
       "Avec des accolades",
       "Avec des chevrons"
      ],
-     "explication": "La bonne réponse est « Avec des parenthèses ».",
-     "source": "https://www.w3schools.com/python/python_tuples.asp",
-     "preuve": "round brackets"
+     "explication": "Un tuple s'écrit généralement avec des parenthèses : (1, 2, 3). Il est ordonné mais non modifiable.",
+     "source": "https://www.w3schools.com/python/python_tuples.asp"
     },
     {
      "type": "qcm",
@@ -1239,9 +906,8 @@
       "Ordonné et modifiable",
       "Indexé et avec doublons"
      ],
-     "explication": "La bonne réponse est « Non ordonné et non indexé ».",
-     "source": "https://www.w3schools.com/python/python_sets.asp",
-     "preuve": "unordered"
+     "explication": "Un ensemble est non ordonné et non indexé : on ne peut pas accéder à un élément par sa position.",
+     "source": "https://www.w3schools.com/python/python_sets.asp"
     },
     {
      "type": "qcm",
@@ -1253,23 +919,8 @@
       "Avec des parenthèses",
       "Avec des guillemets"
      ],
-     "explication": "La bonne réponse est « Avec des accolades ».",
-     "source": "https://www.w3schools.com/python/python_sets.asp",
-     "preuve": "curly brackets"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que stocke un dictionnaire ?",
-     "code": null,
-     "choix": [
-      "Des paires clé:valeur",
-      "Des valeurs seules",
-      "Des index",
-      "Des fonctions"
-     ],
-     "explication": "La bonne réponse est « Des paires clé:valeur ».",
-     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
-     "preuve": "key:value pairs"
+     "explication": "Un ensemble s'écrit avec des accolades : {\"a\", \"b\"}. Un dictionnaire aussi, mais avec des paires clé: valeur.",
+     "source": "https://www.w3schools.com/python/python_sets.asp"
     },
     {
      "type": "qcm",
@@ -1281,9 +932,8 @@
       "3.0",
       "3.11"
      ],
-     "explication": "La bonne réponse est « 3.7 ».",
-     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
-     "preuve": "3.7"
+     "explication": "Depuis Python 3.7, les dictionnaires conservent l'ordre d'insertion des clés. Avant, l'ordre n'était pas garanti.",
+     "source": "https://www.w3schools.com/python/python_dictionaries.asp"
     },
     {
      "type": "qcm",
@@ -1295,9 +945,8 @@
       "Seulement pour les nombres",
       "Seulement pour les chaînes"
      ],
-     "explication": "La bonne réponse est « Non ».",
-     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
-     "preuve": "do not allow duplicates"
+     "explication": "Les clés d'un dictionnaire sont uniques : si on réutilise une clé, la nouvelle valeur remplace l'ancienne.",
+     "source": "https://www.w3schools.com/python/python_dictionaries.asp"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/datastructures.html"
@@ -1316,7 +965,7 @@
       "func",
       "fn"
      ],
-     "explication": "def définit une fonction."
+     "explication": "def définit une fonction, suivie de son nom, de ses paramètres entre parenthèses et d'un deux-points. Le corps est indenté."
     },
     {
      "type": "trou",
@@ -1328,19 +977,7 @@
       "output",
       "emit"
      ],
-     "explication": "return renvoie un résultat."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que renvoie une fonction sans return ?",
-     "code": null,
-     "choix": [
-      "None",
-      "0",
-      "''",
-      "False"
-     ],
-     "explication": "Sans return, une fonction renvoie None."
+     "explication": "return renvoie une valeur à l'appelant et termine la fonction. Sans return, la fonction renvoie None."
     },
     {
      "type": "qcm",
@@ -1352,7 +989,7 @@
       "Un argument obligatoire",
       "Une multiplication"
      ],
-     "explication": "*args collecte les arguments positionnels supplémentaires."
+     "explication": "*args permet à une fonction de recevoir un nombre quelconque d'arguments positionnels, qu'elle reçoit sous forme de tuple."
     },
     {
      "type": "qcm",
@@ -1364,9 +1001,8 @@
       "2",
       "Une erreur"
      ],
-     "explication": "La bonne réponse est « 8 ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "lambda"
+     "explication": "lambda x: x * 2 est une petite fonction anonyme qui double son argument. Appelée avec 4, elle renvoie 8.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -1378,9 +1014,8 @@
       "Un pointeur",
       "Des arguments obligatoires"
      ],
-     "explication": "La bonne réponse est « Des arguments nommés supplémentaires, reçus dans un dictionnaire ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "keyword"
+     "explication": "**kwargs rassemble les arguments nommés supplémentaires dans un dictionnaire. *args, lui, rassemble les arguments positionnels dans un tuple.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -1392,23 +1027,8 @@
       "def f(a, default b=2):",
       "def f(a, b?2):"
      ],
-     "explication": "La bonne réponse est « def f(a, b=2): ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "default"
-    },
-    {
-     "type": "qcm",
-     "enonce": "À quoi servent les docstrings ?",
-     "code": null,
-     "choix": [
-      "À documenter une fonction",
-      "À typer les arguments",
-      "À importer un module",
-      "À tester le code"
-     ],
-     "explication": "La bonne réponse est « À documenter une fonction ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "docstring"
+     "explication": "On donne une valeur par défaut avec = dans la définition : def f(a, b=2). Si l'appelant omet b, la valeur 2 est utilisée.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -1420,9 +1040,8 @@
       "def int f():",
       "def f() => int:"
      ],
-     "explication": "La bonne réponse est « def f() -> int: ».",
-     "source": "https://docs.python.org/3/tutorial/controlflow.html",
-     "preuve": "annotations"
+     "explication": "On annote le type de retour avec -> après les parenthèses : def f() -> int:. C'est une indication pour les outils, Python ne la vérifie pas à l'exécution.",
+     "source": "https://docs.python.org/3/tutorial/controlflow.html"
     },
     {
      "type": "qcm",
@@ -1434,9 +1053,8 @@
       "Au module",
       "À la classe"
      ],
-     "explication": "La bonne réponse est « Locale à la fonction ».",
-     "source": "https://docs.python.org/3/tutorial/classes.html",
-     "preuve": "scope"
+     "explication": "Une variable créée dans une fonction est locale : elle n'existe que pendant l'exécution de cette fonction.",
+     "source": "https://docs.python.org/3/tutorial/classes.html"
     },
     {
      "type": "qcm",
@@ -1448,9 +1066,8 @@
       "static",
       "shared"
      ],
-     "explication": "La bonne réponse est « global ».",
-     "source": "https://docs.python.org/3/reference/simple_stmts.html",
-     "preuve": "global"
+     "explication": "Le mot-clé global permet à une fonction de modifier une variable définie à l'extérieur, au niveau du module.",
+     "source": "https://docs.python.org/3/reference/simple_stmts.html"
     },
     {
      "type": "qcm",
@@ -1462,23 +1079,8 @@
       "Une fonction récursive",
       "Une classe"
      ],
-     "explication": "La bonne réponse est « Une fonction qui utilise yield ».",
-     "source": "https://docs.python.org/3/tutorial/classes.html",
-     "preuve": "generator"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait yield ?",
-     "code": null,
-     "choix": [
-      "Produit une valeur et suspend la fonction",
-      "Termine la fonction",
-      "Importe un module",
-      "Lève une erreur"
-     ],
-     "explication": "La bonne réponse est « Produit une valeur et suspend la fonction ».",
-     "source": "https://docs.python.org/3/reference/expressions.html",
-     "preuve": "yield"
+     "explication": "Une fonction génératrice contient yield : elle produit ses valeurs une par une, en gardant son état entre deux appels, au lieu de tout calculer d'un coup.",
+     "source": "https://docs.python.org/3/tutorial/classes.html"
     },
     {
      "type": "qcm",
@@ -1490,9 +1092,8 @@
       "Un type de données",
       "Une boucle"
      ],
-     "explication": "La bonne réponse est « Une fonction qui enveloppe une autre fonction ».",
-     "source": "https://docs.python.org/3/glossary.html",
-     "preuve": "decorator"
+     "explication": "Un décorateur est une fonction qui prend une fonction et en renvoie une version modifiée : on ajoute un comportement sans changer son code.",
+     "source": "https://docs.python.org/3/glossary.html"
     },
     {
      "type": "qcm",
@@ -1504,9 +1105,8 @@
       "Avec <nom>",
       "Avec nom()()"
      ],
-     "explication": "La bonne réponse est « Avec @nom au-dessus de la fonction ».",
-     "source": "https://docs.python.org/3/reference/compound_stmts.html",
-     "preuve": "decorator"
+     "explication": "On applique un décorateur avec @nom placé juste au-dessus de la définition de la fonction.",
+     "source": "https://docs.python.org/3/reference/compound_stmts.html"
     },
     {
      "type": "qcm",
@@ -1518,9 +1118,8 @@
       "True",
       "0"
      ],
-     "explication": "La bonne réponse est « None ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "print"
+     "explication": "print() affiche du texte mais ne renvoie rien : sa valeur de retour est None.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -1532,23 +1131,8 @@
       "Un type d'erreur",
       "Un outil de test"
      ],
-     "explication": "La bonne réponse est « Le guide de style du code Python ».",
-     "source": "https://peps.python.org/pep-0008/",
-     "preuve": "style guide"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle fonction applique une fonction à chaque élément d'un itérable ?",
-     "code": null,
-     "choix": [
-      "map()",
-      "apply()",
-      "each()",
-      "run()"
-     ],
-     "explication": "La bonne réponse est « map() ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "map"
+     "explication": "PEP 8 est le guide de style officiel du code Python : indentation de 4 espaces, noms en minuscules avec tirets bas, etc.",
+     "source": "https://peps.python.org/pep-0008/"
     },
     {
      "type": "qcm",
@@ -1560,9 +1144,8 @@
       "keep()",
       "grep()"
      ],
-     "explication": "La bonne réponse est « filter() ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "filter"
+     "explication": "filter(fonction, itérable) garde seulement les éléments pour lesquels la fonction renvoie vrai.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -1574,9 +1157,8 @@
       "Une fonction générée",
       "Une fonction privée"
      ],
-     "explication": "La bonne réponse est « Une fonction qui s'appelle elle-même ».",
-     "source": "https://docs.python.org/3/glossary.html",
-     "preuve": "function"
+     "explication": "Une fonction récursive s'appelle elle-même, avec un cas d'arrêt pour éviter de boucler à l'infini.",
+     "source": "https://docs.python.org/3/glossary.html"
     },
     {
      "type": "qcm",
@@ -1588,9 +1170,8 @@
       "À chaque ligne",
       "Au lancement de Python"
      ],
-     "explication": "La bonne réponse est « Seulement quand on l'appelle ».",
-     "source": "https://www.w3schools.com/python/python_functions.asp",
-     "preuve": "only runs when it is called"
+     "explication": "Une fonction ne s'exécute que lorsqu'on l'appelle : la définir avec def ne fait que la déclarer.",
+     "source": "https://www.w3schools.com/python/python_functions.asp"
     },
     {
      "type": "qcm",
@@ -1602,23 +1183,8 @@
       "Réduire la mémoire",
       "Cacher les erreurs"
      ],
-     "explication": "La bonne réponse est « Éviter de répéter du code ».",
-     "source": "https://www.w3schools.com/python/python_functions.asp",
-     "preuve": "avoiding code repetition"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment Python délimite-t-il le contenu d'une fonction ?",
-     "code": null,
-     "choix": [
-      "Par l'indentation",
-      "Par des accolades",
-      "Par le mot end",
-      "Par des points-virgules"
-     ],
-     "explication": "La bonne réponse est « Par l'indentation ».",
-     "source": "https://www.w3schools.com/python/python_functions.asp",
-     "preuve": "indentation"
+     "explication": "Une fonction évite de répéter le même code : on l'écrit une fois et on l'appelle autant de fois que nécessaire.",
+     "source": "https://www.w3schools.com/python/python_functions.asp"
     },
     {
      "type": "qcm",
@@ -1630,9 +1196,8 @@
       "Dans un commentaire",
       "Avant le mot def"
      ],
-     "explication": "La bonne réponse est « Entre parenthèses, après le nom de la fonction ».",
-     "source": "https://www.w3schools.com/python/python_arguments.asp",
-     "preuve": "inside the parentheses"
+     "explication": "Les arguments se placent entre parenthèses après le nom de la fonction, que ce soit à la définition ou à l'appel.",
+     "source": "https://www.w3schools.com/python/python_arguments.asp"
     },
     {
      "type": "qcm",
@@ -1644,9 +1209,8 @@
       "Par des espaces",
       "Par des tirets"
      ],
-     "explication": "La bonne réponse est « Par des virgules ».",
-     "source": "https://www.w3schools.com/python/python_arguments.asp",
-     "preuve": "separate them with a comma"
+     "explication": "Plusieurs arguments se séparent par des virgules : def somme(a, b, c).",
+     "source": "https://www.w3schools.com/python/python_arguments.asp"
     },
     {
      "type": "qcm",
@@ -1658,9 +1222,8 @@
       "Une classe",
       "Un module"
      ],
-     "explication": "La bonne réponse est « Une petite fonction anonyme ».",
-     "source": "https://www.w3schools.com/python/python_lambda.asp",
-     "preuve": "small anonymous function"
+     "explication": "Une fonction lambda est une petite fonction anonyme, écrite en une ligne : lambda x: x + 10.",
+     "source": "https://www.w3schools.com/python/python_lambda.asp"
     },
     {
      "type": "qcm",
@@ -1672,23 +1235,8 @@
       "Autant que l'on veut",
       "Aucune"
      ],
-     "explication": "La bonne réponse est « Une seule ».",
-     "source": "https://www.w3schools.com/python/python_lambda.asp",
-     "preuve": "only have one expression"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Combien d'arguments une lambda peut-elle prendre ?",
-     "code": null,
-     "choix": [
-      "N'importe quel nombre",
-      "Un seul",
-      "Deux au maximum",
-      "Aucun"
-     ],
-     "explication": "La bonne réponse est « N'importe quel nombre ».",
-     "source": "https://www.w3schools.com/python/python_lambda.asp",
-     "preuve": "any number of arguments"
+     "explication": "Une lambda ne contient qu'une seule expression, dont le résultat est renvoyé automatiquement. Pour plusieurs instructions, il faut une fonction avec def.",
+     "source": "https://www.w3schools.com/python/python_lambda.asp"
     },
     {
      "type": "qcm",
@@ -1700,23 +1248,21 @@
       "Son type",
       "Sa durée d'exécution"
      ],
-     "explication": "La bonne réponse est « La région où la variable est disponible ».",
-     "source": "https://www.w3schools.com/python/python_scope.asp",
-     "preuve": "region it is created"
+     "explication": "La portée (scope) est la région du code où une variable est disponible : locale à une fonction, ou globale au module.",
+     "source": "https://www.w3schools.com/python/python_scope.asp"
     },
     {
      "type": "qcm",
-     "enonce": "Où une variable créée dans une fonction est-elle utilisable ?",
+     "enonce": "Que fait return dans une fonction ?",
      "code": null,
      "choix": [
-      "Seulement dans cette fonction",
-      "Partout",
-      "Seulement hors de la fonction",
-      "Dans tout le module"
+      "Renvoie une valeur et termine la fonction",
+      "Affiche une valeur à l'écran",
+      "Importe un module",
+      "Définit un argument"
      ],
-     "explication": "La bonne réponse est « Seulement dans cette fonction ».",
-     "source": "https://www.w3schools.com/python/python_scope.asp",
-     "preuve": "local scope"
+     "explication": "return renvoie une valeur à l'appelant et termine immédiatement la fonction. Pour afficher, on utilise print().",
+     "source": "https://www.w3schools.com/python/python_scope.asp"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/controlflow.html"
@@ -1735,7 +1281,7 @@
       "require",
       "using"
      ],
-     "explication": "import charge un module."
+     "explication": "import charge un module pour utiliser ses fonctions : import math, puis math.sqrt(9)."
     },
     {
      "type": "trou",
@@ -1747,19 +1293,7 @@
       "rescue",
       "error"
      ],
-     "explication": "except attrape l'exception."
-    },
-    {
-     "type": "qcm",
-     "enonce": "Que fait « with open(...) as f: » ?",
-     "code": null,
-     "choix": [
-      "Ferme automatiquement le fichier à la fin du bloc",
-      "Supprime le fichier",
-      "Crée une fonction",
-      "Importe un module"
-     ],
-     "explication": "with garantit la fermeture du fichier."
+     "explication": "except attrape l'exception levée dans le bloc try. Python n'a pas de mot-clé catch comme d'autres langages."
     },
     {
      "type": "qcm",
@@ -1771,7 +1305,7 @@
       "composer",
       "gem"
      ],
-     "explication": "pip installe les paquets Python."
+     "explication": "pip installe les paquets Python : pip install requests télécharge et installe la bibliothèque requests. npm est pour JavaScript, composer pour PHP."
     },
     {
      "type": "qcm",
@@ -1783,9 +1317,8 @@
       "error",
       "except"
      ],
-     "explication": "La bonne réponse est « raise ».",
-     "source": "https://docs.python.org/3/reference/simple_stmts.html",
-     "preuve": "raise"
+     "explication": "raise déclenche volontairement une exception, par exemple raise ValueError(\"valeur invalide\"). On l'utilise pour signaler une erreur dans son propre code.",
+     "source": "https://docs.python.org/3/reference/simple_stmts.html"
     },
     {
      "type": "qcm",
@@ -1797,23 +1330,8 @@
       "always",
       "done"
      ],
-     "explication": "La bonne réponse est « finally ».",
-     "source": "https://docs.python.org/3/tutorial/errors.html",
-     "preuve": "finally"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel bloc s'exécute si aucune exception n'a eu lieu ?",
-     "code": null,
-     "choix": [
-      "else",
-      "finally",
-      "then",
-      "ok"
-     ],
-     "explication": "La bonne réponse est « else ».",
-     "source": "https://docs.python.org/3/tutorial/errors.html",
-     "preuve": "else"
+     "explication": "Le bloc finally s'exécute toujours, qu'une exception ait eu lieu ou non. Il sert à libérer des ressources, comme fermer un fichier.",
+     "source": "https://docs.python.org/3/tutorial/errors.html"
     },
     {
      "type": "qcm",
@@ -1825,9 +1343,8 @@
       "MathError",
       "ValueError"
      ],
-     "explication": "La bonne réponse est « ZeroDivisionError ».",
-     "source": "https://docs.python.org/3/library/exceptions.html",
-     "preuve": "ZeroDivisionError"
+     "explication": "Diviser par zéro lève ZeroDivisionError. On peut l'intercepter avec try / except ZeroDivisionError.",
+     "source": "https://docs.python.org/3/library/exceptions.html"
     },
     {
      "type": "qcm",
@@ -1839,9 +1356,8 @@
       "NameError",
       "ValueError"
      ],
-     "explication": "La bonne réponse est « KeyError ».",
-     "source": "https://docs.python.org/3/library/exceptions.html",
-     "preuve": "KeyError"
+     "explication": "Lire une clé absente dans un dictionnaire lève KeyError. La méthode get() évite cette erreur.",
+     "source": "https://docs.python.org/3/library/exceptions.html"
     },
     {
      "type": "qcm",
@@ -1853,23 +1369,8 @@
       "RangeError",
       "ListError"
      ],
-     "explication": "La bonne réponse est « IndexError ».",
-     "source": "https://docs.python.org/3/library/exceptions.html",
-     "preuve": "IndexError"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel module manipule le JSON ?",
-     "code": null,
-     "choix": [
-      "json",
-      "jsonlib",
-      "pyjson",
-      "parser"
-     ],
-     "explication": "La bonne réponse est « json ».",
-     "source": "https://docs.python.org/3/library/json.html",
-     "preuve": "json"
+     "explication": "Accéder à un indice qui n'existe pas dans une liste lève IndexError. Une liste de 3 éléments n'a pas d'indice 3.",
+     "source": "https://docs.python.org/3/library/exceptions.html"
     },
     {
      "type": "qcm",
@@ -1881,9 +1382,8 @@
       "algebra",
       "maths"
      ],
-     "explication": "La bonne réponse est « math ».",
-     "source": "https://docs.python.org/3/library/math.html",
-     "preuve": "sqrt"
+     "explication": "Le module math contient des fonctions mathématiques comme sqrt(), sin() ou ceil(). On l'utilise après import math.",
+     "source": "https://docs.python.org/3/library/math.html"
     },
     {
      "type": "qcm",
@@ -1895,9 +1395,8 @@
       "chance",
       "dice"
      ],
-     "explication": "La bonne réponse est « random ».",
-     "source": "https://docs.python.org/3/library/random.html",
-     "preuve": "random"
+     "explication": "Le module random génère des nombres aléatoires : random.randint(1, 6), random.choice(liste)…",
+     "source": "https://docs.python.org/3/library/random.html"
     },
     {
      "type": "qcm",
@@ -1909,23 +1408,8 @@
       "timelib",
       "clock"
      ],
-     "explication": "La bonne réponse est « datetime ».",
-     "source": "https://docs.python.org/3/library/datetime.html",
-     "preuve": "datetime"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Comment lit-on tout le contenu d'un fichier ouvert dans f ?",
-     "code": null,
-     "choix": [
-      "f.read()",
-      "f.readAll()",
-      "f.content",
-      "f.get()"
-     ],
-     "explication": "La bonne réponse est « f.read() ».",
-     "source": "https://docs.python.org/3/tutorial/inputoutput.html",
-     "preuve": "read"
+     "explication": "Le module datetime manipule les dates et les heures : datetime.now() donne l'instant présent.",
+     "source": "https://docs.python.org/3/library/datetime.html"
     },
     {
      "type": "qcm",
@@ -1937,9 +1421,8 @@
       "'a'",
       "'e'"
      ],
-     "explication": "La bonne réponse est « 'w' ».",
-     "source": "https://docs.python.org/3/tutorial/inputoutput.html",
-     "preuve": "open"
+     "explication": "Le mode 'w' ouvre le fichier en écriture et efface son contenu s'il existe déjà. Pour ajouter sans effacer, on utilise 'a'.",
+     "source": "https://docs.python.org/3/tutorial/inputoutput.html"
     },
     {
      "type": "qcm",
@@ -1951,23 +1434,8 @@
       "'r'",
       "'e'"
      ],
-     "explication": "La bonne réponse est « 'a' ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "open"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Qu'est-ce qu'un environnement virtuel ?",
-     "code": null,
-     "choix": [
-      "Un espace isolé de dépendances pour un projet",
-      "Une machine virtuelle",
-      "Un éditeur de code",
-      "Un module standard"
-     ],
-     "explication": "La bonne réponse est « Un espace isolé de dépendances pour un projet ».",
-     "source": "https://docs.python.org/3/tutorial/venv.html",
-     "preuve": "virtual"
+     "explication": "Le mode 'a' (append) écrit à la fin du fichier sans effacer son contenu. Il crée le fichier s'il n'existe pas.",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -1979,9 +1447,8 @@
       "python --new-env .venv",
       "venv init .venv"
      ],
-     "explication": "La bonne réponse est « python -m venv .venv ».",
-     "source": "https://docs.python.org/3/tutorial/venv.html",
-     "preuve": "venv"
+     "explication": "python -m venv .venv crée un environnement virtuel dans le dossier .venv : un espace isolé où l'on installe les paquets propres au projet.",
+     "source": "https://docs.python.org/3/tutorial/venv.html"
     },
     {
      "type": "qcm",
@@ -1993,9 +1460,8 @@
       "doc()",
       "info()"
      ],
-     "explication": "La bonne réponse est « help() ».",
-     "source": "https://docs.python.org/3/library/functions.html",
-     "preuve": "help"
+     "explication": "help(objet) affiche la documentation d'un objet dans l'interpréteur. Par exemple help(len).",
+     "source": "https://docs.python.org/3/library/functions.html"
     },
     {
      "type": "qcm",
@@ -2007,23 +1473,8 @@
       "Il redémarre",
       "Il ignore la ligne"
      ],
-     "explication": "La bonne réponse est « Il s'arrête et affiche un message d'erreur ».",
-     "source": "https://www.w3schools.com/python/python_try_except.asp",
-     "preuve": "stop and generate an error message"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quel bloc s'exécute quand le bloc try lève une erreur ?",
-     "code": null,
-     "choix": [
-      "Le bloc except",
-      "Le bloc else",
-      "Seulement le bloc finally",
-      "Aucun"
-     ],
-     "explication": "La bonne réponse est « Le bloc except ».",
-     "source": "https://www.w3schools.com/python/python_try_except.asp",
-     "preuve": "except block will be executed"
+     "explication": "Sans gestion d'erreur, Python arrête le programme et affiche un message d'erreur. try / except permet de l'intercepter.",
+     "source": "https://www.w3schools.com/python/python_try_except.asp"
     },
     {
      "type": "qcm",
@@ -2035,9 +1486,8 @@
       "À une boucle",
       "À un type de données"
      ],
-     "explication": "La bonne réponse est « À une bibliothèque de code ».",
-     "source": "https://www.w3schools.com/python/python_modules.asp",
-     "preuve": "code library"
+     "explication": "Un module est comparable à une bibliothèque de code : un fichier qui regroupe des fonctions que l'on peut réutiliser.",
+     "source": "https://www.w3schools.com/python/python_modules.asp"
     },
     {
      "type": "qcm",
@@ -2049,9 +1499,8 @@
       "En important pip",
       "En créant une classe"
      ],
-     "explication": "La bonne réponse est « En enregistrant du code dans un fichier .py ».",
-     "source": "https://www.w3schools.com/python/python_modules.asp",
-     "preuve": "file extension .py"
+     "explication": "Pour créer un module, il suffit d'enregistrer du code dans un fichier avec l'extension .py, puis de l'importer par son nom.",
+     "source": "https://www.w3schools.com/python/python_modules.asp"
     },
     {
      "type": "qcm",
@@ -2063,23 +1512,8 @@
       "use",
       "load"
      ],
-     "explication": "La bonne réponse est « import ».",
-     "source": "https://www.w3schools.com/python/python_modules.asp",
-     "preuve": "import statement"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quels sont les deux paramètres de open() ?",
-     "code": null,
-     "choix": [
-      "Le nom du fichier et le mode",
-      "Le nom et la taille",
-      "Le type et le chemin",
-      "Le mode et l'encodage seulement"
-     ],
-     "explication": "La bonne réponse est « Le nom du fichier et le mode ».",
-     "source": "https://www.w3schools.com/python/python_file_handling.asp",
-     "preuve": "two parameters"
+     "explication": "import charge un module pour utiliser ses fonctions : import math, puis math.sqrt(9).",
+     "source": "https://www.w3schools.com/python/python_modules.asp"
     },
     {
      "type": "qcm",
@@ -2091,9 +1525,8 @@
       "Ajoute à la fin",
       "Crée un fichier"
      ],
-     "explication": "La bonne réponse est « Lit le fichier (par défaut), erreur s'il n'existe pas ».",
-     "source": "https://www.w3schools.com/python/python_file_handling.asp",
-     "preuve": "Default value"
+     "explication": "Le mode \"r\" ouvre en lecture : c'est la valeur par défaut. Si le fichier n'existe pas, une erreur est levée.",
+     "source": "https://www.w3schools.com/python/python_file_handling.asp"
     },
     {
      "type": "qcm",
@@ -2105,9 +1538,8 @@
       "Ajoute à la fin",
       "Écrase le fichier"
      ],
-     "explication": "La bonne réponse est « Crée le fichier et échoue s'il existe déjà ».",
-     "source": "https://www.w3schools.com/python/python_file_handling.asp",
-     "preuve": "Create"
+     "explication": "Le mode \"x\" crée un fichier et échoue avec une erreur s'il existe déjà. C'est utile pour ne rien écraser par accident.",
+     "source": "https://www.w3schools.com/python/python_file_handling.asp"
     },
     {
      "type": "qcm",
@@ -2119,23 +1551,8 @@
       "pyjson",
       "simplejson"
      ],
-     "explication": "La bonne réponse est « json ».",
-     "source": "https://www.w3schools.com/python/python_json.asp",
-     "preuve": "built-in package called json"
-    },
-    {
-     "type": "qcm",
-     "enonce": "Quelle méthode convertit une chaîne JSON en dictionnaire Python ?",
-     "code": null,
-     "choix": [
-      "json.loads()",
-      "json.parse()",
-      "json.decode()",
-      "json.read()"
-     ],
-     "explication": "La bonne réponse est « json.loads() ».",
-     "source": "https://www.w3schools.com/python/python_json.asp",
-     "preuve": "json.loads()"
+     "explication": "Le paquet intégré json permet de lire et d'écrire du JSON : json.loads() lit du texte, json.dumps() en produit.",
+     "source": "https://www.w3schools.com/python/python_json.asp"
     },
     {
      "type": "qcm",
@@ -2147,9 +1564,8 @@
       "Un module standard",
       "Un type de données"
      ],
-     "explication": "La bonne réponse est « Un gestionnaire de paquets Python ».",
-     "source": "https://www.w3schools.com/python/python_pip.asp",
-     "preuve": "package manager"
+     "explication": "PIP est le gestionnaire de paquets de Python : pip install nom télécharge et installe une bibliothèque.",
+     "source": "https://www.w3schools.com/python/python_pip.asp"
     },
     {
      "type": "qcm",
@@ -2161,9 +1577,8 @@
       "Seulement sous Windows",
       "Seulement sous Linux"
      ],
-     "explication": "La bonne réponse est « Oui, depuis Python 3.4 ».",
-     "source": "https://www.w3schools.com/python/python_pip.asp",
-     "preuve": "3.4 or later"
+     "explication": "PIP est inclus par défaut depuis Python 3.4. On peut vérifier sa présence avec pip --version.",
+     "source": "https://www.w3schools.com/python/python_pip.asp"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/errors.html"

@@ -278,6 +278,174 @@
      "explication": "La bonne réponse est « False ».",
      "source": "https://docs.python.org/3/library/stdtypes.html",
      "preuve": "truth"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle extension porte un fichier Python ?",
+     "code": null,
+     "choix": [
+      ".py",
+      ".python",
+      ".pt",
+      ".pyt"
+     ],
+     "explication": "La bonne réponse est « .py ».",
+     "source": "https://www.w3schools.com/python/python_syntax.asp",
+     "preuve": ".py file extension"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment Python délimite-t-il un bloc de code ?",
+     "code": null,
+     "choix": [
+      "Par l'indentation",
+      "Par des accolades",
+      "Par le mot end",
+      "Par des points-virgules"
+     ],
+     "explication": "La bonne réponse est « Par l'indentation ».",
+     "source": "https://www.w3schools.com/python/python_syntax.asp",
+     "preuve": "Indentation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment déclare-t-on une variable en Python ?",
+     "code": null,
+     "choix": [
+      "Elle est créée à la première affectation",
+      "Avec le mot-clé var",
+      "Avec le mot-clé let",
+      "Avec un type obligatoire"
+     ],
+     "explication": "La bonne réponse est « Elle est créée à la première affectation ».",
+     "source": "https://www.w3schools.com/python/python_variables.asp",
+     "preuve": "no command for declaring"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Une variable Python peut-elle changer de type ?",
+     "code": null,
+     "choix": [
+      "Oui, après avoir été définie",
+      "Non, jamais",
+      "Seulement de int vers float",
+      "Seulement avec un cast"
+     ],
+     "explication": "La bonne réponse est « Oui, après avoir été définie ».",
+     "source": "https://www.w3schools.com/python/python_variables.asp",
+     "preuve": "change type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans quelle catégorie de types se trouve str ?",
+     "code": null,
+     "choix": [
+      "Le type texte",
+      "Le type numérique",
+      "Le type séquence",
+      "Le type ensemble"
+     ],
+     "explication": "La bonne réponse est « Le type texte ».",
+     "source": "https://www.w3schools.com/python/python_datatypes.asp",
+     "preuve": "Text Type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels sont les types numériques de Python ?",
+     "code": null,
+     "choix": [
+      "int, float et complex",
+      "int, long et double",
+      "number, decimal et real",
+      "int et str"
+     ],
+     "explication": "La bonne réponse est « int, float et complex ».",
+     "source": "https://www.w3schools.com/python/python_numbers.asp",
+     "preuve": "three numeric types"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est la longueur maximale d'un entier int en Python ?",
+     "code": null,
+     "choix": [
+      "Illimitée",
+      "32 bits",
+      "64 bits",
+      "256 chiffres"
+     ],
+     "explication": "La bonne réponse est « Illimitée ».",
+     "source": "https://www.w3schools.com/python/python_numbers.asp",
+     "preuve": "unlimited length"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type est la valeur 1j ?",
+     "code": null,
+     "choix": [
+      "complex",
+      "float",
+      "int",
+      "imag"
+     ],
+     "explication": "La bonne réponse est « complex ».",
+     "source": "https://www.w3schools.com/python/python_numbers.asp",
+     "preuve": "complex"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Les guillemets simples et doubles diffèrent-ils pour une chaîne ?",
+     "code": null,
+     "choix": [
+      "Non, 'hello' est identique à \"hello\"",
+      "Oui, les doubles sont plus rapides",
+      "Oui, les simples sont interdits",
+      "Oui, les doubles permettent l'interpolation"
+     ],
+     "explication": "La bonne réponse est « Non, 'hello' est identique à \"hello\" ».",
+     "source": "https://www.w3schools.com/python/python_strings.asp",
+     "preuve": "same as"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles sont les deux valeurs d'un booléen Python ?",
+     "code": null,
+     "choix": [
+      "True et False",
+      "true et false",
+      "1 et 0 uniquement",
+      "yes et no"
+     ],
+     "explication": "La bonne réponse est « True et False ».",
+     "source": "https://www.w3schools.com/python/python_booleans.asp",
+     "preuve": "True or False"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment convertit-on un type en Python ?",
+     "code": null,
+     "choix": [
+      "Avec des fonctions constructeurs comme int() ou str()",
+      "Avec cast<>",
+      "Avec le mot as",
+      "Avec convert()"
+     ],
+     "explication": "La bonne réponse est « Avec des fonctions constructeurs comme int() ou str() ».",
+     "source": "https://www.w3schools.com/python/python_casting.asp",
+     "preuve": "constructor functions"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie int(3.9) ?",
+     "code": null,
+     "choix": [
+      "3, car les décimales sont retirées",
+      "4",
+      "3.9",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « 3, car les décimales sont retirées ».",
+     "source": "https://www.w3schools.com/python/python_casting.asp",
+     "preuve": "removing"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/introduction.html"
@@ -557,6 +725,146 @@
      "explication": "La bonne réponse est « // ».",
      "source": "https://docs.python.org/3/reference/expressions.html",
      "preuve": "floor"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur signifie « différent de » ?",
+     "code": null,
+     "choix": [
+      "!=",
+      "<>",
+      "=!",
+      "not="
+     ],
+     "explication": "La bonne réponse est « != ».",
+     "source": "https://www.w3schools.com/python/python_conditions.asp",
+     "preuve": "Not Equals"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on « supérieur ou égal à » ?",
+     "code": null,
+     "choix": [
+      ">=",
+      "=>",
+      "gte",
+      "≥"
+     ],
+     "explication": "La bonne réponse est « >= ».",
+     "source": "https://www.w3schools.com/python/python_conditions.asp",
+     "preuve": "Greater than or equal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de commandes de boucle primitives Python possède-t-il ?",
+     "code": null,
+     "choix": [
+      "Deux : while et for",
+      "Trois : while, for et do",
+      "Une seule",
+      "Quatre"
+     ],
+     "explication": "La bonne réponse est « Deux : while et for ».",
+     "source": "https://www.w3schools.com/python/python_while_loops.asp",
+     "preuve": "two primitive loop"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il si on oublie d'incrémenter i dans un while ?",
+     "code": null,
+     "choix": [
+      "La boucle continue indéfiniment",
+      "La boucle s'arrête seule",
+      "La boucle s'exécute une fois",
+      "Python incrémente i automatiquement"
+     ],
+     "explication": "La bonne réponse est « La boucle continue indéfiniment ».",
+     "source": "https://www.w3schools.com/python/python_while_loops.asp",
+     "preuve": "continue forever"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que parcourt une boucle for en Python ?",
+     "code": null,
+     "choix": [
+      "Une séquence : liste, tuple, dictionnaire, ensemble ou chaîne",
+      "Seulement des nombres",
+      "Seulement des listes",
+      "Seulement des fichiers"
+     ],
+     "explication": "La bonne réponse est « Une séquence : liste, tuple, dictionnaire, ensemble ou chaîne ».",
+     "source": "https://www.w3schools.com/python/python_for_loops.asp",
+     "preuve": "iterating over a sequence"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi la boucle for de Python ressemble-t-elle davantage ?",
+     "code": null,
+     "choix": [
+      "À une méthode d'itérateur",
+      "À une boucle compteur du langage C",
+      "À un goto",
+      "À un switch"
+     ],
+     "explication": "La bonne réponse est « À une méthode d'itérateur ».",
+     "source": "https://www.w3schools.com/python/python_for_loops.asp",
+     "preuve": "iterator method"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait break dans un while ?",
+     "code": null,
+     "choix": [
+      "Arrête la boucle même si la condition est vraie",
+      "Passe au tour suivant",
+      "Relance la boucle",
+      "Ignore la condition"
+     ],
+     "explication": "La bonne réponse est « Arrête la boucle même si la condition est vraie ».",
+     "source": "https://www.w3schools.com/python/python_while_loops.asp",
+     "preuve": "stop the loop even if"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert le mot-clé if ?",
+     "code": null,
+     "choix": [
+      "À exécuter du code selon une condition",
+      "À répéter du code",
+      "À définir une fonction",
+      "À importer un module"
+     ],
+     "explication": "La bonne réponse est « À exécuter du code selon une condition ».",
+     "source": "https://www.w3schools.com/python/python_conditions.asp",
+     "preuve": "if keyword"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait elif ?",
+     "code": null,
+     "choix": [
+      "Teste une nouvelle condition si les précédentes sont fausses",
+      "Ferme un if",
+      "Définit une boucle",
+      "Importe un module"
+     ],
+     "explication": "La bonne réponse est « Teste une nouvelle condition si les précédentes sont fausses ».",
+     "source": "https://www.w3schools.com/python/python_conditions.asp",
+     "preuve": "elif"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand le bloc else s'exécute-t-il ?",
+     "code": null,
+     "choix": [
+      "Quand aucune condition précédente n'est vraie",
+      "Toujours",
+      "Jamais",
+      "Une fois sur deux"
+     ],
+     "explication": "La bonne réponse est « Quand aucune condition précédente n'est vraie ».",
+     "source": "https://www.w3schools.com/python/python_conditions.asp",
+     "preuve": "else"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/controlflow.html"
@@ -836,6 +1144,160 @@
      "explication": "La bonne réponse est « La liste inversée ».",
      "source": "https://docs.python.org/3/tutorial/introduction.html",
      "preuve": "slice"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment crée-t-on une liste ?",
+     "code": null,
+     "choix": [
+      "Avec des crochets []",
+      "Avec des parenthèses ()",
+      "Avec des accolades {}",
+      "Avec des chevrons <>"
+     ],
+     "explication": "La bonne réponse est « Avec des crochets [] ».",
+     "source": "https://www.w3schools.com/python/python_lists.asp",
+     "preuve": "square brackets"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de types de collections intégrés Python propose-t-il ?",
+     "code": null,
+     "choix": [
+      "Quatre : liste, tuple, ensemble et dictionnaire",
+      "Deux",
+      "Trois",
+      "Six"
+     ],
+     "explication": "La bonne réponse est « Quatre : liste, tuple, ensemble et dictionnaire ».",
+     "source": "https://www.w3schools.com/python/python_lists.asp",
+     "preuve": "4 built-in data types"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Les éléments d'une liste sont-ils ordonnés et modifiables ?",
+     "code": null,
+     "choix": [
+      "Oui, et les doublons sont autorisés",
+      "Non, ils sont figés",
+      "Oui, mais sans doublons",
+      "Non, ils sont désordonnés"
+     ],
+     "explication": "La bonne réponse est « Oui, et les doublons sont autorisés ».",
+     "source": "https://www.w3schools.com/python/python_lists.asp",
+     "preuve": "ordered, changeable"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est l'indice du premier élément d'une liste ?",
+     "code": null,
+     "choix": [
+      "0",
+      "1",
+      "-1",
+      "Il n'y en a pas"
+     ],
+     "explication": "La bonne réponse est « 0 ».",
+     "source": "https://www.w3schools.com/python/python_lists.asp",
+     "preuve": "index [0]"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un tuple est…",
+     "code": null,
+     "choix": [
+      "Ordonné et non modifiable",
+      "Désordonné et modifiable",
+      "Ordonné et modifiable",
+      "Sans doublons"
+     ],
+     "explication": "La bonne réponse est « Ordonné et non modifiable ».",
+     "source": "https://www.w3schools.com/python/python_tuples.asp",
+     "preuve": "ordered and unchangeable"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on habituellement un tuple ?",
+     "code": null,
+     "choix": [
+      "Avec des parenthèses",
+      "Avec des crochets",
+      "Avec des accolades",
+      "Avec des chevrons"
+     ],
+     "explication": "La bonne réponse est « Avec des parenthèses ».",
+     "source": "https://www.w3schools.com/python/python_tuples.asp",
+     "preuve": "round brackets"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un ensemble (set) est…",
+     "code": null,
+     "choix": [
+      "Non ordonné et non indexé",
+      "Ordonné et indexé",
+      "Ordonné et modifiable",
+      "Indexé et avec doublons"
+     ],
+     "explication": "La bonne réponse est « Non ordonné et non indexé ».",
+     "source": "https://www.w3schools.com/python/python_sets.asp",
+     "preuve": "unordered"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on un ensemble ?",
+     "code": null,
+     "choix": [
+      "Avec des accolades",
+      "Avec des crochets",
+      "Avec des parenthèses",
+      "Avec des guillemets"
+     ],
+     "explication": "La bonne réponse est « Avec des accolades ».",
+     "source": "https://www.w3schools.com/python/python_sets.asp",
+     "preuve": "curly brackets"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que stocke un dictionnaire ?",
+     "code": null,
+     "choix": [
+      "Des paires clé:valeur",
+      "Des valeurs seules",
+      "Des index",
+      "Des fonctions"
+     ],
+     "explication": "La bonne réponse est « Des paires clé:valeur ».",
+     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
+     "preuve": "key:value pairs"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Depuis quelle version de Python les dictionnaires sont-ils ordonnés ?",
+     "code": null,
+     "choix": [
+      "3.7",
+      "2.7",
+      "3.0",
+      "3.11"
+     ],
+     "explication": "La bonne réponse est « 3.7 ».",
+     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
+     "preuve": "3.7"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un dictionnaire autorise-t-il les doublons de clés ?",
+     "code": null,
+     "choix": [
+      "Non",
+      "Oui",
+      "Seulement pour les nombres",
+      "Seulement pour les chaînes"
+     ],
+     "explication": "La bonne réponse est « Non ».",
+     "source": "https://www.w3schools.com/python/python_dictionaries.asp",
+     "preuve": "do not allow duplicates"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/datastructures.html"
@@ -1115,6 +1577,146 @@
      "explication": "La bonne réponse est « Une fonction qui s'appelle elle-même ».",
      "source": "https://docs.python.org/3/glossary.html",
      "preuve": "function"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand une fonction s'exécute-t-elle ?",
+     "code": null,
+     "choix": [
+      "Seulement quand on l'appelle",
+      "Dès sa définition",
+      "À chaque ligne",
+      "Au lancement de Python"
+     ],
+     "explication": "La bonne réponse est « Seulement quand on l'appelle ».",
+     "source": "https://www.w3schools.com/python/python_functions.asp",
+     "preuve": "only runs when it is called"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est l'avantage principal d'une fonction ?",
+     "code": null,
+     "choix": [
+      "Éviter de répéter du code",
+      "Accélérer le processeur",
+      "Réduire la mémoire",
+      "Cacher les erreurs"
+     ],
+     "explication": "La bonne réponse est « Éviter de répéter du code ».",
+     "source": "https://www.w3schools.com/python/python_functions.asp",
+     "preuve": "avoiding code repetition"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment Python délimite-t-il le contenu d'une fonction ?",
+     "code": null,
+     "choix": [
+      "Par l'indentation",
+      "Par des accolades",
+      "Par le mot end",
+      "Par des points-virgules"
+     ],
+     "explication": "La bonne réponse est « Par l'indentation ».",
+     "source": "https://www.w3schools.com/python/python_functions.asp",
+     "preuve": "indentation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où spécifie-t-on les arguments d'une fonction ?",
+     "code": null,
+     "choix": [
+      "Entre parenthèses, après le nom de la fonction",
+      "Après le mot return",
+      "Dans un commentaire",
+      "Avant le mot def"
+     ],
+     "explication": "La bonne réponse est « Entre parenthèses, après le nom de la fonction ».",
+     "source": "https://www.w3schools.com/python/python_arguments.asp",
+     "preuve": "inside the parentheses"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment sépare-t-on plusieurs arguments ?",
+     "code": null,
+     "choix": [
+      "Par des virgules",
+      "Par des points-virgules",
+      "Par des espaces",
+      "Par des tirets"
+     ],
+     "explication": "La bonne réponse est « Par des virgules ».",
+     "source": "https://www.w3schools.com/python/python_arguments.asp",
+     "preuve": "separate them with a comma"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'une fonction lambda ?",
+     "code": null,
+     "choix": [
+      "Une petite fonction anonyme",
+      "Une fonction récursive",
+      "Une classe",
+      "Un module"
+     ],
+     "explication": "La bonne réponse est « Une petite fonction anonyme ».",
+     "source": "https://www.w3schools.com/python/python_lambda.asp",
+     "preuve": "small anonymous function"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien d'expressions une fonction lambda peut-elle contenir ?",
+     "code": null,
+     "choix": [
+      "Une seule",
+      "Deux",
+      "Autant que l'on veut",
+      "Aucune"
+     ],
+     "explication": "La bonne réponse est « Une seule ».",
+     "source": "https://www.w3schools.com/python/python_lambda.asp",
+     "preuve": "only have one expression"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien d'arguments une lambda peut-elle prendre ?",
+     "code": null,
+     "choix": [
+      "N'importe quel nombre",
+      "Un seul",
+      "Deux au maximum",
+      "Aucun"
+     ],
+     "explication": "La bonne réponse est « N'importe quel nombre ».",
+     "source": "https://www.w3schools.com/python/python_lambda.asp",
+     "preuve": "any number of arguments"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce que la portée (scope) d'une variable ?",
+     "code": null,
+     "choix": [
+      "La région où la variable est disponible",
+      "Sa taille en mémoire",
+      "Son type",
+      "Sa durée d'exécution"
+     ],
+     "explication": "La bonne réponse est « La région où la variable est disponible ».",
+     "source": "https://www.w3schools.com/python/python_scope.asp",
+     "preuve": "region it is created"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où une variable créée dans une fonction est-elle utilisable ?",
+     "code": null,
+     "choix": [
+      "Seulement dans cette fonction",
+      "Partout",
+      "Seulement hors de la fonction",
+      "Dans tout le module"
+     ],
+     "explication": "La bonne réponse est « Seulement dans cette fonction ».",
+     "source": "https://www.w3schools.com/python/python_scope.asp",
+     "preuve": "local scope"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/controlflow.html"
@@ -1394,6 +1996,174 @@
      "explication": "La bonne réponse est « help() ».",
      "source": "https://docs.python.org/3/library/functions.html",
      "preuve": "help"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait Python quand une erreur survient sans gestion ?",
+     "code": null,
+     "choix": [
+      "Il s'arrête et affiche un message d'erreur",
+      "Il continue sans rien dire",
+      "Il redémarre",
+      "Il ignore la ligne"
+     ],
+     "explication": "La bonne réponse est « Il s'arrête et affiche un message d'erreur ».",
+     "source": "https://www.w3schools.com/python/python_try_except.asp",
+     "preuve": "stop and generate an error message"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel bloc s'exécute quand le bloc try lève une erreur ?",
+     "code": null,
+     "choix": [
+      "Le bloc except",
+      "Le bloc else",
+      "Seulement le bloc finally",
+      "Aucun"
+     ],
+     "explication": "La bonne réponse est « Le bloc except ».",
+     "source": "https://www.w3schools.com/python/python_try_except.asp",
+     "preuve": "except block will be executed"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi un module est-il comparable ?",
+     "code": null,
+     "choix": [
+      "À une bibliothèque de code",
+      "À une variable",
+      "À une boucle",
+      "À un type de données"
+     ],
+     "explication": "La bonne réponse est « À une bibliothèque de code ».",
+     "source": "https://www.w3schools.com/python/python_modules.asp",
+     "preuve": "code library"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment crée-t-on un module ?",
+     "code": null,
+     "choix": [
+      "En enregistrant du code dans un fichier .py",
+      "En écrivant module()",
+      "En important pip",
+      "En créant une classe"
+     ],
+     "explication": "La bonne réponse est « En enregistrant du code dans un fichier .py ».",
+     "source": "https://www.w3schools.com/python/python_modules.asp",
+     "preuve": "file extension .py"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle instruction permet d'utiliser un module ?",
+     "code": null,
+     "choix": [
+      "import",
+      "include",
+      "use",
+      "load"
+     ],
+     "explication": "La bonne réponse est « import ».",
+     "source": "https://www.w3schools.com/python/python_modules.asp",
+     "preuve": "import statement"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels sont les deux paramètres de open() ?",
+     "code": null,
+     "choix": [
+      "Le nom du fichier et le mode",
+      "Le nom et la taille",
+      "Le type et le chemin",
+      "Le mode et l'encodage seulement"
+     ],
+     "explication": "La bonne réponse est « Le nom du fichier et le mode ».",
+     "source": "https://www.w3schools.com/python/python_file_handling.asp",
+     "preuve": "two parameters"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait le mode \"r\" de open() ?",
+     "code": null,
+     "choix": [
+      "Lit le fichier (par défaut), erreur s'il n'existe pas",
+      "Écrit dans le fichier",
+      "Ajoute à la fin",
+      "Crée un fichier"
+     ],
+     "explication": "La bonne réponse est « Lit le fichier (par défaut), erreur s'il n'existe pas ».",
+     "source": "https://www.w3schools.com/python/python_file_handling.asp",
+     "preuve": "Default value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait le mode \"x\" de open() ?",
+     "code": null,
+     "choix": [
+      "Crée le fichier et échoue s'il existe déjà",
+      "Lit le fichier",
+      "Ajoute à la fin",
+      "Écrase le fichier"
+     ],
+     "explication": "La bonne réponse est « Crée le fichier et échoue s'il existe déjà ».",
+     "source": "https://www.w3schools.com/python/python_file_handling.asp",
+     "preuve": "Create"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel paquet intégré gère le JSON en Python ?",
+     "code": null,
+     "choix": [
+      "json",
+      "jsonlib",
+      "pyjson",
+      "simplejson"
+     ],
+     "explication": "La bonne réponse est « json ».",
+     "source": "https://www.w3schools.com/python/python_json.asp",
+     "preuve": "built-in package called json"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode convertit une chaîne JSON en dictionnaire Python ?",
+     "code": null,
+     "choix": [
+      "json.loads()",
+      "json.parse()",
+      "json.decode()",
+      "json.read()"
+     ],
+     "explication": "La bonne réponse est « json.loads() ».",
+     "source": "https://www.w3schools.com/python/python_json.asp",
+     "preuve": "json.loads()"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce que PIP ?",
+     "code": null,
+     "choix": [
+      "Un gestionnaire de paquets Python",
+      "Un éditeur de code",
+      "Un module standard",
+      "Un type de données"
+     ],
+     "explication": "La bonne réponse est « Un gestionnaire de paquets Python ».",
+     "source": "https://www.w3schools.com/python/python_pip.asp",
+     "preuve": "package manager"
+    },
+    {
+     "type": "qcm",
+     "enonce": "PIP est-il installé par défaut ?",
+     "code": null,
+     "choix": [
+      "Oui, depuis Python 3.4",
+      "Non, jamais",
+      "Seulement sous Windows",
+      "Seulement sous Linux"
+     ],
+     "explication": "La bonne réponse est « Oui, depuis Python 3.4 ».",
+     "source": "https://www.w3schools.com/python/python_pip.asp",
+     "preuve": "3.4 or later"
     }
    ],
    "source": "https://docs.python.org/3/tutorial/errors.html"

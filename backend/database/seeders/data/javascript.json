@@ -278,6 +278,202 @@
      "explication": "La bonne réponse est « BigInt ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt",
      "preuve": "BigInt"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles sont les deux façons modernes de déclarer une variable ?",
+     "code": null,
+     "choix": [
+      "let et const",
+      "var et let",
+      "var et const",
+      "int et string"
+     ],
+     "explication": "La bonne réponse est « let et const ».",
+     "source": "https://www.w3schools.com/js/js_variables.asp",
+     "preuve": "Modern JavaScript"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Depuis quelle version de JavaScript existent let et const ?",
+     "code": null,
+     "choix": [
+      "ES6 (2015)",
+      "ES3 (1999)",
+      "ES5 (2009)",
+      "ES2022"
+     ],
+     "explication": "La bonne réponse est « ES6 (2015) ».",
+     "source": "https://www.w3schools.com/js/js_let.asp",
+     "preuve": "ES6 (2015)"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il pour une variable let déclarée dans un bloc { } ?",
+     "code": null,
+     "choix": [
+      "Elle n'est pas accessible en dehors du bloc",
+      "Elle devient globale",
+      "Elle est supprimée à la fin du fichier",
+      "Elle devient const"
+     ],
+     "explication": "La bonne réponse est « Elle n'est pas accessible en dehors du bloc ».",
+     "source": "https://www.w3schools.com/js/js_let.asp",
+     "preuve": "Block Scope"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que provoque const PI; sans valeur initiale ?",
+     "code": null,
+     "choix": [
+      "Une erreur : un const doit être initialisé",
+      "La valeur undefined",
+      "La valeur 0",
+      "La valeur null"
+     ],
+     "explication": "La bonne réponse est « Une erreur : un const doit être initialisé ».",
+     "source": "https://www.w3schools.com/js/js_const.asp",
+     "preuve": "must be assigned"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie vraiment const pour un tableau ?",
+     "code": null,
+     "choix": [
+      "La référence ne peut pas être réaffectée, mais le contenu peut changer",
+      "Le tableau est figé",
+      "Le tableau est copié",
+      "Le tableau devient un objet"
+     ],
+     "explication": "La bonne réponse est « La référence ne peut pas être réaffectée, mais le contenu peut changer ».",
+     "source": "https://www.w3schools.com/js/js_const.asp",
+     "preuve": "Constant Objects and Arrays"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 16 + 'Volvo' ?",
+     "code": null,
+     "choix": [
+      "\"16Volvo\"",
+      "NaN",
+      "16",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « \"16Volvo\" ».",
+     "source": "https://www.w3schools.com/js/js_datatypes.asp",
+     "preuve": "Volvo"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 16 + 4 + 'Volvo' ?",
+     "code": null,
+     "choix": [
+      "\"20Volvo\"",
+      "\"164Volvo\"",
+      "NaN",
+      "\"Volvo20\""
+     ],
+     "explication": "La bonne réponse est « \"20Volvo\" ».",
+     "source": "https://www.w3schools.com/js/js_datatypes.asp",
+     "preuve": "left to right"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 'Volvo' + 16 + 4 ?",
+     "code": null,
+     "choix": [
+      "\"Volvo164\"",
+      "\"Volvo20\"",
+      "NaN",
+      "20"
+     ],
+     "explication": "La bonne réponse est « \"Volvo164\" ».",
+     "source": "https://www.w3schools.com/js/js_datatypes.asp",
+     "preuve": "Volvo"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Les guillemets simples et doubles diffèrent-ils pour une chaîne ?",
+     "code": null,
+     "choix": [
+      "Non, ils fonctionnent de la même façon",
+      "Oui, les doubles sont plus rapides",
+      "Oui, les simples interdisent les accents",
+      "Oui, les doubles permettent l'interpolation"
+     ],
+     "explication": "La bonne réponse est « Non, ils fonctionnent de la même façon ».",
+     "source": "https://www.w3schools.com/js/js_strings.asp",
+     "preuve": "no difference"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type de nombre JavaScript utilise-t-il ?",
+     "code": null,
+     "choix": [
+      "Un seul : des flottants sur 64 bits",
+      "Des entiers et des flottants distincts",
+      "Seulement des entiers",
+      "Des décimaux exacts"
+     ],
+     "explication": "La bonne réponse est « Un seul : des flottants sur 64 bits ».",
+     "source": "https://www.w3schools.com/js/js_numbers.asp",
+     "preuve": "only one type of number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie Number('') ?",
+     "code": null,
+     "choix": [
+      "0",
+      "NaN",
+      "null",
+      "undefined"
+     ],
+     "explication": "La bonne réponse est « 0 ».",
+     "source": "https://www.w3schools.com/js/js_type_conversion.asp",
+     "preuve": "empty string"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie Number('John') ?",
+     "code": null,
+     "choix": [
+      "NaN",
+      "0",
+      "null",
+      "'John'"
+     ],
+     "explication": "La bonne réponse est « NaN ».",
+     "source": "https://www.w3schools.com/js/js_type_conversion.asp",
+     "preuve": "non numeric string"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles sont les valeurs d'un booléen ?",
+     "code": null,
+     "choix": [
+      "true et false, en minuscules et sans guillemets",
+      "'true' et 'false'",
+      "1 et 0 uniquement",
+      "TRUE et FALSE"
+     ],
+     "explication": "La bonne réponse est « true et false, en minuscules et sans guillemets ».",
+     "source": "https://www.w3schools.com/js/js_booleans.asp",
+     "preuve": "lowercase"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que vaut 123e5 ?",
+     "code": null,
+     "choix": [
+      "12300000",
+      "1235",
+      "123000",
+      "0.00123"
+     ],
+     "explication": "La bonne réponse est « 12300000 ».",
+     "source": "https://www.w3schools.com/js/js_numbers.asp",
+     "preuve": "123e5"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
@@ -557,6 +753,174 @@
      "explication": "La bonne réponse est « true ».",
      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Truthy",
      "preuve": "truthy"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie x == '5' lorsque x vaut 5 ?",
+     "code": null,
+     "choix": [
+      "true",
+      "false",
+      "undefined",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « true ».",
+     "source": "https://www.w3schools.com/js/js_comparisons.asp",
+     "preuve": "equal to"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie x === '5' lorsque x vaut 5 ?",
+     "code": null,
+     "choix": [
+      "false",
+      "true",
+      "undefined",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « false ».",
+     "source": "https://www.w3schools.com/js/js_comparisons.asp",
+     "preuve": "equal value and equal type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie x !== '5' lorsque x vaut 5 ?",
+     "code": null,
+     "choix": [
+      "true",
+      "false",
+      "undefined",
+      "Une erreur"
+     ],
+     "explication": "La bonne réponse est « true ».",
+     "source": "https://www.w3schools.com/js/js_comparisons.asp",
+     "preuve": "not equal value or not equal type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un opérateur de comparaison renvoie toujours…",
+     "code": null,
+     "choix": [
+      "true ou false",
+      "Un nombre",
+      "Une chaîne",
+      "undefined"
+     ],
+     "explication": "La bonne réponse est « true ou false ».",
+     "source": "https://www.w3schools.com/js/js_comparisons.asp",
+     "preuve": "always return true or"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur affecte une valeur à une variable ?",
+     "code": null,
+     "choix": [
+      "=",
+      "==",
+      "===",
+      "=>"
+     ],
+     "explication": "La bonne réponse est « = ».",
+     "source": "https://www.w3schools.com/js/js_operators.asp",
+     "preuve": "assigns a value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert else if ?",
+     "code": null,
+     "choix": [
+      "À tester une nouvelle condition si la première est fausse",
+      "À répéter un bloc",
+      "À quitter une boucle",
+      "À déclarer une fonction"
+     ],
+     "explication": "La bonne réponse est « À tester une nouvelle condition si la première est fausse ».",
+     "source": "https://www.w3schools.com/js/js_if_else.asp",
+     "preuve": "else if"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand le bloc else s'exécute-t-il ?",
+     "code": null,
+     "choix": [
+      "Quand la condition du if est fausse",
+      "Quand la condition du if est vraie",
+      "Toujours",
+      "Jamais"
+     ],
+     "explication": "La bonne réponse est « Quand la condition du if est fausse ».",
+     "source": "https://www.w3schools.com/js/js_if_else.asp",
+     "preuve": "if a condition is false"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de fois l'expression d'un switch est-elle évaluée ?",
+     "code": null,
+     "choix": [
+      "Une seule fois",
+      "À chaque case",
+      "Deux fois",
+      "Autant de fois que de break"
+     ],
+     "explication": "La bonne réponse est « Une seule fois ».",
+     "source": "https://www.w3schools.com/js/js_switch.asp",
+     "preuve": "evaluated once"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait le bloc default d'un switch ?",
+     "code": null,
+     "choix": [
+      "S'exécute si aucun case ne correspond",
+      "S'exécute toujours en premier",
+      "Quitte le switch",
+      "Compare deux valeurs"
+     ],
+     "explication": "La bonne réponse est « S'exécute si aucun case ne correspond ».",
+     "source": "https://www.w3schools.com/js/js_switch.asp",
+     "preuve": "default"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un switch remplace souvent…",
+     "code": null,
+     "choix": [
+      "Une longue suite de if…else if…else",
+      "Une boucle for",
+      "Une fonction fléchée",
+      "Un tableau"
+     ],
+     "explication": "La bonne réponse est « Une longue suite de if…else if…else ».",
+     "source": "https://www.w3schools.com/js/js_switch.asp",
+     "preuve": "alternative"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de valeurs un booléen peut-il prendre ?",
+     "code": null,
+     "choix": [
+      "Deux",
+      "Trois",
+      "Une seule",
+      "Autant que l'on veut"
+     ],
+     "explication": "La bonne réponse est « Deux ».",
+     "source": "https://www.w3schools.com/js/js_booleans.asp",
+     "preuve": "one of two values"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels types d'opérateurs JavaScript connaît-on, entre autres ?",
+     "code": null,
+     "choix": [
+      "Arithmétiques, d'affectation, de comparaison et logiques",
+      "Seulement arithmétiques",
+      "Seulement logiques",
+      "Seulement de chaînes"
+     ],
+     "explication": "La bonne réponse est « Arithmétiques, d'affectation, de comparaison et logiques ».",
+     "source": "https://www.w3schools.com/js/js_operators.asp",
+     "preuve": "Comparison Operators"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators"
@@ -836,6 +1200,174 @@
      "explication": "La bonne réponse est « call ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call",
      "preuve": "call"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand une fonction s'exécute-t-elle ?",
+     "code": null,
+     "choix": [
+      "Quand on l'appelle",
+      "Dès le chargement du fichier, toujours",
+      "À chaque ligne",
+      "Jamais seule"
+     ],
+     "explication": "La bonne réponse est « Quand on l'appelle ».",
+     "source": "https://www.w3schools.com/js/js_functions.asp",
+     "preuve": "called or invoked"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment appelle-t-on la fonction nom ?",
+     "code": null,
+     "choix": [
+      "nom()",
+      "call nom",
+      "nom->run",
+      "run(nom)"
+     ],
+     "explication": "La bonne réponse est « nom() ».",
+     "source": "https://www.w3schools.com/js/js_functions.asp",
+     "preuve": "adding parentheses"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi servent les paramètres d'une fonction ?",
+     "code": null,
+     "choix": [
+      "À lui envoyer des valeurs",
+      "À renvoyer des valeurs",
+      "À la nommer",
+      "À la supprimer"
+     ],
+     "explication": "La bonne réponse est « À lui envoyer des valeurs ».",
+     "source": "https://www.w3schools.com/js/js_function_parameters.asp",
+     "preuve": "pass (send) values"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment sépare-t-on plusieurs paramètres ?",
+     "code": null,
+     "choix": [
+      "Par des virgules",
+      "Par des points-virgules",
+      "Par des espaces",
+      "Par des deux-points"
+     ],
+     "explication": "La bonne réponse est « Par des virgules ».",
+     "source": "https://www.w3schools.com/js/js_function_parameters.asp",
+     "preuve": "separated by commas"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel symbole écrit une fonction fléchée ?",
+     "code": null,
+     "choix": [
+      "=>",
+      "->",
+      "::",
+      "=>>"
+     ],
+     "explication": "La bonne réponse est « => ».",
+     "source": "https://www.w3schools.com/js/js_arrow_function.asp",
+     "preuve": "=>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Une fonction fléchée est toujours écrite comme…",
+     "code": null,
+     "choix": [
+      "Une expression de fonction",
+      "Une déclaration de fonction",
+      "Une classe",
+      "Un objet"
+     ],
+     "explication": "La bonne réponse est « Une expression de fonction ».",
+     "source": "https://www.w3schools.com/js/js_arrow_function.asp",
+     "preuve": "function expression"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que peut-on retirer d'une fonction fléchée à une seule instruction ?",
+     "code": null,
+     "choix": [
+      "Le mot function, les accolades et return",
+      "Les parenthèses des paramètres obligatoirement",
+      "Le nom de la variable",
+      "Le point-virgule uniquement"
+     ],
+     "explication": "La bonne réponse est « Le mot function, les accolades et return ».",
+     "source": "https://www.w3schools.com/js/js_arrow_function.asp",
+     "preuve": "return keyword"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de types de portée connaît JavaScript ?",
+     "code": null,
+     "choix": [
+      "Trois : globale, de fonction et de bloc",
+      "Deux",
+      "Quatre",
+      "Une seule"
+     ],
+     "explication": "La bonne réponse est « Trois : globale, de fonction et de bloc ».",
+     "source": "https://www.w3schools.com/js/js_scope.asp",
+     "preuve": "3 types of scope"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où une variable globale est-elle accessible ?",
+     "code": null,
+     "choix": [
+      "Partout dans le programme",
+      "Seulement dans une fonction",
+      "Seulement dans un bloc",
+      "Seulement après un return"
+     ],
+     "explication": "La bonne réponse est « Partout dans le programme ».",
+     "source": "https://www.w3schools.com/js/js_scope.asp",
+     "preuve": "anywhere in a JavaScript program"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Avant ES6, quelles portées JavaScript avait-il ?",
+     "code": null,
+     "choix": [
+      "Globale et de fonction",
+      "Globale et de bloc",
+      "De bloc seulement",
+      "Aucune"
+     ],
+     "explication": "La bonne réponse est « Globale et de fonction ».",
+     "source": "https://www.w3schools.com/js/js_let.asp",
+     "preuve": "Before ES6"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'un callback ?",
+     "code": null,
+     "choix": [
+      "Une fonction passée en argument et exécutée plus tard",
+      "Une fonction qui retourne une promesse",
+      "Une fonction qui s'appelle elle-même",
+      "Une variable globale"
+     ],
+     "explication": "La bonne réponse est « Une fonction passée en argument et exécutée plus tard ».",
+     "source": "https://www.w3schools.com/js/js_callback.asp",
+     "preuve": "function passed as an argument"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Pourquoi parle-t-on de « callback » ?",
+     "code": null,
+     "choix": [
+      "La fonction externe vous « rappellera » plus tard",
+      "La fonction revient en arrière dans le code",
+      "La fonction annule une action",
+      "La fonction appelle le serveur"
+     ],
+     "explication": "La bonne réponse est « La fonction externe vous « rappellera » plus tard ».",
+     "source": "https://www.w3schools.com/js/js_callback.asp",
+     "preuve": "call you back"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
@@ -1115,6 +1647,202 @@
      "explication": "La bonne réponse est « [2, 4, 6] ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
      "preuve": "map"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert un tableau ?",
+     "code": null,
+     "choix": [
+      "À stocker plusieurs valeurs sous un seul nom",
+      "À stocker une seule valeur",
+      "À afficher du texte",
+      "À créer des fonctions"
+     ],
+     "explication": "La bonne réponse est « À stocker plusieurs valeurs sous un seul nom ».",
+     "source": "https://www.w3schools.com/js/js_arrays.asp",
+     "preuve": "many values under a single name"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment accède-t-on à un élément d'un tableau ?",
+     "code": null,
+     "choix": [
+      "Par son numéro d'index",
+      "Par son nom de variable",
+      "Par sa longueur",
+      "Par son type"
+     ],
+     "explication": "La bonne réponse est « Par son numéro d'index ».",
+     "source": "https://www.w3schools.com/js/js_arrays.asp",
+     "preuve": "index number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est la façon la plus simple de créer un tableau ?",
+     "code": null,
+     "choix": [
+      "Un littéral de tableau avec des crochets",
+      "new Array() obligatoirement",
+      "array()",
+      "Array.create()"
+     ],
+     "explication": "La bonne réponse est « Un littéral de tableau avec des crochets ».",
+     "source": "https://www.w3schools.com/js/js_arrays.asp",
+     "preuve": "array literal"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode convertit un tableau en chaîne de valeurs séparées par des virgules ?",
+     "code": null,
+     "choix": [
+      "toString()",
+      "stringify()",
+      "text()",
+      "convert()"
+     ],
+     "explication": "La bonne réponse est « toString() ».",
+     "source": "https://www.w3schools.com/js/js_array_methods.asp",
+     "preuve": "toString"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode vérifie qu'une valeur est un tableau ?",
+     "code": null,
+     "choix": [
+      "Array.isArray()",
+      "isArray()",
+      "typeOf()",
+      "checkArray()"
+     ],
+     "explication": "La bonne réponse est « Array.isArray() ».",
+     "source": "https://www.w3schools.com/js/js_array_methods.asp",
+     "preuve": "isArray"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode fusionne des tableaux en créant un nouveau tableau ?",
+     "code": null,
+     "choix": [
+      "concat()",
+      "merge()",
+      "join()",
+      "append()"
+     ],
+     "explication": "La bonne réponse est « concat() ».",
+     "source": "https://www.w3schools.com/js/js_array_methods.asp",
+     "preuve": "concat"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode trie un tableau par ordre alphabétique ?",
+     "code": null,
+     "choix": [
+      "sort()",
+      "order()",
+      "alpha()",
+      "arrange()"
+     ],
+     "explication": "La bonne réponse est « sort() ».",
+     "source": "https://www.w3schools.com/js/js_array_sort.asp",
+     "preuve": "alphabetically"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment trier un tableau par ordre alphabétique décroissant ?",
+     "code": null,
+     "choix": [
+      "En combinant sort() et reverse()",
+      "Avec desc()",
+      "Avec sortReverse()",
+      "En écrivant sort(-1)"
+     ],
+     "explication": "La bonne réponse est « En combinant sort() et reverse() ».",
+     "source": "https://www.w3schools.com/js/js_array_sort.asp",
+     "preuve": "descending order"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien d'instructions simples parcourent les éléments d'un tableau selon le cours ?",
+     "code": null,
+     "choix": [
+      "Trois : for…of, for…in et forEach",
+      "Deux",
+      "Une seule",
+      "Quatre"
+     ],
+     "explication": "La bonne réponse est « Trois : for…of, for…in et forEach ».",
+     "source": "https://www.w3schools.com/js/js_array_iteration.asp",
+     "preuve": "3 simple statements"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que parcourt for…of sur un tableau ?",
+     "code": null,
+     "choix": [
+      "Les valeurs",
+      "Les index",
+      "Les clés d'un objet",
+      "Les fonctions"
+     ],
+     "explication": "La bonne réponse est « Les valeurs ».",
+     "source": "https://www.w3schools.com/js/js_array_iteration.asp",
+     "preuve": "loops over values"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que parcourt for…in sur un tableau ?",
+     "code": null,
+     "choix": [
+      "Les index",
+      "Les valeurs",
+      "Les fonctions",
+      "Les fichiers"
+     ],
+     "explication": "La bonne réponse est « Les index ».",
+     "source": "https://www.w3schools.com/js/js_array_iteration.asp",
+     "preuve": "loops over indexes"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans for (exp1; exp2; exp3), quand exp1 s'exécute-t-elle ?",
+     "code": null,
+     "choix": [
+      "Une seule fois, avant le bloc de code",
+      "À chaque tour, après le bloc",
+      "À chaque tour, avant la condition",
+      "Après la dernière itération"
+     ],
+     "explication": "La bonne réponse est « Une seule fois, avant le bloc de code ».",
+     "source": "https://www.w3schools.com/js/js_loop_for.asp",
+     "preuve": "one time"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il si on oublie d'incrémenter la variable d'une boucle while ?",
+     "code": null,
+     "choix": [
+      "La boucle ne se termine jamais",
+      "La boucle s'exécute une seule fois",
+      "La boucle est ignorée",
+      "La variable devient const"
+     ],
+     "explication": "La bonne réponse est « La boucle ne se termine jamais ».",
+     "source": "https://www.w3schools.com/js/js_loop_while.asp",
+     "preuve": "never end"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels objets for…of peut-il parcourir ?",
+     "code": null,
+     "choix": [
+      "Des objets itérables : tableaux, chaînes, Map…",
+      "Seulement des tableaux",
+      "Seulement des objets simples",
+      "Seulement des nombres"
+     ],
+     "explication": "La bonne réponse est « Des objets itérables : tableaux, chaînes, Map… ».",
+     "source": "https://www.w3schools.com/js/js_loop_forof.asp",
+     "preuve": "iterable"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections"
@@ -1394,6 +2122,202 @@
      "explication": "La bonne réponse est « JSON.stringify() ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify",
      "preuve": "stringify"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie DOM ?",
+     "code": null,
+     "choix": [
+      "Document Object Model",
+      "Data Object Mode",
+      "Dynamic Output Model",
+      "Document Order Map"
+     ],
+     "explication": "La bonne réponse est « Document Object Model ».",
+     "source": "https://www.w3schools.com/js/js_htmldom.asp",
+     "preuve": "Document Object Model"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment le DOM représente-t-il une page ?",
+     "code": null,
+     "choix": [
+      "Sous la forme d'un arbre de nœuds",
+      "Sous la forme d'un tableau plat",
+      "Sous la forme d'un fichier binaire",
+      "Sous la forme d'une base SQL"
+     ],
+     "explication": "La bonne réponse est « Sous la forme d'un arbre de nœuds ».",
+     "source": "https://www.w3schools.com/js/js_htmldom.asp",
+     "preuve": "tree of Nodes"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode trouve un élément par son id ?",
+     "code": null,
+     "choix": [
+      "document.getElementById()",
+      "document.findId()",
+      "document.id()",
+      "document.getId()"
+     ],
+     "explication": "La bonne réponse est « document.getElementById() ».",
+     "source": "https://www.w3schools.com/js/js_htmldom_elements.asp",
+     "preuve": "getElementById"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie getElementById lorsque l'élément existe ?",
+     "code": null,
+     "choix": [
+      "L'élément sous forme d'objet",
+      "Un texte",
+      "Un nombre",
+      "Un booléen"
+     ],
+     "explication": "La bonne réponse est « L'élément sous forme d'objet ».",
+     "source": "https://www.w3schools.com/js/js_htmldom_elements.asp",
+     "preuve": "return the element as an object"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels sont des exemples d'événements HTML ?",
+     "code": null,
+     "choix": [
+      "Un clic, une page chargée, un survol, une touche pressée",
+      "Seulement les clics",
+      "Seulement les chargements",
+      "Seulement le clavier"
+     ],
+     "explication": "La bonne réponse est « Un clic, une page chargée, un survol, une touche pressée ».",
+     "source": "https://www.w3schools.com/js/js_events.asp",
+     "preuve": "button is clicked"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait addEventListener() des gestionnaires déjà présents ?",
+     "code": null,
+     "choix": [
+      "Il les conserve sans les écraser",
+      "Il les remplace",
+      "Il les supprime",
+      "Il les duplique"
+     ],
+     "explication": "La bonne réponse est « Il les conserve sans les écraser ».",
+     "source": "https://www.w3schools.com/js/js_htmldom_eventlistener.asp",
+     "preuve": "without overwriting"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on ajouter plusieurs gestionnaires du même type à un élément ?",
+     "code": null,
+     "choix": [
+      "Oui",
+      "Non, un seul",
+      "Seulement pour click",
+      "Seulement pour window"
+     ],
+     "explication": "La bonne réponse est « Oui ».",
+     "source": "https://www.w3schools.com/js/js_htmldom_eventlistener.asp",
+     "preuve": "many event handlers"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on utiliser addEventListener sur l'objet window ?",
+     "code": null,
+     "choix": [
+      "Oui, sur n'importe quel objet DOM",
+      "Non, seulement sur des éléments HTML",
+      "Non, jamais",
+      "Seulement dans une iframe"
+     ],
+     "explication": "La bonne réponse est « Oui, sur n'importe quel objet DOM ».",
+     "source": "https://www.w3schools.com/js/js_htmldom_eventlistener.asp",
+     "preuve": "window object"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie JSON ?",
+     "code": null,
+     "choix": [
+      "JavaScript Object Notation",
+      "Java Standard Object Network",
+      "JavaScript Online Node",
+      "Joint Script Object Name"
+     ],
+     "explication": "La bonne réponse est « JavaScript Object Notation ».",
+     "source": "https://www.w3schools.com/js/js_json.asp",
+     "preuve": "JavaScript Object Notation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "JSON dépend-il d'un langage précis ?",
+     "code": null,
+     "choix": [
+      "Non, il est indépendant du langage",
+      "Oui, seulement de JavaScript",
+      "Oui, seulement de PHP",
+      "Oui, seulement de Python"
+     ],
+     "explication": "La bonne réponse est « Non, il est indépendant du langage ».",
+     "source": "https://www.w3schools.com/js/js_json.asp",
+     "preuve": "language independent"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert JSON ?",
+     "code": null,
+     "choix": [
+      "À envoyer, recevoir et stocker des données",
+      "À styliser des pages",
+      "À créer des animations",
+      "À compiler du code"
+     ],
+     "explication": "La bonne réponse est « À envoyer, recevoir et stocker des données ».",
+     "source": "https://www.w3schools.com/js/js_json.asp",
+     "preuve": "send , receive and store"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que remplace l'API Fetch ?",
+     "code": null,
+     "choix": [
+      "L'ancien objet XMLHttpRequest",
+      "Les balises <a>",
+      "Les cookies",
+      "Les feuilles de style"
+     ],
+     "explication": "La bonne réponse est « L'ancien objet XMLHttpRequest ».",
+     "source": "https://www.w3schools.com/js/js_api_fetch.asp",
+     "preuve": "XMLHttpRequest"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait fetch() ?",
+     "code": null,
+     "choix": [
+      "Effectue une requête réseau asynchrone",
+      "Trie un tableau",
+      "Crée un élément HTML",
+      "Valide un formulaire"
+     ],
+     "explication": "La bonne réponse est « Effectue une requête réseau asynchrone ».",
+     "source": "https://www.w3schools.com/js/js_api_fetch.asp",
+     "preuve": "asynchronous network requests"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode de la réponse de fetch() lit le contenu texte ?",
+     "code": null,
+     "choix": [
+      "text()",
+      "read()",
+      "string()",
+      "content()"
+     ],
+     "explication": "La bonne réponse est « text() ».",
+     "source": "https://www.w3schools.com/js/js_api_fetch.asp",
+     "preuve": "response.text()"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"

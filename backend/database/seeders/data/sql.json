@@ -278,6 +278,202 @@
      "explication": "La bonne réponse est « AS ».",
      "source": "https://www.postgresql.org/docs/current/sql-select.html",
      "preuve": "output_name"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert l'instruction SELECT ?",
+     "code": null,
+     "choix": [
+      "À sélectionner des données dans une base",
+      "À insérer des lignes",
+      "À supprimer une table",
+      "À créer un index"
+     ],
+     "explication": "La bonne réponse est « À sélectionner des données dans une base ».",
+     "source": "https://www.w3schools.com/sql/sql_select.asp",
+     "preuve": "select data from a database"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie SELECT DISTINCT Country FROM Customers ?",
+     "code": null,
+     "choix": [
+      "Les pays distincts, sans doublons",
+      "Tous les pays avec leurs doublons",
+      "Le nombre de pays",
+      "Les clients d'un seul pays"
+     ],
+     "explication": "La bonne réponse est « Les pays distincts, sans doublons ».",
+     "source": "https://www.w3schools.com/sql/sql_distinct.asp",
+     "preuve": "distinct"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert SELECT DISTINCT ?",
+     "code": null,
+     "choix": [
+      "À ne renvoyer que les valeurs uniques",
+      "À trier les résultats",
+      "À limiter le nombre de lignes",
+      "À joindre deux tables"
+     ],
+     "explication": "La bonne réponse est « À ne renvoyer que les valeurs uniques ».",
+     "source": "https://www.w3schools.com/sql/sql_distinct.asp",
+     "preuve": "unique"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de temps un alias de colonne existe-t-il ?",
+     "code": null,
+     "choix": [
+      "Seulement le temps de la requête",
+      "En permanence dans la base",
+      "Jusqu'à la déconnexion",
+      "Jusqu'au prochain COMMIT"
+     ],
+     "explication": "La bonne réponse est « Seulement le temps de la requête ».",
+     "source": "https://www.w3schools.com/sql/sql_alias.asp",
+     "preuve": "duration of that query"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé crée un alias ?",
+     "code": null,
+     "choix": [
+      "AS",
+      "ALIAS",
+      "IS",
+      "NAME"
+     ],
+     "explication": "La bonne réponse est « AS ».",
+     "source": "https://www.w3schools.com/sql/sql_alias.asp",
+     "preuve": "AS keyword"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on donner un alias à une table ?",
+     "code": null,
+     "choix": [
+      "Oui, avec FROM table AS alias",
+      "Non, seulement aux colonnes",
+      "Seulement avec JOIN",
+      "Seulement avec GROUP BY"
+     ],
+     "explication": "La bonne réponse est « Oui, avec FROM table AS alias ».",
+     "source": "https://www.w3schools.com/sql/sql_alias.asp",
+     "preuve": "Alias for table"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente une valeur NULL ?",
+     "code": null,
+     "choix": [
+      "Une donnée inconnue, absente ou non applicable",
+      "Le chiffre zéro",
+      "Une chaîne vide",
+      "La valeur false"
+     ],
+     "explication": "La bonne réponse est « Une donnée inconnue, absente ou non applicable ».",
+     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
+     "preuve": "unknown, missing"
+    },
+    {
+     "type": "qcm",
+     "enonce": "NULL est-il identique à 0 ou à une chaîne vide ?",
+     "code": null,
+     "choix": [
+      "Non, c'est différent",
+      "Oui, c'est identique à 0",
+      "Oui, c'est identique à une chaîne vide",
+      "Seulement pour les nombres"
+     ],
+     "explication": "La bonne réponse est « Non, c'est différent ».",
+     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
+     "preuve": "different from zero"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on tester NULL avec = ou <> ?",
+     "code": null,
+     "choix": [
+      "Non, il faut IS NULL ou IS NOT NULL",
+      "Oui, avec =",
+      "Oui, avec <>",
+      "Oui, avec =="
+     ],
+     "explication": "La bonne réponse est « Non, il faut IS NULL ou IS NOT NULL ».",
+     "source": "https://www.w3schools.com/sql/sql_null_values.asp",
+     "preuve": "comparison operators"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente % dans un LIKE ?",
+     "code": null,
+     "choix": [
+      "Zéro, un ou plusieurs caractères",
+      "Un seul caractère",
+      "Un chiffre",
+      "Le caractère % lui-même"
+     ],
+     "explication": "La bonne réponse est « Zéro, un ou plusieurs caractères ».",
+     "source": "https://www.w3schools.com/sql/sql_like.asp",
+     "preuve": "zero, one, or multiple"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente _ dans un LIKE ?",
+     "code": null,
+     "choix": [
+      "Un seul caractère",
+      "Zéro ou plusieurs caractères",
+      "Un espace",
+      "Un tiret"
+     ],
+     "explication": "La bonne réponse est « Un seul caractère ».",
+     "source": "https://www.w3schools.com/sql/sql_like.asp",
+     "preuve": "single character"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que sélectionne LIKE 'a%' ?",
+     "code": null,
+     "choix": [
+      "Les valeurs qui commencent par a",
+      "Les valeurs qui finissent par a",
+      "Les valeurs qui contiennent a",
+      "Les valeurs d'un seul caractère"
+     ],
+     "explication": "La bonne réponse est « Les valeurs qui commencent par a ».",
+     "source": "https://www.w3schools.com/sql/sql_like.asp",
+     "preuve": "starts with the letter"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente [] dans un LIKE sur certains SGBD ?",
+     "code": null,
+     "choix": [
+      "Un caractère parmi ceux entre crochets",
+      "Tous les caractères sauf ceux entre crochets",
+      "Aucun caractère",
+      "Une suite quelconque"
+     ],
+     "explication": "La bonne réponse est « Un caractère parmi ceux entre crochets ».",
+     "source": "https://www.w3schools.com/sql/sql_wildcards.asp",
+     "preuve": "within the brackets"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Avec quel opérateur utilise-t-on des caractères génériques ?",
+     "code": null,
+     "choix": [
+      "LIKE",
+      "IN",
+      "BETWEEN",
+      "IS"
+     ],
+     "explication": "La bonne réponse est « LIKE ».",
+     "source": "https://www.w3schools.com/sql/sql_wildcards.asp",
+     "preuve": "LIKE operator"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/sql-select.html"
@@ -557,6 +753,174 @@
      "explication": "La bonne réponse est « UNION ALL ».",
      "source": "https://www.postgresql.org/docs/current/queries-union.html",
      "preuve": "union all"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert la clause WHERE ?",
+     "code": null,
+     "choix": [
+      "À filtrer les enregistrements",
+      "À trier les enregistrements",
+      "À regrouper les lignes",
+      "À joindre les tables"
+     ],
+     "explication": "La bonne réponse est « À filtrer les enregistrements ».",
+     "source": "https://www.w3schools.com/sql/sql_where.asp",
+     "preuve": "filter records"
+    },
+    {
+     "type": "qcm",
+     "enonce": "WHERE ne sert-il qu'avec SELECT ?",
+     "code": null,
+     "choix": [
+      "Non, aussi avec UPDATE et DELETE",
+      "Oui, seulement avec SELECT",
+      "Oui, avec INSERT seulement",
+      "Non, seulement avec DROP"
+     ],
+     "explication": "La bonne réponse est « Non, aussi avec UPDATE et DELETE ».",
+     "source": "https://www.w3schools.com/sql/sql_where.asp",
+     "preuve": "UPDATE"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand l'opérateur AND affiche-t-il une ligne ?",
+     "code": null,
+     "choix": [
+      "Quand toutes les conditions sont vraies",
+      "Quand une seule condition est vraie",
+      "Quand aucune condition n'est vraie",
+      "Quand la première est fausse"
+     ],
+     "explication": "La bonne réponse est « Quand toutes les conditions sont vraies ».",
+     "source": "https://www.w3schools.com/sql/sql_and_or.asp",
+     "preuve": "all the conditions are TRUE"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est l'ordre de tri par défaut de ORDER BY ?",
+     "code": null,
+     "choix": [
+      "Croissant (ASC)",
+      "Décroissant (DESC)",
+      "Aléatoire",
+      "Alphabétique inversé"
+     ],
+     "explication": "La bonne réponse est « Croissant (ASC) ».",
+     "source": "https://www.w3schools.com/sql/sql_orderby.asp",
+     "preuve": "ascending order"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé trie en ordre décroissant ?",
+     "code": null,
+     "choix": [
+      "DESC",
+      "DOWN",
+      "REVERSE",
+      "LOW"
+     ],
+     "explication": "La bonne réponse est « DESC ».",
+     "source": "https://www.w3schools.com/sql/sql_orderby.asp",
+     "preuve": "DESC"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait SELECT TOP 3 * FROM Customers ?",
+     "code": null,
+     "choix": [
+      "Renvoie les 3 premières lignes",
+      "Renvoie la 3e ligne seulement",
+      "Supprime 3 lignes",
+      "Compte 3 clients"
+     ],
+     "explication": "La bonne réponse est « Renvoie les 3 premières lignes ».",
+     "source": "https://www.w3schools.com/sql/sql_top.asp",
+     "preuve": "first 3 records"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Tous les SGBD supportent-ils SELECT TOP ?",
+     "code": null,
+     "choix": [
+      "Non, MySQL utilise LIMIT et Oracle FETCH FIRST",
+      "Oui, tous",
+      "Seulement MySQL",
+      "Seulement Oracle"
+     ],
+     "explication": "La bonne réponse est « Non, MySQL utilise LIMIT et Oracle FETCH FIRST ».",
+     "source": "https://www.w3schools.com/sql/sql_top.asp",
+     "preuve": "Not all database systems"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause limite le nombre de lignes en MySQL ?",
+     "code": null,
+     "choix": [
+      "LIMIT",
+      "TOP",
+      "FETCH",
+      "ROWNUM"
+     ],
+     "explication": "La bonne réponse est « LIMIT ».",
+     "source": "https://www.w3schools.com/sql/sql_top.asp",
+     "preuve": "LIMIT clause"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert l'opérateur IN ?",
+     "code": null,
+     "choix": [
+      "À vérifier qu'une valeur appartient à une liste",
+      "À joindre deux tables",
+      "À trier des valeurs",
+      "À compter des lignes"
+     ],
+     "explication": "La bonne réponse est « À vérifier qu'une valeur appartient à une liste ».",
+     "source": "https://www.w3schools.com/sql/sql_in.asp",
+     "preuve": "matches"
+    },
+    {
+     "type": "qcm",
+     "enonce": "IN est un raccourci pour…",
+     "code": null,
+     "choix": [
+      "Plusieurs conditions OR",
+      "Plusieurs conditions AND",
+      "Une jointure",
+      "Un tri"
+     ],
+     "explication": "La bonne réponse est « Plusieurs conditions OR ».",
+     "source": "https://www.w3schools.com/sql/sql_in.asp",
+     "preuve": "shorthand for multiple OR"
+    },
+    {
+     "type": "qcm",
+     "enonce": "L'intervalle de BETWEEN inclut-il ses bornes ?",
+     "code": null,
+     "choix": [
+      "Oui, début et fin sont inclus",
+      "Non, elles sont exclues",
+      "Seulement la borne basse",
+      "Seulement la borne haute"
+     ],
+     "explication": "La bonne réponse est « Oui, début et fin sont inclus ».",
+     "source": "https://www.w3schools.com/sql/sql_between.asp",
+     "preuve": "inclusive"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles valeurs BETWEEN accepte-t-il ?",
+     "code": null,
+     "choix": [
+      "Des nombres, du texte ou des dates",
+      "Seulement des nombres",
+      "Seulement des dates",
+      "Seulement du texte"
+     ],
+     "explication": "La bonne réponse est « Des nombres, du texte ou des dates ».",
+     "source": "https://www.w3schools.com/sql/sql_between.asp",
+     "preuve": "numbers, text, or dates"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/queries-order.html"
@@ -836,6 +1200,174 @@
      "explication": "La bonne réponse est « CREATE INDEX ».",
      "source": "https://www.postgresql.org/docs/current/sql-createindex.html",
      "preuve": "create index"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de syntaxes INSERT INTO propose-t-on ?",
+     "code": null,
+     "choix": [
+      "Deux : avec ou sans noms de colonnes",
+      "Une seule",
+      "Trois",
+      "Quatre"
+     ],
+     "explication": "La bonne réponse est « Deux : avec ou sans noms de colonnes ».",
+     "source": "https://www.w3schools.com/sql/sql_insert.asp",
+     "preuve": "two ways"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand peut-on omettre les noms de colonnes d'un INSERT INTO ?",
+     "code": null,
+     "choix": [
+      "Quand on fournit une valeur pour toutes les colonnes, dans l'ordre",
+      "Toujours",
+      "Jamais",
+      "Seulement pour une clé primaire"
+     ],
+     "explication": "La bonne réponse est « Quand on fournit une valeur pour toutes les colonnes, dans l'ordre ».",
+     "source": "https://www.w3schools.com/sql/sql_insert.asp",
+     "preuve": "omit the column names"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il avec DELETE sans WHERE ?",
+     "code": null,
+     "choix": [
+      "Toutes les lignes de la table sont supprimées",
+      "Rien",
+      "Seule la dernière ligne est supprimée",
+      "Une erreur de syntaxe"
+     ],
+     "explication": "La bonne réponse est « Toutes les lignes de la table sont supprimées ».",
+     "source": "https://www.w3schools.com/sql/sql_delete.asp",
+     "preuve": "all records in the table will be deleted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert la clause WHERE d'un DELETE ?",
+     "code": null,
+     "choix": [
+      "À préciser quelles lignes supprimer",
+      "À trier les lignes",
+      "À nommer la table",
+      "À sauvegarder les lignes"
+     ],
+     "explication": "La bonne réponse est « À préciser quelles lignes supprimer ».",
+     "source": "https://www.w3schools.com/sql/sql_delete.asp",
+     "preuve": "which record(s) should be deleted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que précise le paramètre datatype dans un CREATE TABLE ?",
+     "code": null,
+     "choix": [
+      "Le type de données de la colonne",
+      "Le nom de la table",
+      "Le nombre de lignes",
+      "L'ordre de tri"
+     ],
+     "explication": "La bonne réponse est « Le type de données de la colonne ».",
+     "source": "https://www.w3schools.com/sql/sql_create_table.asp",
+     "preuve": "datatype"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi servent les contraintes SQL ?",
+     "code": null,
+     "choix": [
+      "À empêcher l'insertion de données invalides",
+      "À accélérer les requêtes",
+      "À créer des sauvegardes",
+      "À chiffrer les colonnes"
+     ],
+     "explication": "La bonne réponse est « À empêcher l'insertion de données invalides ».",
+     "source": "https://www.w3schools.com/sql/sql_constraints.asp",
+     "preuve": "invalid data"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand peut-on définir une contrainte ?",
+     "code": null,
+     "choix": [
+      "À la création de la table ou ensuite avec ALTER TABLE",
+      "Seulement à la création",
+      "Seulement avec UPDATE",
+      "Seulement avec SELECT"
+     ],
+     "explication": "La bonne réponse est « À la création de la table ou ensuite avec ALTER TABLE ».",
+     "source": "https://www.w3schools.com/sql/sql_constraints.asp",
+     "preuve": "ALTER TABLE"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Une clé primaire peut-elle contenir NULL ?",
+     "code": null,
+     "choix": [
+      "Non",
+      "Oui",
+      "Seulement une fois",
+      "Seulement pour du texte"
+     ],
+     "explication": "La bonne réponse est « Non ».",
+     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
+     "preuve": "cannot contain NULL"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de clés primaires une table peut-elle avoir ?",
+     "code": null,
+     "choix": [
+      "Une seule, éventuellement composée de plusieurs colonnes",
+      "Une par colonne",
+      "Deux au maximum",
+      "Autant que l'on veut"
+     ],
+     "explication": "La bonne réponse est « Une seule, éventuellement composée de plusieurs colonnes ».",
+     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
+     "preuve": "only ONE PRIMARY KEY"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Une clé primaire combine quelles contraintes ?",
+     "code": null,
+     "choix": [
+      "UNIQUE et NOT NULL",
+      "CHECK et DEFAULT",
+      "FOREIGN et UNIQUE",
+      "INDEX et NOT NULL"
+     ],
+     "explication": "La bonne réponse est « UNIQUE et NOT NULL ».",
+     "source": "https://www.w3schools.com/sql/sql_primarykey.asp",
+     "preuve": "UNIQUE constraint"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que référence une clé étrangère ?",
+     "code": null,
+     "choix": [
+      "La clé primaire d'une autre table",
+      "Une colonne de la même ligne",
+      "Un index temporaire",
+      "Une vue"
+     ],
+     "explication": "La bonne réponse est « La clé primaire d'une autre table ».",
+     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp",
+     "preuve": "refers to the PRIMARY KEY in another table"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment appelle-t-on la table qui contient la clé étrangère ?",
+     "code": null,
+     "choix": [
+      "La table enfant",
+      "La table parente",
+      "La table racine",
+      "La table vue"
+     ],
+     "explication": "La bonne réponse est « La table enfant ».",
+     "source": "https://www.w3schools.com/sql/sql_foreignkey.asp",
+     "preuve": "child table"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/sql-insert.html"
@@ -1115,6 +1647,160 @@
      "explication": "La bonne réponse est « WHERE ».",
      "source": "https://www.postgresql.org/docs/current/sql-select.html",
      "preuve": "where"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie la fonction COUNT() ?",
+     "code": null,
+     "choix": [
+      "Le nombre de lignes qui répondent à un critère",
+      "La somme d'une colonne",
+      "La moyenne d'une colonne",
+      "La valeur maximale"
+     ],
+     "explication": "La bonne réponse est « Le nombre de lignes qui répondent à un critère ».",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
+     "preuve": "number of rows"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie la fonction AVG() ?",
+     "code": null,
+     "choix": [
+      "La moyenne d'une colonne numérique",
+      "Le nombre de lignes",
+      "La plus grande valeur",
+      "La somme"
+     ],
+     "explication": "La bonne réponse est « La moyenne d'une colonne numérique ».",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
+     "preuve": "average value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie la fonction SUM() ?",
+     "code": null,
+     "choix": [
+      "La somme totale d'une colonne numérique",
+      "La moyenne",
+      "Le nombre de lignes",
+      "Le minimum"
+     ],
+     "explication": "La bonne réponse est « La somme totale d'une colonne numérique ».",
+     "source": "https://www.w3schools.com/sql/sql_count_avg_sum.asp",
+     "preuve": "total sum"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie la fonction MIN() ?",
+     "code": null,
+     "choix": [
+      "La plus petite valeur de la colonne",
+      "La première ligne",
+      "Le nombre de lignes",
+      "La somme"
+     ],
+     "explication": "La bonne réponse est « La plus petite valeur de la colonne ».",
+     "source": "https://www.w3schools.com/sql/sql_min_max.asp",
+     "preuve": "smallest value"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Avec quels types de données MIN() fonctionne-t-il ?",
+     "code": null,
+     "choix": [
+      "Numériques, chaînes et dates",
+      "Seulement numériques",
+      "Seulement dates",
+      "Seulement chaînes"
+     ],
+     "explication": "La bonne réponse est « Numériques, chaînes et dates ».",
+     "source": "https://www.w3schools.com/sql/sql_min_max.asp",
+     "preuve": "numeric, string, and date"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert GROUP BY ?",
+     "code": null,
+     "choix": [
+      "À regrouper les lignes ayant les mêmes valeurs",
+      "À trier les lignes",
+      "À filtrer les lignes avant lecture",
+      "À joindre deux tables"
+     ],
+     "explication": "La bonne réponse est « À regrouper les lignes ayant les mêmes valeurs ».",
+     "source": "https://www.w3schools.com/sql/sql_groupby.asp",
+     "preuve": "same values into summary rows"
+    },
+    {
+     "type": "qcm",
+     "enonce": "GROUP BY s'utilise presque toujours avec…",
+     "code": null,
+     "choix": [
+      "Des fonctions d'agrégation",
+      "Des jointures",
+      "Des contraintes",
+      "Des index"
+     ],
+     "explication": "La bonne réponse est « Des fonctions d'agrégation ».",
+     "source": "https://www.w3schools.com/sql/sql_groupby.asp",
+     "preuve": "aggregate functions"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quand HAVING filtre-t-il les données ?",
+     "code": null,
+     "choix": [
+      "Après le regroupement",
+      "Avant le regroupement",
+      "Pendant la jointure",
+      "Après le tri"
+     ],
+     "explication": "La bonne réponse est « Après le regroupement ».",
+     "source": "https://www.w3schools.com/sql/sql_having.asp",
+     "preuve": "after the aggregation"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que filtre WHERE par rapport à HAVING ?",
+     "code": null,
+     "choix": [
+      "Les lignes individuelles, avant le regroupement",
+      "Les groupes après agrégation",
+      "Les colonnes",
+      "Les tables"
+     ],
+     "explication": "La bonne réponse est « Les lignes individuelles, avant le regroupement ».",
+     "source": "https://www.w3schools.com/sql/sql_having.asp",
+     "preuve": "before grouping"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert EXISTS ?",
+     "code": null,
+     "choix": [
+      "À vérifier si une sous-requête renvoie des lignes",
+      "À compter les lignes",
+      "À trier un résultat",
+      "À créer une table"
+     ],
+     "explication": "La bonne réponse est « À vérifier si une sous-requête renvoie des lignes ».",
+     "source": "https://www.w3schools.com/sql/sql_exists.asp",
+     "preuve": "subquery returns any rows"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie EXISTS si la sous-requête renvoie au moins une ligne ?",
+     "code": null,
+     "choix": [
+      "TRUE",
+      "FALSE",
+      "NULL",
+      "Le nombre de lignes"
+     ],
+     "explication": "La bonne réponse est « TRUE ».",
+     "source": "https://www.w3schools.com/sql/sql_exists.asp",
+     "preuve": "at least one row"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/functions-aggregate.html"
@@ -1394,6 +2080,174 @@
      "explication": "La bonne réponse est « Une jointure croisée filtrée par la clause WHERE ».",
      "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
      "preuve": "cross"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert JOIN ?",
+     "code": null,
+     "choix": [
+      "À combiner des lignes de plusieurs tables selon une colonne liée",
+      "À copier une table",
+      "À trier une table",
+      "À supprimer des doublons"
+     ],
+     "explication": "La bonne réponse est « À combiner des lignes de plusieurs tables selon une colonne liée ».",
+     "source": "https://www.w3schools.com/sql/sql_join.asp",
+     "preuve": "combine rows from two or more tables"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie un INNER JOIN ?",
+     "code": null,
+     "choix": [
+      "Seulement les lignes qui correspondent dans les deux tables",
+      "Toutes les lignes de gauche",
+      "Toutes les lignes de droite",
+      "Toutes les lignes des deux tables"
+     ],
+     "explication": "La bonne réponse est « Seulement les lignes qui correspondent dans les deux tables ».",
+     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
+     "preuve": "matching values in both tables"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on écrire JOIN au lieu de INNER JOIN ?",
+     "code": null,
+     "choix": [
+      "Oui, INNER est le type par défaut",
+      "Non, jamais",
+      "Seulement avec LEFT",
+      "Seulement avec ON"
+     ],
+     "explication": "La bonne réponse est « Oui, INNER est le type par défaut ».",
+     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
+     "preuve": "default join type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert le mot-clé ON dans une jointure ?",
+     "code": null,
+     "choix": [
+      "À préciser la condition de correspondance",
+      "À trier le résultat",
+      "À nommer la table",
+      "À limiter les lignes"
+     ],
+     "explication": "La bonne réponse est « À préciser la condition de correspondance ».",
+     "source": "https://www.w3schools.com/sql/sql_join_inner.asp",
+     "preuve": "matching condition"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie un LEFT JOIN ?",
+     "code": null,
+     "choix": [
+      "Toutes les lignes de gauche et celles de droite qui correspondent",
+      "Seulement les lignes communes",
+      "Toutes les lignes de droite",
+      "Aucune ligne"
+     ],
+     "explication": "La bonne réponse est « Toutes les lignes de gauche et celles de droite qui correspondent ».",
+     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
+     "preuve": "all rows from the left table"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que contiennent les colonnes de droite quand LEFT JOIN ne trouve pas de correspondance ?",
+     "code": null,
+     "choix": [
+      "NULL",
+      "0",
+      "Une chaîne vide",
+      "La dernière valeur connue"
+     ],
+     "explication": "La bonne réponse est « NULL ».",
+     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
+     "preuve": "will be NULL"
+    },
+    {
+     "type": "qcm",
+     "enonce": "OUTER est-il obligatoire dans LEFT OUTER JOIN ?",
+     "code": null,
+     "choix": [
+      "Non, LEFT JOIN et LEFT OUTER JOIN sont équivalents",
+      "Oui, toujours",
+      "Seulement en MySQL",
+      "Seulement avec ON"
+     ],
+     "explication": "La bonne réponse est « Non, LEFT JOIN et LEFT OUTER JOIN sont équivalents ».",
+     "source": "https://www.w3schools.com/sql/sql_join_left.asp",
+     "preuve": "OUTER keyword is optional"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie un RIGHT JOIN ?",
+     "code": null,
+     "choix": [
+      "Toutes les lignes de droite et celles de gauche qui correspondent",
+      "Toutes les lignes de gauche",
+      "Seulement les lignes communes",
+      "Aucune ligne"
+     ],
+     "explication": "La bonne réponse est « Toutes les lignes de droite et celles de gauche qui correspondent ».",
+     "source": "https://www.w3schools.com/sql/sql_join_right.asp",
+     "preuve": "all rows from the right table"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie un FULL JOIN ?",
+     "code": null,
+     "choix": [
+      "Toutes les lignes dès qu'il y a correspondance dans l'une ou l'autre table",
+      "Seulement les lignes communes",
+      "Seulement la table de gauche",
+      "Seulement la table de droite"
+     ],
+     "explication": "La bonne réponse est « Toutes les lignes dès qu'il y a correspondance dans l'une ou l'autre table ».",
+     "source": "https://www.w3schools.com/sql/sql_join_full.asp",
+     "preuve": "match in either the left or right"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'une auto-jointure (self join) ?",
+     "code": null,
+     "choix": [
+      "Une jointure d'une table avec elle-même",
+      "Une jointure sans condition",
+      "Une jointure de trois tables",
+      "Une jointure impossible"
+     ],
+     "explication": "La bonne réponse est « Une jointure d'une table avec elle-même ».",
+     "source": "https://www.w3schools.com/sql/sql_join_self.asp",
+     "preuve": "joined with itself"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait UNION des doublons ?",
+     "code": null,
+     "choix": [
+      "Il les supprime automatiquement",
+      "Il les garde",
+      "Il les compte",
+      "Il les trie"
+     ],
+     "explication": "La bonne réponse est « Il les supprime automatiquement ».",
+     "source": "https://www.w3schools.com/sql/sql_union.asp",
+     "preuve": "removes duplicate rows"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que faut-il pour que UNION fonctionne ?",
+     "code": null,
+     "choix": [
+      "Le même nombre de colonnes, de types similaires et dans le même ordre",
+      "Le même nom de table",
+      "Le même nombre de lignes",
+      "Un index commun"
+     ],
+     "explication": "La bonne réponse est « Le même nombre de colonnes, de types similaires et dans le même ordre ».",
+     "source": "https://www.w3schools.com/sql/sql_union.asp",
+     "preuve": "same number of columns"
     }
    ],
    "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html"

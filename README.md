@@ -13,31 +13,33 @@ Codly est le premier jeu d'une gamme de jeux éducatifs tech (Scalup, Hackr, Rus
 | Identité visuelle (logo Level Rings, charte, icônes) | Faite, dans `branding/` |
 | Maquettes | Dans Calque : https://calque.hoddglobal.com/c/8G8zEEuF_r |
 | Backend Laravel (API, moteur de jeu, tests) | Fait, 13 tests qui passent |
-| Parcours HTML, CSS, JavaScript, PHP, SQL, Python | Faits : 5 niveaux de 20 questions et un défi final chacun, soit 600 questions, chacune liée à une page de documentation officielle |
+| Parcours HTML, CSS, JavaScript, PHP, SQL, Python | Faits : 5 niveaux de 30 à 36 questions et un défi final chacun, soit environ 980 questions, tirées de W3Schools et des documentations officielles |
 | Application Flutter | Code écrit dans `app/`, non compilé ni testé (SDK Flutter absent de l'environnement de développement) |
 | Fenêtres « Comment ça marche » et « Du nouveau » | Faites dans l'application (non compilées) |
 | Cache hors ligne | À faire |
 
 ## Contenu et sources
 
-Chaque parcours a 5 niveaux de 20 questions environ (QCM et code à trous). Une partie tire 5 questions au hasard dans la banque du niveau, le défi final en tire 10 dans tout le parcours.
+La banque compte environ 980 questions : 6 langages, 5 niveaux chacun, 30 à 36 questions par niveau (QCM et code à trous). Une partie tire 5 questions au hasard dans la banque du niveau, le défi final en tire 10 dans tout le parcours : deux parties successives ne posent pas les mêmes questions.
 
-Chaque question porte l'adresse d'une page de documentation officielle (champ `source`), affichée au joueur après sa réponse :
+Les questions sont formulées à partir de cours en ligne. Pour chaque notion, les pages correspondantes ont été lues puis les questions ont été rédigées avec des mots à nous, sans copier les quiz existants :
 
-| Langage | Source |
+| Langage | Sources utilisées |
 |---|---|
-| HTML, CSS, JavaScript | MDN Web Docs (developer.mozilla.org) |
-| PHP | Manuel PHP (php.net/manual) |
-| SQL | Documentation PostgreSQL (postgresql.org/docs) |
-| Python | Documentation Python 3 (docs.python.org/3) |
+| HTML, CSS, JavaScript | W3Schools et MDN Web Docs |
+| PHP | W3Schools et manuel PHP (php.net) |
+| SQL | W3Schools et documentation PostgreSQL |
+| Python | W3Schools et documentation Python 3 |
 
-Les questions sont rédigées à partir de ces documentations, pas copiées. Un script vérifie automatiquement que les pages citées existent et contiennent le mot-clé lié à la bonne réponse :
+Chaque question garde en interne l'adresse de la page dont elle est tirée (champ `source` en base de données). **Les sources ne sont jamais renvoyées par l'API ni affichées au joueur.**
+
+Un script vérifie automatiquement que les pages citées existent et contiennent le mot-clé lié à la bonne réponse :
 
 ```sh
 python3 backend/database/content/verifier_sources.py [langage ...]
 ```
 
-Ce contrôle prouve que la page existe et parle du sujet, pas que la question est parfaite : une relecture humaine reste nécessaire. Les 120 premières questions (4 par niveau, écrites en premier) ne sont rattachées qu'à une page de référence du niveau, sans mot-clé de preuve.
+Ce contrôle prouve que la page existe et parle du sujet, pas que la question est parfaite : une relecture humaine reste nécessaire. Les 120 premières questions (4 par niveau) ne sont rattachées qu'à une page de référence du niveau, sans mot-clé de preuve.
 
 Pour ajouter des questions, modifie `backend/database/seeders/data/<langage>.json` (la bonne réponse est toujours le premier choix, le serveur mélange l'ordre) puis `php artisan migrate:fresh --seed`.
 
@@ -105,7 +107,7 @@ Voir `app/README.md`.
 
 ## Pistes suivantes
 
-- Contenu : relecture humaine des questions, passer à 30 questions par niveau, ajouter des niveaux.
+- Contenu : relecture humaine des questions, ajouter des niveaux et des questions.
 - Questions à réordonner (drag and drop) pour Rushd.
 - Cache hors ligne dans l'application, notifications de classement via les files Laravel.
 - Recherche d'antériorité de la marque Codly avant tout usage commercial.

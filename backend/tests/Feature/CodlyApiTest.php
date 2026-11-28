@@ -126,7 +126,7 @@ class CodlyApiTest extends TestCase
         Carbon::setTestNow(now()->addSeconds(19));
         $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $q['id'], 'choix_id' => $bonne, 'temps_ms' => 100])->assertOk();
         $this->assertTrue($rep['correcte']);
-        $this->assertStringStartsWith('https://', $rep['source']);
+        $this->assertArrayNotHasKey('source', $rep); // les sources restent internes
         $this->assertLessThan(120, $rep['points']); // quasi aucun bonus de vitesse
 
         // hors temps : 30 s ecoulees, la bonne reponse ne compte pas

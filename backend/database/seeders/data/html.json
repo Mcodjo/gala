@@ -278,6 +278,174 @@
      "explication": "La bonne réponse est « <section> ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section",
      "preuve": "section"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de fois la déclaration <!DOCTYPE> doit-elle apparaître dans une page ?",
+     "code": null,
+     "choix": [
+      "Une seule fois, tout en haut",
+      "Une fois par section",
+      "Une fois dans <head> et une fois dans <body>",
+      "Autant de fois que de balises"
+     ],
+     "explication": "La bonne réponse est « Une seule fois, tout en haut ».",
+     "source": "https://www.w3schools.com/html/html_basic.asp",
+     "preuve": "only appear once"
+    },
+    {
+     "type": "qcm",
+     "enonce": "La déclaration <!DOCTYPE html> est-elle sensible à la casse ?",
+     "code": null,
+     "choix": [
+      "Non",
+      "Oui",
+      "Seulement en majuscules",
+      "Seulement en minuscules"
+     ],
+     "explication": "La bonne réponse est « Non ».",
+     "source": "https://www.w3schools.com/html/html_basic.asp",
+     "preuve": "not case sensitive"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où se trouve la partie visible d'un document HTML ?",
+     "code": null,
+     "choix": [
+      "Entre <body> et </body>",
+      "Entre <head> et </head>",
+      "Entre <html> et <head>",
+      "Entre <title> et </title>"
+     ],
+     "explication": "La bonne réponse est « Entre <body> et </body> ».",
+     "source": "https://www.w3schools.com/html/html_basic.asp",
+     "preuve": "visible part"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément est la racine d'un document HTML ?",
+     "code": null,
+     "choix": [
+      "<html>",
+      "<body>",
+      "<head>",
+      "<main>"
+     ],
+     "explication": "La bonne réponse est « <html> ».",
+     "source": "https://www.w3schools.com/html/html_elements.asp",
+     "preuve": "root element"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où écrit-on les attributs d'un élément ?",
+     "code": null,
+     "choix": [
+      "Dans la balise ouvrante",
+      "Dans la balise fermante",
+      "Dans le contenu de l'élément",
+      "Dans le <head>"
+     ],
+     "explication": "La bonne réponse est « Dans la balise ouvrante ».",
+     "source": "https://www.w3schools.com/html/html_attributes.asp",
+     "preuve": "start tag"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Sous quelle forme s'écrivent généralement les attributs ?",
+     "code": null,
+     "choix": [
+      "nom=\"valeur\"",
+      "nom:valeur;",
+      "[nom=valeur]",
+      "{nom: valeur}"
+     ],
+     "explication": "La bonne réponse est « nom=\"valeur\" ».",
+     "source": "https://www.w3schools.com/html/html_attributes.asp",
+     "preuve": "name/value pairs"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément du <head> est obligatoire dans un document HTML ?",
+     "code": null,
+     "choix": [
+      "<title>",
+      "<meta>",
+      "<link>",
+      "<script>"
+     ],
+     "explication": "La bonne réponse est « <title> ».",
+     "source": "https://www.w3schools.com/html/html_head.asp",
+     "preuve": "required"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Les métadonnées placées dans le <head> sont-elles affichées dans la page ?",
+     "code": null,
+     "choix": [
+      "Non, ce sont des données sur le document",
+      "Oui, en haut de la page",
+      "Oui, en pied de page",
+      "Seulement les titres"
+     ],
+     "explication": "La bonne réponse est « Non, ce sont des données sur le document ».",
+     "source": "https://www.w3schools.com/html/html_head.asp",
+     "preuve": "not displayed"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise du <head> définit l'adresse de base des URL relatives ?",
+     "code": null,
+     "choix": [
+      "<base>",
+      "<root>",
+      "<path>",
+      "<origin>"
+     ],
+     "explication": "La bonne réponse est « <base> ».",
+     "source": "https://www.w3schools.com/html/html_head.asp",
+     "preuve": "<base>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise accompagne <details> pour afficher un titre cliquable ?",
+     "code": null,
+     "choix": [
+      "<summary>",
+      "<legend>",
+      "<caption>",
+      "<title>"
+     ],
+     "explication": "La bonne réponse est « <summary> ».",
+     "source": "https://www.w3schools.com/html/html_layout.asp",
+     "preuve": "summary"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Lequel de ces éléments est non sémantique ?",
+     "code": null,
+     "choix": [
+      "<div>",
+      "<article>",
+      "<table>",
+      "<img>"
+     ],
+     "explication": "La bonne réponse est « <div> ».",
+     "source": "https://www.w3schools.com/html/html5_semantic_elements.asp",
+     "preuve": "non-semantic"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert le contenu de <title> pour les moteurs de recherche ?",
+     "code": null,
+     "choix": [
+      "À ordonner les pages dans les résultats",
+      "À définir le style de la page",
+      "À charger les scripts",
+      "À créer des liens"
+     ],
+     "explication": "La bonne réponse est « À ordonner les pages dans les résultats ».",
+     "source": "https://www.w3schools.com/html/html_head.asp",
+     "preuve": "search engine"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head"
@@ -557,6 +725,202 @@
      "explication": "La bonne réponse est « &lt; ».",
      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Character_reference",
      "preuve": "&lt;"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que le navigateur ajoute-t-il automatiquement avant et après un titre ou un paragraphe ?",
+     "code": null,
+     "choix": [
+      "Une marge",
+      "Une bordure",
+      "Un fond coloré",
+      "Un soulignement"
+     ],
+     "explication": "La bonne réponse est « Une marge ».",
+     "source": "https://www.w3schools.com/html/html_headings.asp",
+     "preuve": "margin"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Peut-on utiliser un titre <h3> uniquement pour agrandir un texte ?",
+     "code": null,
+     "choix": [
+      "Non, les titres servent à structurer le contenu",
+      "Oui, c'est recommandé",
+      "Oui, mais seulement avec du CSS",
+      "Oui, dans les listes"
+     ],
+     "explication": "La bonne réponse est « Non, les titres servent à structurer le contenu ».",
+     "source": "https://www.w3schools.com/html/html_headings.asp",
+     "preuve": "headings for headings only"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut applique un style CSS directement à un élément ?",
+     "code": null,
+     "choix": [
+      "style",
+      "css",
+      "class",
+      "design"
+     ],
+     "explication": "La bonne réponse est « style ».",
+     "source": "https://www.w3schools.com/html/html_styles.asp",
+     "preuve": "style attribute"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété CSS définit la police d'un élément ?",
+     "code": null,
+     "choix": [
+      "font-family",
+      "font-type",
+      "text-font",
+      "family"
+     ],
+     "explication": "La bonne réponse est « font-family ».",
+     "source": "https://www.w3schools.com/html/html_styles.asp",
+     "preuve": "font-family"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété CSS règle la taille du texte ?",
+     "code": null,
+     "choix": [
+      "font-size",
+      "text-size",
+      "size",
+      "font-scale"
+     ],
+     "explication": "La bonne réponse est « font-size ».",
+     "source": "https://www.w3schools.com/html/html_styles.asp",
+     "preuve": "font-size"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise provoque un retour à la ligne sans créer de paragraphe ?",
+     "code": null,
+     "choix": [
+      "<br>",
+      "<lb>",
+      "<nl>",
+      "<newline>"
+     ],
+     "explication": "La bonne réponse est « <br> ».",
+     "source": "https://www.w3schools.com/html/html_paragraphs.asp",
+     "preuve": "line break"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise définit une rupture thématique, souvent affichée comme une ligne horizontale ?",
+     "code": null,
+     "choix": [
+      "<hr>",
+      "<br>",
+      "<line>",
+      "<break>"
+     ],
+     "explication": "La bonne réponse est « <hr> ».",
+     "source": "https://www.w3schools.com/html/html_paragraphs.asp",
+     "preuve": "thematic break"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise représente un texte inséré ?",
+     "code": null,
+     "choix": [
+      "<ins>",
+      "<add>",
+      "<new>",
+      "<plus>"
+     ],
+     "explication": "La bonne réponse est « <ins> ».",
+     "source": "https://www.w3schools.com/html/html_formatting.asp",
+     "preuve": "<ins>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise affiche un texte en indice, comme le 2 de H2O ?",
+     "code": null,
+     "choix": [
+      "<sub>",
+      "<low>",
+      "<inf>",
+      "<under>"
+     ],
+     "explication": "La bonne réponse est « <sub> ».",
+     "source": "https://www.w3schools.com/html/html_formatting.asp",
+     "preuve": "subscript"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise définit un texte plus petit ?",
+     "code": null,
+     "choix": [
+      "<small>",
+      "<tiny>",
+      "<mini>",
+      "<less>"
+     ],
+     "explication": "La bonne réponse est « <small> ».",
+     "source": "https://www.w3schools.com/html/html_formatting.asp",
+     "preuve": "smaller text"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle différence entre <b> et <strong> ?",
+     "code": null,
+     "choix": [
+      "<strong> indique une forte importance, <b> seulement du gras",
+      "Aucune",
+      "<b> est plus important que <strong>",
+      "<strong> est obsolète"
+     ],
+     "explication": "La bonne réponse est « <strong> indique une forte importance, <b> seulement du gras ».",
+     "source": "https://www.w3schools.com/html/html_formatting.asp",
+     "preuve": "strong importance"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise convient aux coordonnées de contact d'une page ?",
+     "code": null,
+     "choix": [
+      "<address>",
+      "<contact>",
+      "<where>",
+      "<place>"
+     ],
+     "explication": "La bonne réponse est « <address> ».",
+     "source": "https://www.w3schools.com/html/html_quotation_elements.asp",
+     "preuve": "<address>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise désigne le titre d'une œuvre citée ?",
+     "code": null,
+     "choix": [
+      "<cite>",
+      "<title>",
+      "<work>",
+      "<ref>"
+     ],
+     "explication": "La bonne réponse est « <cite> ».",
+     "source": "https://www.w3schools.com/html/html_quotation_elements.asp",
+     "preuve": "cite"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans un commentaire HTML, où se place le point d'exclamation ?",
+     "code": null,
+     "choix": [
+      "Seulement au début : <!-- … -->",
+      "À la fin seulement : <-- … !-->",
+      "Au début et à la fin",
+      "Nulle part"
+     ],
+     "explication": "La bonne réponse est « Seulement au début : <!-- … --> ».",
+     "source": "https://www.w3schools.com/html/html_comments.asp",
+     "preuve": "exclamation point"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
@@ -836,6 +1200,202 @@
      "explication": "La bonne réponse est « SVG ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/SVG",
      "preuve": "vector"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment un lien non visité apparaît-il par défaut ?",
+     "code": null,
+     "choix": [
+      "Bleu et souligné",
+      "Violet et souligné",
+      "Rouge et souligné",
+      "Vert sans soulignement"
+     ],
+     "explication": "La bonne réponse est « Bleu et souligné ».",
+     "source": "https://www.w3schools.com/html/html_links.asp",
+     "preuve": "unvisited link"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment un lien déjà visité apparaît-il par défaut ?",
+     "code": null,
+     "choix": [
+      "Violet et souligné",
+      "Bleu et souligné",
+      "Rouge et souligné",
+      "Gris sans soulignement"
+     ],
+     "explication": "La bonne réponse est « Violet et souligné ».",
+     "source": "https://www.w3schools.com/html/html_links.asp",
+     "preuve": "visited link"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un lien peut-il entourer une image ?",
+     "code": null,
+     "choix": [
+      "Oui, un lien n'est pas forcément du texte",
+      "Non, seulement du texte",
+      "Oui, mais seulement un SVG",
+      "Non, sauf avec JavaScript"
+     ],
+     "explication": "La bonne réponse est « Oui, un lien n'est pas forcément du texte ».",
+     "source": "https://www.w3schools.com/html/html_links.asp",
+     "preuve": "does not have to be text"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels attributs de <img> sont obligatoires ?",
+     "code": null,
+     "choix": [
+      "src et alt",
+      "src et width",
+      "alt et height",
+      "width et height"
+     ],
+     "explication": "La bonne réponse est « src et alt ».",
+     "source": "https://www.w3schools.com/html/html_images.asp",
+     "preuve": "two required attributes"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Les images sont-elles « insérées » dans le fichier HTML ?",
+     "code": null,
+     "choix": [
+      "Non, elles sont liées à la page",
+      "Oui, elles sont intégrées au fichier",
+      "Oui, encodées obligatoirement en base64",
+      "Seulement les PNG"
+     ],
+     "explication": "La bonne réponse est « Non, elles sont liées à la page ».",
+     "source": "https://www.w3schools.com/html/html_images.asp",
+     "preuve": "linked to web pages"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que se passe-t-il si le navigateur ne trouve pas l'image ?",
+     "code": null,
+     "choix": [
+      "Il affiche l'icône d'image cassée et le texte alt",
+      "La page ne s'affiche pas",
+      "Il affiche une image par défaut",
+      "Il génère une erreur serveur"
+     ],
+     "explication": "La bonne réponse est « Il affiche l'icône d'image cassée et le texte alt ».",
+     "source": "https://www.w3schools.com/html/html_images.asp",
+     "preuve": "broken link icon"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est la taille par défaut d'une <iframe> ?",
+     "code": null,
+     "choix": [
+      "300 px de large sur 150 px de haut",
+      "200 px sur 200 px",
+      "100 % de la page",
+      "400 px sur 300 px"
+     ],
+     "explication": "La bonne réponse est « 300 px de large sur 150 px de haut ».",
+     "source": "https://www.w3schools.com/html/html_iframe.asp",
+     "preuve": "150px"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'une iframe aide les lecteurs d'écran ?",
+     "code": null,
+     "choix": [
+      "title",
+      "alt",
+      "label",
+      "caption"
+     ],
+     "explication": "La bonne réponse est « title ».",
+     "source": "https://www.w3schools.com/html/html_iframe.asp",
+     "preuve": "screen readers"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que cherche src=\"../image.jpg\" ?",
+     "code": null,
+     "choix": [
+      "L'image dans le dossier parent",
+      "L'image à la racine du site",
+      "L'image dans le même dossier",
+      "L'image sur Internet"
+     ],
+     "explication": "La bonne réponse est « L'image dans le dossier parent ».",
+     "source": "https://www.w3schools.com/html/html_filepaths.asp",
+     "preuve": "one level up"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que cherche src=\"/images/photo.jpg\" ?",
+     "code": null,
+     "choix": [
+      "Le dossier images à la racine du site",
+      "Le dossier images du dossier courant",
+      "Le dossier parent",
+      "Un autre site web"
+     ],
+     "explication": "La bonne réponse est « Le dossier images à la racine du site ».",
+     "source": "https://www.w3schools.com/html/html_filepaths.asp",
+     "preuve": "root of the current web"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que montre le texte placé entre <video> et </video> ?",
+     "code": null,
+     "choix": [
+      "Un message pour les navigateurs qui ne gèrent pas la balise",
+      "Les sous-titres",
+      "Le titre de la vidéo",
+      "La durée"
+     ],
+     "explication": "La bonne réponse est « Un message pour les navigateurs qui ne gèrent pas la balise ».",
+     "source": "https://www.w3schools.com/html/html5_video.asp",
+     "preuve": "do not support"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut lance automatiquement la lecture d'un média ?",
+     "code": null,
+     "choix": [
+      "autoplay",
+      "start",
+      "auto",
+      "run"
+     ],
+     "explication": "La bonne réponse est « autoplay ».",
+     "source": "https://www.w3schools.com/html/html5_audio.asp",
+     "preuve": "autoplay"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise propose plusieurs formats pour un média ?",
+     "code": null,
+     "choix": [
+      "<source>",
+      "<format>",
+      "<file>",
+      "<alt>"
+     ],
+     "explication": "La bonne réponse est « <source> ».",
+     "source": "https://www.w3schools.com/html/html5_video.asp",
+     "preuve": "<source>"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Pourquoi indiquer la largeur et la hauteur d'une vidéo ?",
+     "code": null,
+     "choix": [
+      "Pour éviter que la page clignote pendant le chargement",
+      "Pour compresser la vidéo",
+      "Pour activer le son",
+      "Pour choisir le format"
+     ],
+     "explication": "La bonne réponse est « Pour éviter que la page clignote pendant le chargement ».",
+     "source": "https://www.w3schools.com/html/html5_video.asp",
+     "preuve": "flicker"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a"
@@ -1115,6 +1675,188 @@
      "explication": "La bonne réponse est « td ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td",
      "preuve": "data"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels sont les trois principaux types de listes HTML ?",
+     "code": null,
+     "choix": [
+      "Non ordonnées, ordonnées et de description",
+      "Simples, doubles et triples",
+      "Numérotées, alphabétiques et romaines",
+      "Verticales, horizontales et imbriquées"
+     ],
+     "explication": "La bonne réponse est « Non ordonnées, ordonnées et de description ».",
+     "source": "https://www.w3schools.com/html/html_lists.asp",
+     "preuve": "three main types"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est le marqueur par défaut d'une liste <ul> ?",
+     "code": null,
+     "choix": [
+      "Un disque plein",
+      "Un carré",
+      "Un chiffre",
+      "Aucun"
+     ],
+     "explication": "La bonne réponse est « Un disque plein ».",
+     "source": "https://www.w3schools.com/html/html_lists_unordered.asp",
+     "preuve": "disc"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété CSS change le marqueur d'une liste ?",
+     "code": null,
+     "choix": [
+      "list-style-type",
+      "marker-type",
+      "bullet-style",
+      "list-marker"
+     ],
+     "explication": "La bonne réponse est « list-style-type ».",
+     "source": "https://www.w3schools.com/html/html_lists_unordered.asp",
+     "preuve": "list-style-type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de list-style-type supprime les marqueurs ?",
+     "code": null,
+     "choix": [
+      "none",
+      "empty",
+      "hidden",
+      "off"
+     ],
+     "explication": "La bonne réponse est « none ».",
+     "source": "https://www.w3schools.com/html/html_lists_unordered.asp",
+     "preuve": "will not be marked"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'<ol> numérote avec des lettres majuscules ?",
+     "code": null,
+     "choix": [
+      "type=\"A\"",
+      "type=\"a\"",
+      "style=\"letters\"",
+      "order=\"A\""
+     ],
+     "explication": "La bonne réponse est « type=\"A\" ».",
+     "source": "https://www.w3schools.com/html/html_lists_ordered.asp",
+     "preuve": "uppercase letters"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel attribut d'<ol> numérote avec des chiffres romains minuscules ?",
+     "code": null,
+     "choix": [
+      "type=\"i\"",
+      "type=\"I\"",
+      "type=\"r\"",
+      "type=\"roman\""
+     ],
+     "explication": "La bonne réponse est « type=\"i\" ».",
+     "source": "https://www.w3schools.com/html/html_lists_ordered.asp",
+     "preuve": "lowercase roman"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment s'affiche le texte d'un <th> par défaut ?",
+     "code": null,
+     "choix": [
+      "En gras et centré",
+      "Souligné",
+      "En italique",
+      "Aligné à droite"
+     ],
+     "explication": "La bonne réponse est « En gras et centré ».",
+     "source": "https://www.w3schools.com/html/html_table_headers.asp",
+     "preuve": "bold and centered"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété CSS fusionne les doubles bordures d'un tableau ?",
+     "code": null,
+     "choix": [
+      "border-collapse: collapse",
+      "border-merge: true",
+      "table-border: single",
+      "border-join: on"
+     ],
+     "explication": "La bonne réponse est « border-collapse: collapse ».",
+     "source": "https://www.w3schools.com/html/html_table_borders.asp",
+     "preuve": "border-collapse"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété CSS arrondit les bordures d'un tableau ?",
+     "code": null,
+     "choix": [
+      "border-radius",
+      "table-round",
+      "corner-curve",
+      "border-round"
+     ],
+     "explication": "La bonne réponse est « border-radius ».",
+     "source": "https://www.w3schools.com/html/html_table_borders.asp",
+     "preuve": "border-radius"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment transformer une première colonne en cellules d'en-tête ?",
+     "code": null,
+     "choix": [
+      "Mettre un <th> en première cellule de chaque ligne",
+      "Ajouter header=\"true\" au <table>",
+      "Mettre un <thead> dans chaque ligne",
+      "Utiliser <col header>"
+     ],
+     "explication": "La bonne réponse est « Mettre un <th> en première cellule de chaque ligne ».",
+     "source": "https://www.w3schools.com/html/html_table_headers.asp",
+     "preuve": "Vertical Table Headers"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente la valeur de colspan ?",
+     "code": null,
+     "choix": [
+      "Le nombre de colonnes à fusionner",
+      "Le numéro de la colonne",
+      "La largeur en pixels",
+      "Le nombre de lignes"
+     ],
+     "explication": "La bonne réponse est « Le nombre de colonnes à fusionner ».",
+     "source": "https://www.w3schools.com/html/html_table_colspan_rowspan.asp",
+     "preuve": "number of columns"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que représente la valeur de rowspan ?",
+     "code": null,
+     "choix": [
+      "Le nombre de lignes à fusionner",
+      "Le numéro de la ligne",
+      "La hauteur en pixels",
+      "Le nombre de colonnes"
+     ],
+     "explication": "La bonne réponse est « Le nombre de lignes à fusionner ».",
+     "source": "https://www.w3schools.com/html/html_table_colspan_rowspan.asp",
+     "preuve": "number of rows"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément est le conteneur d'un tableau ?",
+     "code": null,
+     "choix": [
+      "<table>",
+      "<tbl>",
+      "<grid>",
+      "<data>"
+     ],
+     "explication": "La bonne réponse est « <table> ».",
+     "source": "https://www.w3schools.com/html/html_tables.asp",
+     "preuve": "table container"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table"
@@ -1394,6 +2136,202 @@
      "explication": "La bonne réponse est « disabled ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input",
      "preuve": "disabled"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert un formulaire HTML ?",
+     "code": null,
+     "choix": [
+      "À collecter les données saisies par l'utilisateur",
+      "À afficher une image",
+      "À styliser la page",
+      "À créer un lien"
+     ],
+     "explication": "La bonne réponse est « À collecter les données saisies par l'utilisateur ».",
+     "source": "https://www.w3schools.com/html/html_forms.asp",
+     "preuve": "collect user input"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est la valeur par défaut de l'attribut type d'un <input> ?",
+     "code": null,
+     "choix": [
+      "text",
+      "password",
+      "submit",
+      "button"
+     ],
+     "explication": "La bonne réponse est « text ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "default value of the type"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> crée un bouton d'envoi du formulaire ?",
+     "code": null,
+     "choix": [
+      "submit",
+      "send",
+      "go",
+      "post"
+     ],
+     "explication": "La bonne réponse est « submit ».",
+     "source": "https://www.w3schools.com/html/html_forms.asp",
+     "preuve": "submit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> affiche un sélecteur de couleur ?",
+     "code": null,
+     "choix": [
+      "color",
+      "paint",
+      "palette",
+      "hex"
+     ],
+     "explication": "La bonne réponse est « color ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "color"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> affiche un curseur à faire glisser ?",
+     "code": null,
+     "choix": [
+      "range",
+      "slider",
+      "scale",
+      "level"
+     ],
+     "explication": "La bonne réponse est « range ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "range"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> convient à une saisie numérique ?",
+     "code": null,
+     "choix": [
+      "number",
+      "digit",
+      "integer",
+      "numeric"
+     ],
+     "explication": "La bonne réponse est « number ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "number"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> convient à une adresse web ?",
+     "code": null,
+     "choix": [
+      "url",
+      "link",
+      "web",
+      "href"
+     ],
+     "explication": "La bonne réponse est « url ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "url"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> convient à un numéro de téléphone ?",
+     "code": null,
+     "choix": [
+      "tel",
+      "phone",
+      "mobile",
+      "call"
+     ],
+     "explication": "La bonne réponse est « tel ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "tel"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> permet de choisir un mois ?",
+     "code": null,
+     "choix": [
+      "month",
+      "calendar-month",
+      "mm",
+      "period"
+     ],
+     "explication": "La bonne réponse est « month ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "month"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel type d'<input> envoie une valeur que l'utilisateur ne voit pas ?",
+     "code": null,
+     "choix": [
+      "hidden",
+      "secret",
+      "invisible",
+      "private"
+     ],
+     "explication": "La bonne réponse est « hidden ».",
+     "source": "https://www.w3schools.com/html/html_form_input_types.asp",
+     "preuve": "hidden"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi sert l'attribut for d'un <label> ?",
+     "code": null,
+     "choix": [
+      "À le relier à l'id d'un champ",
+      "À définir sa couleur",
+      "À définir sa taille",
+      "À choisir la méthode d'envoi"
+     ],
+     "explication": "La bonne réponse est « À le relier à l'id d'un champ ».",
+     "source": "https://www.w3schools.com/html/html_form_elements.asp",
+     "preuve": "for="
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément propose des suggestions pendant la saisie ?",
+     "code": null,
+     "choix": [
+      "<datalist>",
+      "<suggest>",
+      "<autocomplete>",
+      "<hints>"
+     ],
+     "explication": "La bonne réponse est « <datalist> ».",
+     "source": "https://www.w3schools.com/html/html_form_elements.asp",
+     "preuve": "datalist"
+    },
+    {
+     "type": "qcm",
+     "enonce": "La valeur d'un champ readonly est-elle envoyée avec le formulaire ?",
+     "code": null,
+     "choix": [
+      "Oui",
+      "Non, jamais",
+      "Seulement s'il est obligatoire",
+      "Seulement en GET"
+     ],
+     "explication": "La bonne réponse est « Oui ».",
+     "source": "https://www.w3schools.com/html/html_form_attributes.asp",
+     "preuve": "will be sent"
+    },
+    {
+     "type": "qcm",
+     "enonce": "La valeur d'un champ disabled est-elle envoyée avec le formulaire ?",
+     "code": null,
+     "choix": [
+      "Non",
+      "Oui",
+      "Seulement en POST",
+      "Seulement s'il est vide"
+     ],
+     "explication": "La bonne réponse est « Non ».",
+     "source": "https://www.w3schools.com/html/html_form_attributes.asp",
+     "preuve": "will not be sent"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"

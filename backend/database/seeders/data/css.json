@@ -278,6 +278,202 @@
      "explication": "La bonne réponse est « h1 + p ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Next-sibling_combinator",
      "preuve": "next"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de catégories de sélecteurs CSS distingue-t-on ?",
+     "code": null,
+     "choix": [
+      "Cinq",
+      "Trois",
+      "Sept",
+      "Dix"
+     ],
+     "explication": "La bonne réponse est « Cinq ».",
+     "source": "https://www.w3schools.com/css/css_selectors.asp",
+     "preuve": "five categories"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que sélectionne un sélecteur de balise comme p ?",
+     "code": null,
+     "choix": [
+      "Tous les éléments <p> de la page",
+      "Seulement le premier <p>",
+      "Les éléments de classe p",
+      "L'élément d'id p"
+     ],
+     "explication": "La bonne réponse est « Tous les éléments <p> de la page ».",
+     "source": "https://www.w3schools.com/css/css_selectors.asp",
+     "preuve": "element selector"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de combinateurs CSS principaux existe-t-il ?",
+     "code": null,
+     "choix": [
+      "Quatre",
+      "Deux",
+      "Six",
+      "Huit"
+     ],
+     "explication": "La bonne réponse est « Quatre ».",
+     "source": "https://www.w3schools.com/css/css_combinators.asp",
+     "preuve": "four different combinators"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel combinateur CSS s'écrit avec un simple espace ?",
+     "code": null,
+     "choix": [
+      "Le combinateur de descendance",
+      "Le combinateur d'enfant direct",
+      "Le combinateur de frère suivant",
+      "Le combinateur de frères suivants"
+     ],
+     "explication": "La bonne réponse est « Le combinateur de descendance ».",
+     "source": "https://www.w3schools.com/css/css_combinators.asp",
+     "preuve": "Descendant combinator (space)"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel symbole désigne le combinateur de tous les frères suivants ?",
+     "code": null,
+     "choix": [
+      "~",
+      "+",
+      ">",
+      "*"
+     ],
+     "explication": "La bonne réponse est « ~ ».",
+     "source": "https://www.w3schools.com/css/css_combinators.asp",
+     "preuve": "Subsequent-sibling"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment note-t-on une pseudo-classe ?",
+     "code": null,
+     "choix": [
+      "Avec un seul deux-points (:)",
+      "Avec deux deux-points (::)",
+      "Avec un dièse (#)",
+      "Avec un point (.)"
+     ],
+     "explication": "La bonne réponse est « Avec un seul deux-points (:) ».",
+     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
+     "preuve": "single colon"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment note-t-on un pseudo-élément ?",
+     "code": null,
+     "choix": [
+      "Avec deux deux-points (::)",
+      "Avec un seul deux-points",
+      "Avec un arobase",
+      "Avec un tiret"
+     ],
+     "explication": "La bonne réponse est « Avec deux deux-points (::) ».",
+     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp",
+     "preuve": "double colon"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel pseudo-élément met en forme la première lettre d'un texte ?",
+     "code": null,
+     "choix": [
+      "::first-letter",
+      "::first-char",
+      "::initial",
+      "::letter"
+     ],
+     "explication": "La bonne réponse est « ::first-letter ».",
+     "source": "https://www.w3schools.com/css/css_pseudo_elements.asp",
+     "preuve": "first-letter"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle pseudo-classe cible un lien non visité ?",
+     "code": null,
+     "choix": [
+      ":link",
+      ":unvisited",
+      ":new",
+      ":href"
+     ],
+     "explication": "La bonne réponse est « :link ».",
+     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
+     "preuve": "unvisited links"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle pseudo-classe s'applique pendant l'activation d'un élément, par exemple au clic ?",
+     "code": null,
+     "choix": [
+      ":active",
+      ":click",
+      ":pressed",
+      ":down"
+     ],
+     "explication": "La bonne réponse est « :active ».",
+     "source": "https://www.w3schools.com/css/css_pseudo_classes.asp",
+     "preuve": ":active"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que sélectionne [href^=\"https\"] ?",
+     "code": null,
+     "choix": [
+      "Les éléments dont href commence par https",
+      "Les éléments dont href se termine par https",
+      "Les éléments dont href contient https",
+      "Les éléments sans href"
+     ],
+     "explication": "La bonne réponse est « Les éléments dont href commence par https ».",
+     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
+     "preuve": "starts with"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que sélectionne [href$=\".pdf\"] ?",
+     "code": null,
+     "choix": [
+      "Les éléments dont href se termine par .pdf",
+      "Les éléments dont href commence par .pdf",
+      "Les éléments qui contiennent .pdf n'importe où",
+      "Les éléments pdf"
+     ],
+     "explication": "La bonne réponse est « Les éléments dont href se termine par .pdf ».",
+     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
+     "preuve": "ends with"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Entre quels symboles s'écrit un sélecteur d'attribut ?",
+     "code": null,
+     "choix": [
+      "Des crochets []",
+      "Des parenthèses ()",
+      "Des accolades {}",
+      "Des chevrons <>"
+     ],
+     "explication": "La bonne réponse est « Des crochets [] ».",
+     "source": "https://www.w3schools.com/css/css_attribute_selectors.asp",
+     "preuve": "square brackets"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que détermine la spécificité CSS ?",
+     "code": null,
+     "choix": [
+      "Quelle déclaration est finalement appliquée à un élément",
+      "L'ordre de chargement des images",
+      "La vitesse d'affichage",
+      "La taille du fichier CSS"
+     ],
+     "explication": "La bonne réponse est « Quelle déclaration est finalement appliquée à un élément ».",
+     "source": "https://www.w3schools.com/css/css_specificity.asp",
+     "preuve": "algorithm"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors"
@@ -557,6 +753,202 @@
      "explication": "La bonne réponse est « @font-face ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face",
      "preuve": "font-face"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de noms de couleurs standard CSS et HTML supporte-t-on ?",
+     "code": null,
+     "choix": [
+      "140",
+      "16",
+      "256",
+      "1000"
+     ],
+     "explication": "La bonne réponse est « 140 ».",
+     "source": "https://www.w3schools.com/css/css_colors.asp",
+     "preuve": "140 standard color names"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels formats permettent de définir une couleur en CSS ?",
+     "code": null,
+     "choix": [
+      "Nom, HEX, RGB, HSL, RGBA et HSLA",
+      "Seulement HEX",
+      "Seulement les noms",
+      "Seulement RGB et CMYK"
+     ],
+     "explication": "La bonne réponse est « Nom, HEX, RGB, HSL, RGBA et HSLA ».",
+     "source": "https://www.w3schools.com/css/css_colors.asp",
+     "preuve": "HSLA"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où définit-on la couleur de texte par défaut de toute la page ?",
+     "code": null,
+     "choix": [
+      "Dans le sélecteur body",
+      "Dans le sélecteur head",
+      "Dans le sélecteur title",
+      "Dans le sélecteur html::root"
+     ],
+     "explication": "La bonne réponse est « Dans le sélecteur body ».",
+     "source": "https://www.w3schools.com/css/css_text.asp",
+     "preuve": "body selector"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on un nom de police de plusieurs mots dans font-family ?",
+     "code": null,
+     "choix": [
+      "Entre guillemets",
+      "En majuscules",
+      "Avec des tirets",
+      "Sans espace"
+     ],
+     "explication": "La bonne réponse est « Entre guillemets ».",
+     "source": "https://www.w3schools.com/css/css_font.asp",
+     "preuve": "quotation marks"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Par quel type de famille doit se terminer une liste font-family ?",
+     "code": null,
+     "choix": [
+      "Une famille générique comme serif ou sans-serif",
+      "Une police Windows",
+      "Une police payante",
+      "Une famille d'emojis"
+     ],
+     "explication": "La bonne réponse est « Une famille générique comme serif ou sans-serif ».",
+     "source": "https://www.w3schools.com/css/css_font.asp",
+     "preuve": "generic family"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment sépare-t-on les noms de polices dans font-family ?",
+     "code": null,
+     "choix": [
+      "Par des virgules",
+      "Par des points-virgules",
+      "Par des espaces",
+      "Par des barres verticales"
+     ],
+     "explication": "La bonne réponse est « Par des virgules ».",
+     "source": "https://www.w3schools.com/css/css_font.asp",
+     "preuve": "comma"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété contrôle la répétition de l'image de fond ?",
+     "code": null,
+     "choix": [
+      "background-repeat",
+      "background-loop",
+      "image-repeat",
+      "background-tile"
+     ],
+     "explication": "La bonne réponse est « background-repeat ».",
+     "source": "https://www.w3schools.com/css/css_background.asp",
+     "preuve": "background-repeat"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété fixe la position de l'image de fond ?",
+     "code": null,
+     "choix": [
+      "background-position",
+      "background-align",
+      "background-place",
+      "image-position"
+     ],
+     "explication": "La bonne réponse est « background-position ».",
+     "source": "https://www.w3schools.com/css/css_background.asp",
+     "preuve": "background-position"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété raccourcie regroupe toutes les propriétés de fond ?",
+     "code": null,
+     "choix": [
+      "background",
+      "bg",
+      "back",
+      "background-all"
+     ],
+     "explication": "La bonne réponse est « background ».",
+     "source": "https://www.w3schools.com/css/css_background.asp",
+     "preuve": "shorthand"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles unités conviennent le mieux à un design responsive ?",
+     "code": null,
+     "choix": [
+      "Les unités relatives",
+      "Les unités absolues",
+      "Seulement les points",
+      "Seulement les centimètres"
+     ],
+     "explication": "La bonne réponse est « Les unités relatives ».",
+     "source": "https://www.w3schools.com/css/css_units.asp",
+     "preuve": "Relative length units"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est l'unité absolue la plus utilisée ?",
+     "code": null,
+     "choix": [
+      "px",
+      "cm",
+      "mm",
+      "in"
+     ],
+     "explication": "La bonne réponse est « px ».",
+     "source": "https://www.w3schools.com/css/css_units.asp",
+     "preuve": "most used absolute unit"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de types de dégradés CSS définit-on ?",
+     "code": null,
+     "choix": [
+      "Trois : linéaire, radial et conique",
+      "Deux : linéaire et radial",
+      "Un seul : linéaire",
+      "Quatre"
+     ],
+     "explication": "La bonne réponse est « Trois : linéaire, radial et conique ».",
+     "source": "https://www.w3schools.com/css/css3_gradients.asp",
+     "preuve": "three types of gradients"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Dans quelle propriété utilise-t-on une fonction de dégradé ?",
+     "code": null,
+     "choix": [
+      "background-image",
+      "color",
+      "border-style",
+      "font-family"
+     ],
+     "explication": "La bonne réponse est « background-image ».",
+     "source": "https://www.w3schools.com/css/css3_gradients.asp",
+     "preuve": "background-image property"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Combien de couleurs faut-il au minimum pour un dégradé linéaire ?",
+     "code": null,
+     "choix": [
+      "Deux",
+      "Une",
+      "Trois",
+      "Quatre"
+     ],
+     "explication": "La bonne réponse est « Deux ».",
+     "source": "https://www.w3schools.com/css/css3_gradients.asp",
+     "preuve": "at least two color stops"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/color"
@@ -836,6 +1228,188 @@
      "explication": "La bonne réponse est « object-fit: cover ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit",
      "preuve": "cover"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles sont les quatre parties du modèle de boîte, de l'intérieur vers l'extérieur ?",
+     "code": null,
+     "choix": [
+      "Contenu, padding, bordure, marge",
+      "Marge, bordure, padding, contenu",
+      "Contenu, bordure, marge, padding",
+      "Padding, contenu, marge, bordure"
+     ],
+     "explication": "La bonne réponse est « Contenu, padding, bordure, marge ».",
+     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
+     "preuve": "four parts"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Le padding est-il transparent ?",
+     "code": null,
+     "choix": [
+      "Oui",
+      "Non, il prend la couleur de la bordure",
+      "Non, il est noir",
+      "Seulement avec opacity"
+     ],
+     "explication": "La bonne réponse est « Oui ».",
+     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
+     "preuve": "padding is transparent"
+    },
+    {
+     "type": "qcm",
+     "enonce": "La marge est-elle transparente ?",
+     "code": null,
+     "choix": [
+      "Oui",
+      "Non, elle prend la couleur du texte",
+      "Non, elle est blanche",
+      "Seulement avec margin: auto"
+     ],
+     "explication": "La bonne réponse est « Oui ».",
+     "source": "https://www.w3schools.com/css/css_boxmodel.asp",
+     "preuve": "transparent"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété définit uniquement la marge du haut ?",
+     "code": null,
+     "choix": [
+      "margin-top",
+      "top-margin",
+      "margin-up",
+      "space-top"
+     ],
+     "explication": "La bonne réponse est « margin-top ».",
+     "source": "https://www.w3schools.com/css/css_margin.asp",
+     "preuve": "margin-top"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que décrit la marge ?",
+     "code": null,
+     "choix": [
+      "La distance entre la bordure de l'élément et les éléments voisins",
+      "L'espace entre le contenu et la bordure",
+      "L'épaisseur de la bordure",
+      "La taille du texte"
+     ],
+     "explication": "La bonne réponse est « La distance entre la bordure de l'élément et les éléments voisins ».",
+     "source": "https://www.w3schools.com/css/css_margin.asp",
+     "preuve": "distance between an element's border"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que décrit le padding ?",
+     "code": null,
+     "choix": [
+      "L'espace autour du contenu, à l'intérieur des bordures",
+      "L'espace à l'extérieur de la bordure",
+      "La couleur de fond",
+      "L'alignement du texte"
+     ],
+     "explication": "La bonne réponse est « L'espace autour du contenu, à l'intérieur des bordures ».",
+     "source": "https://www.w3schools.com/css/css_padding.asp",
+     "preuve": "inside of any defined borders"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de border-style dessine des tirets ?",
+     "code": null,
+     "choix": [
+      "dashed",
+      "dotted-long",
+      "line",
+      "broken"
+     ],
+     "explication": "La bonne réponse est « dashed ».",
+     "source": "https://www.w3schools.com/css/css_border.asp",
+     "preuve": "dashed"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de border-style dessine des points ?",
+     "code": null,
+     "choix": [
+      "dotted",
+      "dots",
+      "point",
+      "round"
+     ],
+     "explication": "La bonne réponse est « dotted ».",
+     "source": "https://www.w3schools.com/css/css_border.asp",
+     "preuve": "dotted"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de border-style dessine une double ligne ?",
+     "code": null,
+     "choix": [
+      "double",
+      "twin",
+      "pair",
+      "two"
+     ],
+     "explication": "La bonne réponse est « double ».",
+     "source": "https://www.w3schools.com/css/css_border.asp",
+     "preuve": "double"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment se comporte un élément de type bloc ?",
+     "code": null,
+     "choix": [
+      "Il commence sur une nouvelle ligne et prend toute la largeur",
+      "Il reste sur la même ligne que le texte",
+      "Il est invisible",
+      "Il a toujours une largeur fixe"
+     ],
+     "explication": "La bonne réponse est « Il commence sur une nouvelle ligne et prend toute la largeur ».",
+     "source": "https://www.w3schools.com/css/css_display_visibility.asp",
+     "preuve": "ALWAYS starts on a new line"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle est la valeur par défaut de overflow ?",
+     "code": null,
+     "choix": [
+      "visible",
+      "hidden",
+      "scroll",
+      "auto"
+     ],
+     "explication": "La bonne réponse est « visible ».",
+     "source": "https://www.w3schools.com/css/css_overflow.asp",
+     "preuve": "Default"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur de overflow n'ajoute des barres de défilement que si nécessaire ?",
+     "code": null,
+     "choix": [
+      "auto",
+      "scroll",
+      "hidden",
+      "visible"
+     ],
+     "explication": "La bonne réponse est « auto ».",
+     "source": "https://www.w3schools.com/css/css_overflow.asp",
+     "preuve": "only when necessary"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait overflow: hidden ?",
+     "code": null,
+     "choix": [
+      "Coupe le contenu qui dépasse",
+      "Affiche des barres de défilement",
+      "Affiche le contenu hors de la boîte",
+      "Réduit la taille du texte"
+     ],
+     "explication": "La bonne réponse est « Coupe le contenu qui dépasse ».",
+     "source": "https://www.w3schools.com/css/css_overflow.asp",
+     "preuve": "clipped"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model"
@@ -1115,6 +1689,146 @@
      "explication": "La bonne réponse est « justify-items ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items",
      "preuve": "justify-items"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie Flexbox ?",
+     "code": null,
+     "choix": [
+      "Flexible Box Layout",
+      "Flex Block Layer",
+      "Fast Box Layout",
+      "Float Box"
+     ],
+     "explication": "La bonne réponse est « Flexible Box Layout ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
+     "preuve": "Flexible Box Layout"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Flexbox est conçu pour quel type de mise en page ?",
+     "code": null,
+     "choix": [
+      "Unidimensionnelle : des lignes OU des colonnes",
+      "Bidimensionnelle : des lignes ET des colonnes",
+      "Tridimensionnelle",
+      "Uniquement les tableaux"
+     ],
+     "explication": "La bonne réponse est « Unidimensionnelle : des lignes OU des colonnes ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
+     "preuve": "one-dimensional"
+    },
+    {
+     "type": "qcm",
+     "enonce": "La grille CSS est conçue pour quel type de mise en page ?",
+     "code": null,
+     "choix": [
+      "Bidimensionnelle : des lignes ET des colonnes",
+      "Unidimensionnelle",
+      "Uniquement horizontale",
+      "Uniquement verticale"
+     ],
+     "explication": "La bonne réponse est « Bidimensionnelle : des lignes ET des colonnes ».",
+     "source": "https://www.w3schools.com/css/css_grid.asp",
+     "preuve": "two-dimensional"
+    },
+    {
+     "type": "qcm",
+     "enonce": "De quoi se compose toujours une mise en page Flexbox ?",
+     "code": null,
+     "choix": [
+      "D'un conteneur flex et d'éléments flex",
+      "D'un parent et d'un tableau",
+      "D'une ligne et d'une colonne fixes",
+      "D'un float et d'une position"
+     ],
+     "explication": "La bonne réponse est « D'un conteneur flex et d'éléments flex ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
+     "preuve": "Flex Container"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelles valeurs de display créent un conteneur flex ?",
+     "code": null,
+     "choix": [
+      "flex ou inline-flex",
+      "grid ou table",
+      "block ou inline",
+      "flexible ou fluid"
+     ],
+     "explication": "La bonne réponse est « flex ou inline-flex ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox.asp",
+     "preuve": "inline-flex"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quels systèmes de mise en page évitent d'utiliser float et position ?",
+     "code": null,
+     "choix": [
+      "Flexbox et Grid",
+      "Seulement les tableaux HTML",
+      "Seulement les iframes",
+      "Seulement JavaScript"
+     ],
+     "explication": "La bonne réponse est « Flexbox et Grid ».",
+     "source": "https://www.w3schools.com/css/css_grid.asp",
+     "preuve": "without using"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété définit les colonnes d'une grille ?",
+     "code": null,
+     "choix": [
+      "grid-template-columns",
+      "grid-columns",
+      "columns-grid",
+      "template-cols"
+     ],
+     "explication": "La bonne réponse est « grid-template-columns ».",
+     "source": "https://www.w3schools.com/css/css_grid.asp",
+     "preuve": "grid-template-columns"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété nomme la zone occupée par un élément de grille ?",
+     "code": null,
+     "choix": [
+      "grid-area",
+      "grid-name",
+      "grid-zone",
+      "area-name"
+     ],
+     "explication": "La bonne réponse est « grid-area ».",
+     "source": "https://www.w3schools.com/css/css_grid.asp",
+     "preuve": "grid-area"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété définit le sens des éléments dans un conteneur flex ?",
+     "code": null,
+     "choix": [
+      "flex-direction",
+      "flex-way",
+      "direction-flex",
+      "item-flow"
+     ],
+     "explication": "La bonne réponse est « flex-direction ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp",
+     "preuve": "flex-direction"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait flex-direction: column-reverse ?",
+     "code": null,
+     "choix": [
+      "Place les éléments verticalement dans l'ordre inverse",
+      "Place les éléments horizontalement",
+      "Supprime les éléments",
+      "Centre les éléments"
+     ],
+     "explication": "La bonne réponse est « Place les éléments verticalement dans l'ordre inverse ».",
+     "source": "https://www.w3schools.com/css/css3_flexbox_container.asp",
+     "preuve": "column-reverse"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout"
@@ -1394,6 +2108,230 @@
      "explication": "La bonne réponse est « :root ».",
      "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/:root",
      "preuve": "root"
+    },
+    {
+     "type": "qcm",
+     "enonce": "À quoi servent les media queries ?",
+     "code": null,
+     "choix": [
+      "À appliquer des styles selon les caractéristiques de l'appareil",
+      "À charger les images plus vite",
+      "À créer des animations",
+      "À valider un formulaire"
+     ],
+     "explication": "La bonne réponse est « À appliquer des styles selon les caractéristiques de l'appareil ».",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
+     "preuve": "characteristics of a"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle règle CSS déclenche une media query ?",
+     "code": null,
+     "choix": [
+      "@media",
+      "@query",
+      "@device",
+      "@screen-size"
+     ],
+     "explication": "La bonne réponse est « @media ».",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
+     "preuve": "@media rule"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait @media (min-width: 600px) ?",
+     "code": null,
+     "choix": [
+      "Applique les styles à partir de 600 px de largeur",
+      "Applique les styles sous 600 px",
+      "Applique les styles à 600 px exactement",
+      "Désactive les styles à 600 px"
+     ],
+     "explication": "La bonne réponse est « Applique les styles à partir de 600 px de largeur ».",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
+     "preuve": "min-width"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Qu'est-ce qu'un point de rupture (breakpoint) ?",
+     "code": null,
+     "choix": [
+      "Une largeur à laquelle la mise en page change",
+      "Une erreur CSS",
+      "Une pause dans une animation",
+      "Un sélecteur d'id"
+     ],
+     "explication": "La bonne réponse est « Une largeur à laquelle la mise en page change ».",
+     "source": "https://www.w3schools.com/css/css_rwd_mediaqueries.asp",
+     "preuve": "breakpoint"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait position: relative ?",
+     "code": null,
+     "choix": [
+      "Positionne l'élément par rapport à sa position normale",
+      "Le positionne par rapport à la fenêtre",
+      "Le positionne par rapport à l'ancêtre positionné",
+      "Le colle au défilement"
+     ],
+     "explication": "La bonne réponse est « Positionne l'élément par rapport à sa position normale ».",
+     "source": "https://www.w3schools.com/css/css_positioning.asp",
+     "preuve": "normal position"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Par rapport à quoi se positionne un élément absolute ?",
+     "code": null,
+     "choix": [
+      "À l'ancêtre positionné le plus proche",
+      "À la fenêtre",
+      "À sa position normale",
+      "Toujours au body"
+     ],
+     "explication": "La bonne réponse est « À l'ancêtre positionné le plus proche ».",
+     "source": "https://www.w3schools.com/css/css_positioning.asp",
+     "preuve": "nearest positioned ancestor"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait position: sticky ?",
+     "code": null,
+     "choix": [
+      "Bascule entre relative et fixed selon le défilement",
+      "Fixe l'élément définitivement",
+      "Retire l'élément du flux",
+      "Place l'élément derrière les autres"
+     ],
+     "explication": "La bonne réponse est « Bascule entre relative et fixed selon le défilement ».",
+     "source": "https://www.w3schools.com/css/css_positioning.asp",
+     "preuve": "toggles between"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que définit z-index ?",
+     "code": null,
+     "choix": [
+      "L'ordre d'empilement des éléments positionnés",
+      "La profondeur du texte",
+      "La taille des images",
+      "La couleur de fond"
+     ],
+     "explication": "La bonne réponse est « L'ordre d'empilement des éléments positionnés ».",
+     "source": "https://www.w3schools.com/css/css_z-index.asp",
+     "preuve": "stack order"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Un z-index peut-il être négatif ?",
+     "code": null,
+     "choix": [
+      "Oui",
+      "Non",
+      "Seulement 0",
+      "Seulement avec fixed"
+     ],
+     "explication": "La bonne réponse est « Oui ».",
+     "source": "https://www.w3schools.com/css/css_z-index.asp",
+     "preuve": "negative"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que permet la propriété transition ?",
+     "code": null,
+     "choix": [
+      "Changer les valeurs d'une propriété progressivement dans le temps",
+      "Créer un tableau",
+      "Télécharger des polices",
+      "Envoyer un formulaire"
+     ],
+     "explication": "La bonne réponse est « Changer les valeurs d'une propriété progressivement dans le temps ».",
+     "source": "https://www.w3schools.com/css/css3_transitions.asp",
+     "preuve": "smoothly"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété donne la durée d'une animation CSS ?",
+     "code": null,
+     "choix": [
+      "animation-duration",
+      "animation-time",
+      "animation-length",
+      "duration-animation"
+     ],
+     "explication": "La bonne réponse est « animation-duration ».",
+     "source": "https://www.w3schools.com/css/css3_animations.asp",
+     "preuve": "animation-duration"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que contiennent les keyframes d'une animation ?",
+     "code": null,
+     "choix": [
+      "Les styles de l'élément à certains moments",
+      "Les couleurs du site",
+      "Les polices",
+      "Les images"
+     ],
+     "explication": "La bonne réponse est « Les styles de l'élément à certains moments ».",
+     "source": "https://www.w3schools.com/css/css3_animations.asp",
+     "preuve": "keyframes"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction CSS insère la valeur d'une variable ?",
+     "code": null,
+     "choix": [
+      "var()",
+      "get()",
+      "use()",
+      "env()"
+     ],
+     "explication": "La bonne réponse est « var() ».",
+     "source": "https://www.w3schools.com/css/css3_variables.asp",
+     "preuve": "var() function"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où une variable CSS globale est-elle accessible ?",
+     "code": null,
+     "choix": [
+      "Dans tout le document",
+      "Seulement dans un sélecteur",
+      "Seulement en JavaScript",
+      "Seulement à l'impression"
+     ],
+     "explication": "La bonne réponse est « Dans tout le document ».",
+     "source": "https://www.w3schools.com/css/css3_variables.asp",
+     "preuve": "entire document"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction de transform déplace un élément ?",
+     "code": null,
+     "choix": [
+      "translate()",
+      "move()",
+      "shift()",
+      "slide()"
+     ],
+     "explication": "La bonne réponse est « translate() ».",
+     "source": "https://www.w3schools.com/css/css3_2dtransforms.asp",
+     "preuve": "translate()"
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction de transform fait pivoter un élément ?",
+     "code": null,
+     "choix": [
+      "rotate()",
+      "turn()",
+      "spin()",
+      "angle()"
+     ],
+     "explication": "La bonne réponse est « rotate() ».",
+     "source": "https://www.w3schools.com/css/css3_2dtransforms.asp",
+     "preuve": "rotate"
     }
    ],
    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries"

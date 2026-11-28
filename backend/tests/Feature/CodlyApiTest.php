@@ -167,6 +167,47 @@ class CodlyApiTest extends TestCase
         $this->getJson('/api/joueurs/me/progression')->assertOk()->assertJsonCount(1, 'badges');
     }
 
+    private function niveauDe(string $slug, int $ordre): Niveau
+    {
+        return Niveau::where('ordre', $ordre)->whereHas('parcours', fn ($q) => $q->where('slug', $slug))->firstOrFail();
+    }
+
+    public function test_css_est_verrouille_jusqu_au_defi_final_html(): void
+    {
+        $this->joueur();
+        $liste = collect($this->getJson('/api/parcours')->assertOk()['parcours'])->keyBy('slug');
+        $this->assertTrue($liste['html']['debloque']);
+        $this->assertNull($liste['html']['prerequis']);
+        $this->assertFalse($liste['css']['debloque']);
+        $this->assertSame('HTML', $liste['css']['prerequis']);
+        $this->assertFalse($liste['javascript']['debloque']);
+        $this->assertSame('CSS', $liste['javascript']['prerequis']);
+
+        $css1 = $this->niveauDe('css', 1);
+        $this->postJson("/api/niveaux/{$css1->id}/sessions")->assertForbidden()
+            ->assertJsonPath('message', "Termine d'abord le défi final de HTML pour débloquer CSS.");
+        $this->getJson('/api/parcours/css')->assertOk()
+            ->assertJsonPath('parcours.debloque', false)->assertJsonPath('niveaux.0.debloque', false);
+
+        // terminer tous les niveaux HTML ne suffit pas : il faut reussir le defi final
+        foreach (Niveau::where('is_final', false)->whereHas('parcours', fn ($q) => $q->where('slug', 'html'))->get() as $n) {
+            $this->jouer($n);
+        }
+        $this->postJson("/api/niveaux/{$css1->id}/sessions")->assertForbidden();
+
+        // un defi final rate ne debloque rien
+        $final = Niveau::where('is_final', true)->whereHas('parcours', fn ($q) => $q->where('slug', 'html'))->first();
+        $this->assertFalse($this->jouer($final, erreurs: 3)['resume']['reussi']);
+        $this->postJson("/api/niveaux/{$css1->id}/sessions")->assertForbidden();
+
+        // defi final reussi : CSS s'ouvre, JavaScript reste ferme
+        $this->assertTrue($this->jouer($final, erreurs: 0)['resume']['reussi']);
+        $this->postJson("/api/niveaux/{$css1->id}/sessions")->assertCreated();
+        $this->getJson('/api/parcours/css')->assertJsonPath('parcours.debloque', true)->assertJsonPath('niveaux.0.debloque', true)->assertJsonPath('niveaux.1.debloque', false);
+        $js1 = $this->niveauDe('javascript', 1);
+        $this->postJson("/api/niveaux/{$js1->id}/sessions")->assertForbidden();
+    }
+
     public function test_classement_et_confidentialite_email(): void
     {
         $a = $this->joueur('amina');

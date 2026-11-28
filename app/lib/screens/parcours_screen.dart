@@ -23,29 +23,48 @@ class ParcoursListScreen extends ConsumerWidget {
           const SizedBox(height: 6),
           Text('Choisis ton langage et continue ton parcours.', style: ts(13, w: FontWeight.w600, color: C.white)),
           const SizedBox(height: 22),
-          for (final p in liste)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 16),
-              child: GestureDetector(
-                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => Scaffold(body: SafeArea(child: ParcoursScreen(slug: p['slug'] as String, retour: true))))),
-                child: ChunkyCard(
-                  child: Row(children: [
-                    Container(
-                      width: 54,
-                      height: 54,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(color: C.lime, borderRadius: BorderRadius.circular(16), border: Border.all(color: C.ink, width: 3)),
-                      child: Text((p['nom'] as String), style: ts(13)),
-                    ),
-                    const SizedBox(width: 14),
-                    Expanded(child: Text(p['nom'] as String, style: ts(17))),
-                    Text('${p['niveaux']} étapes', style: ts(12, w: FontWeight.w600, color: C.muted)),
-                  ]),
-                ),
-              ),
-            ),
+          for (final p in liste) _carteParcours(context, p),
         ]);
       });
+}
+
+Widget _carteParcours(BuildContext context, Map<String, dynamic> p) {
+  final debloque = p['debloque'] != false;
+  final prerequis = p['prerequis'] as String?;
+  return Opacity(
+    opacity: debloque ? 1 : .75,
+    child: Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: GestureDetector(
+        onTap: () {
+          if (!debloque) {
+            ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Termine d\'abord le défi final de ${prerequis ?? 'ce parcours'} pour débloquer ${p['nom']}.')));
+            return;
+          }
+          Navigator.push(context, MaterialPageRoute(builder: (_) => Scaffold(body: SafeArea(child: ParcoursScreen(slug: p['slug'] as String, retour: true)))));
+        },
+        child: ChunkyCard(
+          child: Row(children: [
+            Container(
+              width: 54,
+              height: 54,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(color: debloque ? C.lime : C.paper, borderRadius: BorderRadius.circular(16), border: Border.all(color: C.ink, width: 3)),
+              child: Text(p['nom'] as String, style: ts(13)),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(p['nom'] as String, style: ts(17)),
+                Text(debloque ? '${p['niveaux']} étapes' : 'Termine le défi final de ${prerequis ?? '…'} pour débloquer', style: ts(11.5, w: FontWeight.w600, color: C.muted)),
+              ]),
+            ),
+            if (!debloque) const Icon(Icons.lock, color: C.ink),
+          ]),
+        ),
+      ),
+    ),
+  );
 }
 
 /// Carte des niveaux d'un parcours.

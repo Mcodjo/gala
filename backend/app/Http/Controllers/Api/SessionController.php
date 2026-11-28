@@ -16,7 +16,12 @@ class SessionController extends Controller
     {
         $niveau->load('parcours');
         if (! $moteur->estDebloque($request->user(), $niveau)) {
-            return response()->json(['message' => 'Niveau verrouille.'], 403);
+            $prerequis = $moteur->prerequis($niveau->parcours);
+            $message = ! $moteur->parcoursDebloque($request->user(), $niveau->parcours)
+                ? "Termine d'abord le défi final de {$prerequis->nom} pour débloquer {$niveau->parcours->nom}."
+                : 'Niveau verrouillé.';
+
+            return response()->json(['message' => $message], 403);
         }
 
         $session = $moteur->demarrer($request->user(), $niveau);

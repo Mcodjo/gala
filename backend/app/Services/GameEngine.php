@@ -22,9 +22,27 @@ class GameEngine
     public const QUESTIONS_DEFI_FINAL = 10;
     public const QUESTIONS_PAR_NIVEAU = 5;
 
-    /** Un niveau est debloque si le precedent a au moins 1 etoile ; le defi final demande tous les niveaux. */
+    /** Parcours qu'il faut avoir termine (defi final reussi, donc badge) avant celui-ci, ou null pour le premier. */
+    public function prerequis(Parcours $parcours): ?Parcours
+    {
+        return Parcours::where('ordre', '<', $parcours->ordre)->orderByDesc('ordre')->first();
+    }
+
+    /** Un parcours est ouvert si le defi final du precedent est reussi (badge obtenu). Le premier est toujours ouvert. */
+    public function parcoursDebloque(User $user, Parcours $parcours): bool
+    {
+        $precedent = $this->prerequis($parcours);
+
+        return $precedent === null
+            || Badge::where('user_id', $user->id)->where('parcours_id', $precedent->id)->exists();
+    }
+
+    /** Un niveau est debloque si son parcours l'est et si le precedent a au moins 1 etoile ; le defi final demande tous les niveaux. */
     public function estDebloque(User $user, Niveau $niveau): bool
     {
+        if (! $this->parcoursDebloque($user, $niveau->parcours)) {
+            return false;
+        }
         $niveaux = $niveau->parcours->niveaux()->get();
         $etoiles = Progression::where('user_id', $user->id)
             ->whereIn('niveau_id', $niveaux->pluck('id'))

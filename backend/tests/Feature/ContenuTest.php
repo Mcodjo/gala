@@ -50,8 +50,11 @@ class ContenuTest extends TestCase
     public function test_le_defi_final_d_un_parcours_n_utilise_que_ses_questions(): void
     {
         $this->seed(DatabaseSeeder::class);
-        Sanctum::actingAs(User::create(['name' => 'a', 'pseudo' => 'ana', 'email' => 'a@t.dev', 'password' => 'motdepasse1']));
+        $joueur = User::create(['name' => 'a', 'pseudo' => 'ana', 'email' => 'a@t.dev', 'password' => 'motdepasse1']);
+        Sanctum::actingAs($joueur);
         $sql = Parcours::where('slug', 'sql')->first();
+        // SQL est precede de PHP : on simule le badge de PHP pour pouvoir jouer
+        \App\Models\Badge::create(['user_id' => $joueur->id, 'parcours_id' => Parcours::where('slug', 'php')->first()->id]);
         foreach ($sql->niveaux->where('is_final', false) as $n) {
             $d = $this->postJson("/api/niveaux/{$n->id}/sessions")->assertCreated();
             foreach ($d['questions'] as $q) {

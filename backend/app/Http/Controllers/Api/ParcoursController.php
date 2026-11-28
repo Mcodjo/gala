@@ -11,10 +11,17 @@ use Illuminate\Http\Request;
 
 class ParcoursController extends Controller
 {
-    public function index(): JsonResponse
+    public function index(Request $request, GameEngine $moteur): JsonResponse
     {
         $liste = Parcours::withCount('niveaux')->orderBy('ordre')->get()
-            ->map(fn ($p) => ['id' => $p->id, 'slug' => $p->slug, 'nom' => $p->nom, 'niveaux' => $p->niveaux_count]);
+            ->map(fn ($p) => [
+                'id' => $p->id,
+                'slug' => $p->slug,
+                'nom' => $p->nom,
+                'niveaux' => $p->niveaux_count,
+                'debloque' => $moteur->parcoursDebloque($request->user(), $p),
+                'prerequis' => $moteur->prerequis($p)?->nom, // parcours dont il faut reussir le defi final
+            ]);
 
         return response()->json(['parcours' => $liste]);
     }
@@ -42,7 +49,13 @@ class ParcoursController extends Controller
         });
 
         return response()->json([
-            'parcours' => ['id' => $parcours->id, 'slug' => $parcours->slug, 'nom' => $parcours->nom],
+            'parcours' => [
+                'id' => $parcours->id,
+                'slug' => $parcours->slug,
+                'nom' => $parcours->nom,
+                'debloque' => $moteur->parcoursDebloque($user, $parcours),
+                'prerequis' => $moteur->prerequis($parcours)?->nom,
+            ],
             'niveaux' => $niveaux,
         ]);
     }

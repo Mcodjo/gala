@@ -33,6 +33,7 @@ Une relecture humaine des questions reste nécessaire avant une mise en ligne. P
 ## Règles du jeu
 
 - **Parcours** : une liste de niveaux (notions) par langage. Le niveau suivant se débloque dès que le précédent a au moins 1 étoile.
+- **Ordre des langages** : HTML, CSS, JavaScript, PHP, SQL, Python. Seul HTML est ouvert au départ. Chaque langage se débloque quand le **défi final** du précédent est réussi (le badge est obtenu) : CSS après HTML, JavaScript après CSS, et ainsi de suite. Un défi final raté ne débloque rien.
 - **Questions** : QCM ou trou à remplir, 4 choix, une seule bonne réponse. Ordre des choix mélangé à chaque partie, pas de retour arrière.
 - **Chrono** : 20 secondes par question. Au-delà, la réponse est comptée fausse.
 - **Points** : bonne réponse = 100 points + jusqu'à 100 points de bonus de vitesse. Un indice (deux mauvais choix éliminés) divise les points de la question par deux.

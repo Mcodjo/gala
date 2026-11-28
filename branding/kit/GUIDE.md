@@ -19,7 +19,7 @@ Le logo est le symbole **Level Rings** : deux anneaux en C emboîtés autour d'u
 Le lime n'est jamais utilisé sur fond clair (contraste insuffisant). Valeurs CMYK et Pantone non définies : à faire valider en imprimerie.
 
 ## Typographie
-Nom en minuscules, Inter Bold (licence OFL), converti en tracés. Le fichier ne contient aucun texte vivant.
+Nom en minuscules, Montserrat Bold (licence OFL, fichier dans `fonts/`), converti en tracés. Le fichier ne contient aucun texte vivant.
 
 ## Règles
 - Zone de protection : au moins la largeur d'un anneau (environ un quart du diamètre du point x 3) autour du logo.

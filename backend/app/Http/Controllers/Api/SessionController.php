@@ -52,7 +52,7 @@ class SessionController extends Controller
         $this->verifier($request, $session);
         $data = $request->validate([
             'question_id' => ['required', 'integer'],
-            'choix_id' => ['required', 'integer', 'between:0,3'],
+            'choix_id' => ['present', 'nullable', 'integer', 'between:0,3'], // null = temps ecoule
             'temps_ms' => ['required', 'integer', 'min:0'],
         ]);
 

@@ -94,7 +94,7 @@ class GameEngine
     }
 
     /** Enregistre une reponse ; renvoie le detail a renvoyer au client. */
-    public function repondre(GameSession $session, Question $question, int $choixId, int $tempsClientMs): array
+    public function repondre(GameSession $session, Question $question, ?int $choixId, int $tempsClientMs): array
     {
         $temps = $this->tempsEffectif($session, $tempsClientMs);
         $horsTemps = $temps > self::TEMPS_LIMITE_S * 1000 + self::TOLERANCE_MS;

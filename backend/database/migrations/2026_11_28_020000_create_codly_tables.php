@@ -67,7 +67,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('game_session_id')->constrained('game_sessions')->cascadeOnDelete();
             $table->foreignId('question_id')->constrained()->cascadeOnDelete();
-            $table->unsignedTinyInteger('choix_id');
+            $table->unsignedTinyInteger('choix_id')->nullable(); // null = temps ecoule
             $table->unsignedInteger('temps_ms');
             $table->boolean('correcte');
             $table->boolean('indice')->default(false);

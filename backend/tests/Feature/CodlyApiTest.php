@@ -129,6 +129,16 @@ class CodlyApiTest extends TestCase
         $this->assertTrue($rep['hors_temps']);
     }
 
+    public function test_temps_ecoule_sans_reponse_compte_faux(): void
+    {
+        $this->joueur();
+        $niveau = Niveau::where('ordre', 1)->first();
+        $r = $this->postJson("/api/niveaux/{$niveau->id}/sessions")->assertCreated();
+        Carbon::setTestNow(now()->addSeconds(20));
+        $rep = $this->postJson("/api/sessions/{$r['session_id']}/reponses", ['question_id' => $r['questions'][0]['id'], 'choix_id' => null, 'temps_ms' => 20000])->assertOk();
+        $this->assertFalse($rep['correcte']);
+    }
+
     public function test_defi_final_vies_indice_et_badge(): void
     {
         $this->joueur();

@@ -8,6 +8,6 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        $this->call(ParcoursHtmlSeeder::class);
+        $this->call([ParcoursHtmlSeeder::class, ParcoursJsonSeeder::class]);
     }
 }

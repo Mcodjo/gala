@@ -12,9 +12,11 @@ Codly est le premier jeu d'une gamme de jeux éducatifs tech (Scalup, Hackr, Rus
 |---|---|
 | Identité visuelle (logo Level Rings, charte, icônes) | Faite, dans `branding/` |
 | Maquettes | Dans Calque : https://calque.hoddglobal.com/c/8G8zEEuF_r |
-| Backend Laravel (API, moteur de jeu, parcours HTML, tests) | Fait, 9 tests qui passent |
+| Backend Laravel (API, moteur de jeu, tests) | Fait, 12 tests qui passent |
+| Parcours HTML, CSS, JavaScript, PHP, SQL, Python | Faits : 5 niveaux de 4 questions et un défi final chacun (120 questions) |
 | Application Flutter | Code écrit dans `app/`, non compilé ni testé (SDK Flutter absent de l'environnement de développement) |
-| Parcours CSS, JavaScript, PHP, SQL, Python | À faire |
+| Fenêtres « Comment ça marche » et « Du nouveau » | Faites dans l'application (non compilées) |
+| Cache hors ligne | À faire |
 
 ## Règles du jeu
 
@@ -80,7 +82,7 @@ Voir `app/README.md`.
 
 ## Pistes suivantes
 
-- Contenu : parcours CSS, JavaScript, PHP, SQL, Python (5 questions par niveau, 20 par langage au minimum).
+- Contenu : passer chaque niveau à 5 questions ou plus, ajouter des niveaux (le contenu est dans `backend/database/seeders/data/*.json` et `ParcoursHtmlSeeder.php`).
 - Questions à réordonner (drag and drop) pour Rushd.
 - Cache hors ligne dans l'application, notifications de classement via les files Laravel.
 - Recherche d'antériorité de la marque Codly avant tout usage commercial.

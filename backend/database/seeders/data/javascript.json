@@ -1,0 +1,277 @@
+{
+ "slug": "javascript",
+ "nom": "JavaScript",
+ "ordre": 3,
+ "niveaux": [
+  {
+   "titre": "Variables et types",
+   "recit": "Lina veut rendre son site vivant. Premier pas : stocker et manipuler des valeurs.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé déclare une variable qui ne sera pas réaffectée ?",
+     "code": null,
+     "choix": [
+      "const",
+      "let",
+      "var",
+      "final"
+     ],
+     "explication": "const interdit la réaffectation."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé déclare une variable modifiable ?",
+     "code": "______ age = 25;",
+     "choix": [
+      "let",
+      "int",
+      "dim",
+      "def"
+     ],
+     "explication": "let déclare une variable modifiable."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie typeof 'Codly' ?",
+     "code": null,
+     "choix": [
+      "\"string\"",
+      "\"text\"",
+      "\"char\"",
+      "\"object\""
+     ],
+     "explication": "Une chaîne de caractères est de type string."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle valeur représente une absence de valeur volontaire ?",
+     "code": null,
+     "choix": [
+      "null",
+      "undefined",
+      "NaN",
+      "0"
+     ],
+     "explication": "null est l'absence de valeur assignée volontairement."
+    }
+   ]
+  },
+  {
+   "titre": "Opérateurs et conditions",
+   "recit": "Selon le score, le site de Lina doit réagir différemment.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 5 === '5' ?",
+     "code": null,
+     "choix": [
+      "false",
+      "true",
+      "undefined",
+      "une erreur"
+     ],
+     "explication": "=== compare valeur et type : nombre et chaîne diffèrent."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur signifie « ET logique » ?",
+     "code": null,
+     "choix": [
+      "&&",
+      "||",
+      "&",
+      "!"
+     ],
+     "explication": "&& est le ET logique."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel opérateur teste « supérieur ou égal à » ?",
+     "code": "if (note ______ 10) {\n  console.log('Admis');\n}",
+     "choix": [
+      ">=",
+      "=>",
+      "=<",
+      "=>="
+     ],
+     "explication": ">= teste supérieur ou égal."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 10 % 3 ?",
+     "code": null,
+     "choix": [
+      "1",
+      "3",
+      "0",
+      "3.33"
+     ],
+     "explication": "% donne le reste de la division."
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions",
+   "recit": "Lina range son code dans des fonctions réutilisables.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe déclare une fonction fléchée ?",
+     "code": null,
+     "choix": [
+      "const f = (a) => a * 2;",
+      "function => f(a) { a * 2 }",
+      "const f = function -> a * 2;",
+      "def f(a): a * 2"
+     ],
+     "explication": "Une fonction fléchée utilise =>."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé renvoie une valeur ?",
+     "code": "function saluer(nom) {\n  ______ 'Bonjour ' + nom;\n}",
+     "choix": [
+      "return",
+      "send",
+      "output",
+      "print"
+     ],
+     "explication": "return renvoie le résultat."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie une fonction sans instruction return ?",
+     "code": null,
+     "choix": [
+      "undefined",
+      "null",
+      "0",
+      "une chaîne vide"
+     ],
+     "explication": "Sans return, la fonction renvoie undefined."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Où est visible une variable déclarée avec let dans un bloc { } ?",
+     "code": null,
+     "choix": [
+      "Dans le bloc seulement",
+      "Dans tout le fichier",
+      "Dans toute la page",
+      "Nulle part"
+     ],
+     "explication": "let est limité au bloc."
+    }
+   ]
+  },
+  {
+   "titre": "Tableaux et boucles",
+   "recit": "La liste des joueurs de Lina grandit. Il faut la parcourir et la transformer.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode ajoute un élément à la fin d'un tableau ?",
+     "code": null,
+     "choix": [
+      "push()",
+      "append()",
+      "add()",
+      "pop()"
+     ],
+     "explication": "push ajoute à la fin."
+    },
+    {
+     "type": "trou",
+     "enonce": "Que faut-il écrire pour incrémenter i ?",
+     "code": "for (let i = 0; i < 3; ______) {\n  console.log(i);\n}",
+     "choix": [
+      "i++",
+      "i+1",
+      "i=+",
+      "i--"
+     ],
+     "explication": "i++ augmente i de 1."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété donne le nombre d'éléments d'un tableau ?",
+     "code": null,
+     "choix": [
+      "length",
+      "size",
+      "count",
+      "len"
+     ],
+     "explication": "length donne la taille."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode crée un nouveau tableau en transformant chaque élément ?",
+     "code": null,
+     "choix": [
+      "map()",
+      "forEach()",
+      "filter()",
+      "reduce()"
+     ],
+     "explication": "map renvoie un tableau transformé."
+    }
+   ]
+  },
+  {
+   "titre": "DOM et événements",
+   "recit": "Lina fait réagir sa page aux clics.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode sélectionne le premier élément correspondant à un sélecteur CSS ?",
+     "code": null,
+     "choix": [
+      "document.querySelector()",
+      "document.getAll()",
+      "document.select()",
+      "document.find()"
+     ],
+     "explication": "querySelector prend un sélecteur CSS."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle méthode ajoute un écouteur d'événement ?",
+     "code": "bouton.______('click', () => {\n  alert('Salut');\n});",
+     "choix": [
+      "addEventListener",
+      "onEvent",
+      "listen",
+      "attachClick"
+     ],
+     "explication": "addEventListener branche une fonction sur un événement."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété modifie le texte d'un élément ?",
+     "code": null,
+     "choix": [
+      "textContent",
+      "textHTML",
+      "contentText",
+      "valueText"
+     ],
+     "explication": "textContent lit et écrit le texte."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait event.preventDefault() ?",
+     "code": null,
+     "choix": [
+      "Empêche l'action par défaut du navigateur",
+      "Arrête le programme",
+      "Supprime l'élément",
+      "Recharge la page"
+     ],
+     "explication": "Il annule le comportement par défaut, comme l'envoi d'un formulaire."
+    }
+   ]
+  }
+ ]
+}

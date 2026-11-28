@@ -1,0 +1,277 @@
+{
+ "slug": "sql",
+ "nom": "SQL",
+ "ordre": 5,
+ "niveaux": [
+  {
+   "titre": "SELECT",
+   "recit": "La base de données du club de Lina est pleine. Il faut apprendre à l'interroger.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande lit des données dans une table ?",
+     "code": null,
+     "choix": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DROP"
+     ],
+     "explication": "SELECT lit des données."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel symbole sélectionne toutes les colonnes ?",
+     "code": "SELECT ______ FROM joueurs;",
+     "choix": [
+      "*",
+      "ALL",
+      "#",
+      "%"
+     ],
+     "explication": "* signifie toutes les colonnes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé retire les doublons d'un résultat ?",
+     "code": null,
+     "choix": [
+      "DISTINCT",
+      "SINGLE",
+      "ONLY",
+      "REMOVE"
+     ],
+     "explication": "DISTINCT garde les valeurs uniques."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment sélectionner seulement les colonnes pseudo et score ?",
+     "code": null,
+     "choix": [
+      "SELECT pseudo, score FROM joueurs;",
+      "SELECT (pseudo score) FROM joueurs;",
+      "GET pseudo, score FROM joueurs;",
+      "SELECT FROM joueurs pseudo, score;"
+     ],
+     "explication": "Les colonnes se listent après SELECT, séparées par des virgules."
+    }
+   ]
+  },
+  {
+   "titre": "Filtrer et trier",
+   "recit": "Lina cherche les meilleurs joueurs.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause filtre les lignes ?",
+     "code": null,
+     "choix": [
+      "WHERE",
+      "FILTER",
+      "IF",
+      "ONLY"
+     ],
+     "explication": "WHERE filtre avec une condition."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle clause trie les résultats ?",
+     "code": "SELECT * FROM joueurs\n______ score DESC;",
+     "choix": [
+      "ORDER BY",
+      "SORT BY",
+      "GROUP BY",
+      "ARRANGE"
+     ],
+     "explication": "ORDER BY trie, DESC du plus grand au plus petit."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause limite le résultat à 10 lignes ?",
+     "code": null,
+     "choix": [
+      "LIMIT 10",
+      "MAX 10",
+      "FIRST 10",
+      "ROWS 10"
+     ],
+     "explication": "LIMIT restreint le nombre de lignes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur teste une valeur parmi une liste ?",
+     "code": null,
+     "choix": [
+      "IN",
+      "INSIDE",
+      "WITHIN",
+      "ANY-OF"
+     ],
+     "explication": "IN accepte une liste de valeurs."
+    }
+   ]
+  },
+  {
+   "titre": "Modifier les données",
+   "recit": "Un nouveau membre arrive, un autre change de pseudo.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande ajoute une ligne dans une table ?",
+     "code": null,
+     "choix": [
+      "INSERT INTO",
+      "ADD ROW",
+      "APPEND",
+      "NEW"
+     ],
+     "explication": "INSERT INTO ajoute une ligne."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle commande modifie des lignes existantes ?",
+     "code": "______ joueurs SET score = 100 WHERE id = 1;",
+     "choix": [
+      "UPDATE",
+      "MODIFY",
+      "ALTER",
+      "CHANGE"
+     ],
+     "explication": "UPDATE modifie des lignes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait DELETE FROM joueurs; sans WHERE ?",
+     "code": null,
+     "choix": [
+      "Supprime toutes les lignes",
+      "Ne fait rien",
+      "Supprime seulement la dernière ligne",
+      "Renomme la table"
+     ],
+     "explication": "Sans WHERE, toutes les lignes sont supprimées."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle commande supprime la table elle-même ?",
+     "code": null,
+     "choix": [
+      "DROP TABLE",
+      "DELETE TABLE",
+      "REMOVE TABLE",
+      "CLEAR TABLE"
+     ],
+     "explication": "DROP TABLE supprime la structure et les données."
+    }
+   ]
+  },
+  {
+   "titre": "Agrégats",
+   "recit": "Lina veut des statistiques sur son club.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction compte les lignes ?",
+     "code": null,
+     "choix": [
+      "COUNT()",
+      "SUM()",
+      "TOTAL()",
+      "NUMBER()"
+     ],
+     "explication": "COUNT compte les lignes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction calcule une moyenne ?",
+     "code": null,
+     "choix": [
+      "AVG()",
+      "MEAN()",
+      "AVERAGE()",
+      "MID()"
+     ],
+     "explication": "AVG calcule la moyenne."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle clause regroupe les lignes ?",
+     "code": "SELECT parcours, COUNT(*)\nFROM badges\n______ parcours;",
+     "choix": [
+      "GROUP BY",
+      "ORDER BY",
+      "SORT",
+      "SET"
+     ],
+     "explication": "GROUP BY regroupe pour les agrégats."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle clause filtre APRÈS un regroupement ?",
+     "code": null,
+     "choix": [
+      "HAVING",
+      "WHERE",
+      "FILTER",
+      "AFTER"
+     ],
+     "explication": "HAVING filtre les groupes."
+    }
+   ]
+  },
+  {
+   "titre": "Jointures",
+   "recit": "Les parties et les joueurs sont dans deux tables : Lina doit les relier.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle jointure ne garde que les lignes présentes dans les deux tables ?",
+     "code": null,
+     "choix": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "OUTER JOIN",
+      "SELF JOIN"
+     ],
+     "explication": "INNER JOIN garde l'intersection."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel élément relie deux tables ?",
+     "code": null,
+     "choix": [
+      "Une clé étrangère",
+      "Un index unique",
+      "Un alias",
+      "Un commentaire"
+     ],
+     "explication": "La clé étrangère référence une autre table."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé précise la condition de jointure ?",
+     "code": "SELECT * FROM parties\nJOIN joueurs ______ joueurs.id = parties.joueur_id;",
+     "choix": [
+      "ON",
+      "IF",
+      "BY",
+      "WITH"
+     ],
+     "explication": "ON précise la condition de jointure."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait une LEFT JOIN ?",
+     "code": null,
+     "choix": [
+      "Garde toutes les lignes de la table de gauche",
+      "Garde seulement les lignes communes",
+      "Garde toutes les lignes de la table de droite",
+      "Supprime les doublons"
+     ],
+     "explication": "LEFT JOIN conserve toute la table de gauche."
+    }
+   ]
+  }
+ ]
+}

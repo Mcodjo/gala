@@ -1,0 +1,277 @@
+{
+ "slug": "php",
+ "nom": "PHP",
+ "ordre": 4,
+ "niveaux": [
+  {
+   "titre": "Syntaxe de base",
+   "recit": "Le site de Lina a besoin d'un serveur qui réfléchit. Bienvenue en PHP.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle balise ouvre un bloc PHP ?",
+     "code": null,
+     "choix": [
+      "<?php",
+      "<php>",
+      "<%",
+      "<script php>"
+     ],
+     "explication": "Un bloc PHP s'ouvre avec <?php."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment commence le nom d'une variable PHP ?",
+     "code": null,
+     "choix": [
+      "Par $",
+      "Par @",
+      "Par #",
+      "Par var"
+     ],
+     "explication": "Les variables PHP commencent par un dollar."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle instruction affiche du texte ?",
+     "code": "______ 'Bonjour Codly';",
+     "choix": [
+      "echo",
+      "say",
+      "write",
+      "show"
+     ],
+     "explication": "echo affiche du texte."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel caractère termine une instruction PHP ?",
+     "code": null,
+     "choix": [
+      ";",
+      ".",
+      ":",
+      "!"
+     ],
+     "explication": "Chaque instruction se termine par un point-virgule."
+    }
+   ]
+  },
+  {
+   "titre": "Types et chaînes",
+   "recit": "Lina manipule les prénoms de ses membres.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur concatène deux chaînes en PHP ?",
+     "code": null,
+     "choix": [
+      ".",
+      "+",
+      "&",
+      "||"
+     ],
+     "explication": "Le point concatène les chaînes."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction donne la longueur d'une chaîne ?",
+     "code": null,
+     "choix": [
+      "strlen()",
+      "length()",
+      "count()",
+      "size()"
+     ],
+     "explication": "strlen compte les octets de la chaîne."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle syntaxe insère la valeur de $nom dans une chaîne entre guillemets doubles ?",
+     "code": "$nom = 'Lina';\necho \"Bonjour ______\";",
+     "choix": [
+      "$nom",
+      "{nom}",
+      "%nom%",
+      "#nom"
+     ],
+     "explication": "Les variables sont interprétées entre guillemets doubles."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie var_dump(10 == '10') ?",
+     "code": null,
+     "choix": [
+      "bool(true)",
+      "bool(false)",
+      "int(10)",
+      "string(2) \"10\""
+     ],
+     "explication": "== compare après conversion de type."
+    }
+   ]
+  },
+  {
+   "titre": "Conditions et boucles",
+   "recit": "Le serveur de Lina doit décider et répéter.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle structure répète un bloc tant qu'une condition est vraie ?",
+     "code": null,
+     "choix": [
+      "while",
+      "if",
+      "switch",
+      "echo"
+     ],
+     "explication": "while boucle tant que la condition est vraie."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé relie le tableau et la variable courante ?",
+     "code": "foreach ($notes ______ $note) {\n  echo $note;\n}",
+     "choix": [
+      "as",
+      "in",
+      "of",
+      "with"
+     ],
+     "explication": "foreach ($tableau as $element)."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel opérateur est « identique » (valeur et type) ?",
+     "code": null,
+     "choix": [
+      "===",
+      "==",
+      "=",
+      "!="
+     ],
+     "explication": "=== compare valeur et type."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait « break » dans une boucle ?",
+     "code": null,
+     "choix": [
+      "Il quitte la boucle",
+      "Il passe à l'itération suivante",
+      "Il relance la boucle",
+      "Il arrête le serveur"
+     ],
+     "explication": "break sort immédiatement de la boucle."
+    }
+   ]
+  },
+  {
+   "titre": "Tableaux",
+   "recit": "Lina stocke ses scores dans des tableaux.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe crée un tableau associatif ?",
+     "code": null,
+     "choix": [
+      "['nom' => 'Lina']",
+      "{nom: 'Lina'}",
+      "('nom', 'Lina')",
+      "array{'nom'}"
+     ],
+     "explication": "Clés et valeurs se relient avec =>."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction compte les éléments d'un tableau ?",
+     "code": null,
+     "choix": [
+      "count()",
+      "strlen()",
+      "length()",
+      "total()"
+     ],
+     "explication": "count renvoie le nombre d'éléments."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle fonction ajoute un élément à la fin ?",
+     "code": "$fruits = ['pomme'];\n______($fruits, 'poire');",
+     "choix": [
+      "array_push",
+      "array_add",
+      "push",
+      "append"
+     ],
+     "explication": "array_push ajoute à la fin."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie $notes[0] ?",
+     "code": null,
+     "choix": [
+      "Le premier élément du tableau",
+      "Le dernier élément",
+      "La taille du tableau",
+      "Une erreur"
+     ],
+     "explication": "Les indices commencent à 0."
+    }
+   ]
+  },
+  {
+   "titre": "Formulaires et sécurité",
+   "recit": "Les visiteurs envoient des données : Lina doit les protéger.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle superglobale contient les données d'un formulaire envoyé en POST ?",
+     "code": null,
+     "choix": [
+      "$_POST",
+      "$_FORM",
+      "$_SEND",
+      "$_DATA"
+     ],
+     "explication": "$_POST contient les champs envoyés en POST."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction échappe le HTML pour éviter une faille XSS ?",
+     "code": null,
+     "choix": [
+      "htmlspecialchars()",
+      "strip()",
+      "escape_all()",
+      "addslashes()"
+     ],
+     "explication": "htmlspecialchars neutralise les balises."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment stocker un mot de passe de façon sûre ?",
+     "code": null,
+     "choix": [
+      "Avec password_hash()",
+      "En clair dans la base",
+      "Avec md5()",
+      "Dans un cookie"
+     ],
+     "explication": "password_hash utilise un algorithme adapté."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle technique évite les injections SQL ?",
+     "code": null,
+     "choix": [
+      "Les requêtes préparées",
+      "Les guillemets simples",
+      "Le JavaScript",
+      "Les cookies"
+     ],
+     "explication": "Les requêtes préparées séparent le code des données."
+    }
+   ]
+  }
+ ]
+}

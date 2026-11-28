@@ -1,18 +1,51 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../state.dart';
 import '../theme.dart';
+import '../widgets/modals.dart';
 import 'classement_screen.dart';
 import 'parcours_screen.dart';
 import 'profil_screen.dart';
 
 /// Navigation : Jouer / Parcours / Classement / Profil.
-class HomeShell extends StatefulWidget {
+/// Au premier lancement : « Comment ça marche ». Ensuite : « Du nouveau » si des parcours sont apparus.
+class HomeShell extends ConsumerStatefulWidget {
   const HomeShell({super.key});
   @override
-  State<HomeShell> createState() => _HomeShellState();
+  ConsumerState<HomeShell> createState() => _HomeShellState();
 }
 
-class _HomeShellState extends State<HomeShell> {
+class _HomeShellState extends ConsumerState<HomeShell> {
   int index = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _accueil());
+  }
+
+  Future<void> _accueil() async {
+    final prefs = ref.read(prefsProvider);
+    try {
+      final data = await ref.read(parcoursListProvider.future);
+      final slugs = (data['parcours'] as List).map((p) => (p as Map)['slug'] as String).toList();
+      final noms = {for (final p in data['parcours'] as List) (p as Map)['slug'] as String: p['nom'] as String};
+      final vus = prefs.getStringList('parcours_vus');
+      await prefs.setStringList('parcours_vus', slugs);
+      if (!mounted) return;
+      if (vus == null) {
+        await montrerCommentCaMarche(context);
+        return;
+      }
+      final nouveaux = slugs.where((s) => !vus.contains(s)).map((s) => noms[s]!).toList();
+      if (nouveaux.isNotEmpty) {
+        final voir = await montrerDuNouveau(context, nouveaux);
+        if (voir && mounted) setState(() => index = 0);
+      }
+    } catch (_) {
+      // Pas de reseau : on ne bloque pas l'accueil.
+    }
+  }
 
   @override
   Widget build(BuildContext context) {

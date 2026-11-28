@@ -28,8 +28,8 @@ flutter run --dart-define=API_BASE=http://10.0.2.2:8000/api
 | `lib/screens/classement_screen.dart` | Classement semaine, mois, tout temps |
 | `lib/screens/profil_screen.dart` | Profil, badges, export, déconnexion, suppression |
 
-Pas encore faits : modale « Comment ça marche », modale « Du nouveau », cache hors ligne.
+Les fenêtres « Comment ça marche » (au premier lancement et via le bouton ?) et « Du nouveau » (quand un parcours apparaît) sont dans `lib/widgets/modals.dart`. Pas encore fait : cache hors ligne.
 
 ## Identité
 
-Couleurs et composants (`ChunkyCard`, `ChunkyButton`, `StarIcon`) dans `lib/theme.dart`. Police Montserrat via le paquet `google_fonts` (téléchargée à l'exécution : prévoir de l'embarquer dans `assets/` pour fonctionner hors ligne).
+Couleurs et composants (`ChunkyCard`, `ChunkyButton`, `StarIcon`) dans `lib/theme.dart`. Police Montserrat embarquée dans `assets/fonts/` (licence OFL).

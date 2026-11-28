@@ -1,0 +1,277 @@
+{
+ "slug": "python",
+ "nom": "Python",
+ "ordre": 6,
+ "niveaux": [
+  {
+   "titre": "Les bases",
+   "recit": "Lina veut automatiser des tâches. Python est parfait pour commencer.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle fonction affiche du texte ?",
+     "code": null,
+     "choix": [
+      "print()",
+      "echo()",
+      "console.log()",
+      "display()"
+     ],
+     "explication": "print affiche à l'écran."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Comment écrit-on un commentaire sur une ligne ?",
+     "code": null,
+     "choix": [
+      "# commentaire",
+      "// commentaire",
+      "-- commentaire",
+      "/* commentaire */"
+     ],
+     "explication": "Les commentaires Python commencent par #."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle fonction lit une saisie au clavier ?",
+     "code": "nom = ______('Ton prénom : ')",
+     "choix": [
+      "input",
+      "read",
+      "scan",
+      "get"
+     ],
+     "explication": "input lit une ligne de texte."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel est le type de 3.14 ?",
+     "code": null,
+     "choix": [
+      "float",
+      "int",
+      "double",
+      "decimal"
+     ],
+     "explication": "Un nombre à virgule est un float."
+    }
+   ]
+  },
+  {
+   "titre": "Conditions et boucles",
+   "recit": "Le script de Lina doit répéter des actions et prendre des décisions.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Que délimite l'indentation en Python ?",
+     "code": null,
+     "choix": [
+      "Les blocs de code",
+      "Les commentaires",
+      "Les variables",
+      "Les imports"
+     ],
+     "explication": "L'indentation délimite les blocs."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle fonction génère 0, 1, 2 ?",
+     "code": "for i in ______(3):\n    print(i)",
+     "choix": [
+      "range",
+      "list",
+      "count",
+      "iter"
+     ],
+     "explication": "range(3) génère 0, 1, 2."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé signifie « sinon si » ?",
+     "code": null,
+     "choix": [
+      "elif",
+      "elseif",
+      "else if",
+      "otherwise"
+     ],
+     "explication": "elif est le sinon si de Python."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie 7 // 2 ?",
+     "code": null,
+     "choix": [
+      "3",
+      "3.5",
+      "4",
+      "1"
+     ],
+     "explication": "// est la division entière."
+    }
+   ]
+  },
+  {
+   "titre": "Listes et dictionnaires",
+   "recit": "Lina range ses données.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle syntaxe crée un dictionnaire ?",
+     "code": null,
+     "choix": [
+      "{'nom': 'Lina'}",
+      "['nom', 'Lina']",
+      "('nom': 'Lina')",
+      "<nom='Lina'>"
+     ],
+     "explication": "Un dictionnaire utilise des accolades et des paires clé: valeur."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle méthode ajoute un élément à la fin d'une liste ?",
+     "code": null,
+     "choix": [
+      "append()",
+      "push()",
+      "add()",
+      "insertEnd()"
+     ],
+     "explication": "append ajoute à la fin."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle fonction donne le nombre d'éléments ?",
+     "code": "notes = [12, 15]\nprint(______(notes))",
+     "choix": [
+      "len",
+      "size",
+      "count",
+      "length"
+     ],
+     "explication": "len renvoie la taille."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie [1, 2, 3][-1] ?",
+     "code": null,
+     "choix": [
+      "3",
+      "1",
+      "Une erreur",
+      "2"
+     ],
+     "explication": "L'indice -1 désigne le dernier élément."
+    }
+   ]
+  },
+  {
+   "titre": "Fonctions",
+   "recit": "Lina regroupe son code en fonctions.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé définit une fonction ?",
+     "code": null,
+     "choix": [
+      "def",
+      "function",
+      "func",
+      "fn"
+     ],
+     "explication": "def définit une fonction."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé renvoie une valeur ?",
+     "code": "def saluer(nom):\n    ______ 'Bonjour ' + nom",
+     "choix": [
+      "return",
+      "send",
+      "output",
+      "emit"
+     ],
+     "explication": "return renvoie un résultat."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que renvoie une fonction sans return ?",
+     "code": null,
+     "choix": [
+      "None",
+      "0",
+      "''",
+      "False"
+     ],
+     "explication": "Sans return, une fonction renvoie None."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que signifie *args dans une fonction ?",
+     "code": null,
+     "choix": [
+      "Un nombre variable d'arguments positionnels",
+      "Un pointeur",
+      "Un argument obligatoire",
+      "Une multiplication"
+     ],
+     "explication": "*args collecte les arguments positionnels supplémentaires."
+    }
+   ]
+  },
+  {
+   "titre": "Modules et erreurs",
+   "recit": "Le script de Lina doit survivre aux imprévus.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quel mot-clé importe un module ?",
+     "code": null,
+     "choix": [
+      "import",
+      "include",
+      "require",
+      "using"
+     ],
+     "explication": "import charge un module."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel mot-clé intercepte l'erreur ?",
+     "code": "try:\n    x = int('abc')\n______ ValueError:\n    print('Erreur')",
+     "choix": [
+      "except",
+      "catch",
+      "rescue",
+      "error"
+     ],
+     "explication": "except attrape l'exception."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Que fait « with open(...) as f: » ?",
+     "code": null,
+     "choix": [
+      "Ferme automatiquement le fichier à la fin du bloc",
+      "Supprime le fichier",
+      "Crée une fonction",
+      "Importe un module"
+     ],
+     "explication": "with garantit la fermeture du fichier."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel outil installe un paquet Python ?",
+     "code": null,
+     "choix": [
+      "pip",
+      "npm",
+      "composer",
+      "gem"
+     ],
+     "explication": "pip installe les paquets Python."
+    }
+   ]
+  }
+ ]
+}

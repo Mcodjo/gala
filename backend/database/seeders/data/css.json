@@ -1,0 +1,277 @@
+{
+ "slug": "css",
+ "nom": "CSS",
+ "ordre": 2,
+ "niveaux": [
+  {
+   "titre": "Sélecteurs",
+   "recit": "Lina veut donner du style à son site. Avant de choisir des couleurs, elle doit apprendre à désigner les éléments à styliser.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quel sélecteur cible tous les éléments de classe « carte » ?",
+     "code": null,
+     "choix": [
+      ".carte",
+      "#carte",
+      "carte",
+      "*carte"
+     ],
+     "explication": "Une classe se sélectionne avec un point."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel sélecteur cible l'élément dont l'id est « menu » ?",
+     "code": null,
+     "choix": [
+      "#menu",
+      ".menu",
+      "menu#",
+      "@menu"
+     ],
+     "explication": "Un id se sélectionne avec un dièse."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quel sélecteur cible tous les paragraphes ?",
+     "code": "______ {\n  color: red;\n}",
+     "choix": [
+      "p",
+      ".p",
+      "#p",
+      "<p>"
+     ],
+     "explication": "Un nom de balise sans symbole cible tous les éléments de ce type."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quel sélecteur cible tous les éléments de la page ?",
+     "code": null,
+     "choix": [
+      "*",
+      "all",
+      ".all",
+      "@"
+     ],
+     "explication": "L'étoile est le sélecteur universel."
+    }
+   ]
+  },
+  {
+   "titre": "Couleurs et texte",
+   "recit": "Le site de Lina est fonctionnel mais fade. Elle règle les couleurs et la typographie.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété change la couleur du texte ?",
+     "code": null,
+     "choix": [
+      "color",
+      "text-color",
+      "font-color",
+      "foreground"
+     ],
+     "explication": "color définit la couleur du texte."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété change la couleur de fond ?",
+     "code": null,
+     "choix": [
+      "background-color",
+      "bgcolor",
+      "color-back",
+      "fill"
+     ],
+     "explication": "background-color colore l'arrière-plan."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle propriété définit la taille du texte ?",
+     "code": "p {\n  ______: 18px;\n}",
+     "choix": [
+      "font-size",
+      "text-size",
+      "size",
+      "font-height"
+     ],
+     "explication": "font-size règle la taille de la police."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle déclaration met le texte en gras ?",
+     "code": null,
+     "choix": [
+      "font-weight: bold",
+      "text-style: bold",
+      "font: bolder-text",
+      "bold: true"
+     ],
+     "explication": "font-weight contrôle l'épaisseur."
+    }
+   ]
+  },
+  {
+   "titre": "Modèle de boîte",
+   "recit": "Chaque élément est une boîte. Lina apprend à régler ses espaces et ses bordures.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété crée de l'espace entre le contenu et la bordure ?",
+     "code": null,
+     "choix": [
+      "padding",
+      "margin",
+      "spacing",
+      "gap"
+     ],
+     "explication": "padding est la marge intérieure."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété crée de l'espace autour de l'élément, à l'extérieur ?",
+     "code": null,
+     "choix": [
+      "margin",
+      "padding",
+      "outside",
+      "border-spacing"
+     ],
+     "explication": "margin est la marge extérieure."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle propriété ajoute une bordure ?",
+     "code": "div {\n  ______: 2px solid black;\n}",
+     "choix": [
+      "border",
+      "outline-box",
+      "stroke",
+      "frame"
+     ],
+     "explication": "border accepte épaisseur, style et couleur."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Avec box-sizing: border-box, la largeur d'un élément inclut...",
+     "code": null,
+     "choix": [
+      "le contenu, le padding et la bordure",
+      "uniquement le contenu",
+      "uniquement la marge",
+      "le contenu et la marge"
+     ],
+     "explication": "border-box inclut padding et bordure dans la largeur."
+    }
+   ]
+  },
+  {
+   "titre": "Flexbox",
+   "recit": "Les éléments de Lina s'empilent mal. Flexbox va les aligner proprement.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle déclaration active Flexbox sur un conteneur ?",
+     "code": null,
+     "choix": [
+      "display: flex",
+      "flex: container",
+      "layout: flex",
+      "position: flex"
+     ],
+     "explication": "display: flex transforme le conteneur en boîte flexible."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle propriété centre les éléments sur l'axe principal ?",
+     "code": "nav {\n  display: flex;\n  ______: center;\n}",
+     "choix": [
+      "justify-content",
+      "align-text",
+      "center-items",
+      "flex-center"
+     ],
+     "explication": "justify-content gère l'axe principal."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété aligne les éléments sur l'axe secondaire ?",
+     "code": null,
+     "choix": [
+      "align-items",
+      "align-main",
+      "flex-cross",
+      "justify-axis"
+     ],
+     "explication": "align-items gère l'axe secondaire."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle déclaration place les éléments flex en colonne ?",
+     "code": null,
+     "choix": [
+      "flex-direction: column",
+      "flex-flow: vertical",
+      "flex-wrap: column",
+      "direction: down"
+     ],
+     "explication": "flex-direction: column empile verticalement."
+    }
+   ]
+  },
+  {
+   "titre": "Responsive et position",
+   "recit": "Le site doit aussi s'afficher sur téléphone. Lina découvre les media queries et le positionnement.",
+   "questions": [
+    {
+     "type": "qcm",
+     "enonce": "Quelle règle applique des styles seulement sur les écrans de moins de 600 px ?",
+     "code": null,
+     "choix": [
+      "@media (max-width: 600px)",
+      "@screen < 600px",
+      "@responsive 600px",
+      "if (width < 600px)"
+     ],
+     "explication": "Les media queries utilisent @media."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle unité est relative à la largeur de l'écran ?",
+     "code": null,
+     "choix": [
+      "vw",
+      "px",
+      "pt",
+      "cm"
+     ],
+     "explication": "1vw vaut 1 % de la largeur de la fenêtre."
+    },
+    {
+     "type": "trou",
+     "enonce": "Quelle valeur positionne l'élément par rapport à son parent positionné ?",
+     "code": "div {\n  position: ______;\n  top: 0;\n}",
+     "choix": [
+      "absolute",
+      "static",
+      "inherit",
+      "normal"
+     ],
+     "explication": "absolute sort l'élément du flux."
+    },
+    {
+     "type": "qcm",
+     "enonce": "Quelle propriété ordonne l'empilement des éléments positionnés ?",
+     "code": null,
+     "choix": [
+      "z-index",
+      "stack-order",
+      "layer",
+      "depth"
+     ],
+     "explication": "z-index définit le niveau d'empilement."
+    }
+   ]
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../api.dart';
 import '../state.dart';
 import '../theme.dart';
+import '../widgets/modals.dart';
 import 'game_screen.dart';
 
 Widget chargement<T>(AsyncValue<T> v, Widget Function(T) builder) => v.when(
@@ -66,7 +67,17 @@ class ParcoursScreen extends ConsumerWidget {
         return ListView(padding: const EdgeInsets.all(24), children: [
           Row(children: [
             if (retour) IconButton(onPressed: () => Navigator.pop(context), icon: const Icon(Icons.arrow_back, color: C.white)),
-            Text(parcours['nom'] as String, style: ts(28, color: C.white)),
+            Expanded(child: Text(parcours['nom'] as String, style: ts(28, color: C.white))),
+            GestureDetector(
+              onTap: () => montrerCommentCaMarche(context),
+              child: Container(
+                width: 42,
+                height: 42,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(color: C.white, shape: BoxShape.circle, border: Border.all(color: C.ink, width: 3)),
+                child: Text('?', style: ts(18)),
+              ),
+            ),
           ]),
           const SizedBox(height: 18),
           for (final n in niveaux) _noeud(context, ref, n),

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 /// Charte Codly : violet, encre, lime. Voir branding/kit/GUIDE.md.
 class C {
@@ -17,14 +16,15 @@ class C {
 ThemeData codlyTheme() {
   final base = ThemeData(
     useMaterial3: true,
+    fontFamily: 'Montserrat',
     colorScheme: ColorScheme.fromSeed(seedColor: C.violet, primary: C.violet, surface: C.white),
     scaffoldBackgroundColor: C.violet,
   );
-  return base.copyWith(textTheme: GoogleFonts.montserratTextTheme(base.textTheme).apply(bodyColor: C.ink, displayColor: C.ink));
+  return base.copyWith(textTheme: base.textTheme.apply(bodyColor: C.ink, displayColor: C.ink));
 }
 
 TextStyle ts(double size, {FontWeight w = FontWeight.w800, Color color = C.ink, double? spacing}) =>
-    GoogleFonts.montserrat(fontSize: size, fontWeight: w, color: color, letterSpacing: spacing);
+    TextStyle(fontFamily: 'Montserrat', fontSize: size, fontWeight: w, color: color, letterSpacing: spacing);
 
 /// Carte a contour epais et ombre dure.
 class ChunkyCard extends StatelessWidget {

@@ -4,9 +4,13 @@ Application mobile Android et iOS, avec Riverpod pour l'état.
 
 ## Statut
 
-Le code est écrit mais **n'a pas été compilé ni exécuté** : le SDK Flutter n'était pas disponible dans l'environnement où il a été rédigé. Attends-toi à corriger quelques erreurs de compilation au premier lancement. Le backend, lui, est testé (`backend/`, 10 tests).
+Vérifié avec Flutter 3.50.1 :
+- `flutter analyze` : aucune erreur ni avertissement (seulement l'information de dépréciation de `material.dart` au profit de `material_ui`, sans effet pour l'instant).
+- `flutter test` : 7 tests d'interface qui passent (onboarding, écrans verrouillés).
+- `flutter build web` : compile.
+- Parcours complet vérifié dans un navigateur contre le vrai backend : onboarding, inscription, profil, premier parcours, une partie de HTML, résultat, profil.
 
-Les dossiers de plateforme (`android/`, `ios/`) ne sont pas encore générés. Depuis ce dossier :
+Pas encore vérifié : compilation Android et iOS (SDK Android et Xcode absents), test sur un vrai téléphone. Les dossiers `android/` et `ios/` ne sont pas générés. Depuis ce dossier :
 
 ```sh
 flutter create . --org app.codly --project-name codly
@@ -20,15 +24,16 @@ flutter run --dart-define=API_BASE=http://10.0.2.2:8000/api
 
 | Fichier | Écran |
 |---|---|
+| `lib/screens/onboarding_screen.dart` | Bienvenue, 3 slides, création du profil (avatar et pseudo), premier parcours |
 | `lib/screens/auth_screen.dart` | Connexion et inscription |
 | `lib/screens/home_shell.dart` | Navigation Jouer / Parcours / Classement / Profil |
-| `lib/screens/parcours_screen.dart` | Choix du langage, carte des niveaux, récit |
-| `lib/screens/game_screen.dart` | Question, chrono, indice, correction |
-| `lib/screens/result_screen.dart` | Résultat : étoiles, score, temps |
-| `lib/screens/classement_screen.dart` | Classement semaine, mois, tout temps |
-| `lib/screens/profil_screen.dart` | Profil, badges, export, déconnexion, suppression |
+| `lib/screens/parcours_screen.dart` | Accueil (étoiles, progression, langages verrouillés), carte des niveaux, récit |
+| `lib/screens/game_screen.dart` | Question, chrono, indice, correction (« Pourquoi ? », « Bien joué ») |
+| `lib/screens/result_screen.dart` | Résultat d'un niveau, défi final réussi (badge, rang) ou perdu |
+| `lib/screens/classement_screen.dart` | Classement par période et par langage |
+| `lib/screens/profil_screen.dart` | Profil, badges, modification du pseudo et de l'avatar, export, déconnexion, suppression |
 
-Les fenêtres « Comment ça marche » (au premier lancement et via le bouton ?) et « Du nouveau » (quand un parcours apparaît) sont dans `lib/widgets/modals.dart`. Pas encore fait : cache hors ligne.
+Les fenêtres « Comment ça marche » et « Du nouveau » sont dans `lib/widgets/modals.dart`. Pas encore fait : cache hors ligne.
 
 ## Identité
 

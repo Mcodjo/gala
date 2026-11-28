@@ -199,8 +199,8 @@ class _IllustrationQuestions extends StatelessWidget {
   const _IllustrationQuestions();
   @override
   Widget build(BuildContext context) => SizedBox(
-        width: 310,
-        height: 300,
+        width: 330,
+        height: 330,
         child: Stack(children: [
           Positioned(
             left: 0,
@@ -216,7 +216,7 @@ class _IllustrationQuestions extends StatelessWidget {
             ),
           ),
           Positioned(
-            right: 0,
+            right: 12,
             top: 100,
             child: Transform.rotate(
               angle: .05,
@@ -250,7 +250,7 @@ class _IllustrationEtoiles extends StatelessWidget {
   const _IllustrationEtoiles();
   @override
   Widget build(BuildContext context) => Column(mainAxisSize: MainAxisSize.min, children: [
-        Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: const [
+        const Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
           StarIcon(size: 56),
           SizedBox(width: 10),
           StarIcon(size: 96),

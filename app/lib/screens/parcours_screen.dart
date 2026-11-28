@@ -43,6 +43,9 @@ class ParcoursListScreen extends ConsumerWidget {
       });
 }
 
+/// Sigle court affiche dans la pastille d'un langage.
+String _abrege(String slug, String nom) => const {'javascript': 'JS', 'python': 'PY'}[slug] ?? nom.toUpperCase();
+
 /// Carte d'un langage : progression et etat (ouvert ou verrouille). Un appui ouvre sa carte de niveaux.
 Widget carteParcours(BuildContext context, WidgetRef ref, Map<String, dynamic> p, {bool interactive = true}) {
   final debloque = p['debloque'] != false;
@@ -73,7 +76,7 @@ Widget carteParcours(BuildContext context, WidgetRef ref, Map<String, dynamic> p
               height: 54,
               alignment: Alignment.center,
               decoration: BoxDecoration(color: debloque ? C.lime : C.paper, borderRadius: BorderRadius.circular(16), border: Border.all(color: C.ink, width: 3)),
-              child: Text((p['nom'] as String).length > 4 ? (p['nom'] as String).substring(0, 3).toUpperCase() : p['nom'] as String, style: ts(12)),
+              child: Text(_abrege(p['slug'] as String, p['nom'] as String), style: ts(12)),
             ),
             const SizedBox(width: 14),
             Expanded(
@@ -213,6 +216,17 @@ class _RecitScreenState extends ConsumerState<RecitScreen> {
     }
   }
 
+  Widget _info(String titre, String texte) => Expanded(
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: Colors.white.withValues(alpha: .35), width: 3)),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(titre, style: ts(12, color: C.white)),
+            Text(texte, style: ts(12, w: FontWeight.w600, color: C.white.withValues(alpha: .8))),
+          ]),
+        ),
+      );
+
   @override
   Widget build(BuildContext context) {
     final n = widget.niveau;
@@ -232,6 +246,12 @@ class _RecitScreenState extends ConsumerState<RecitScreen> {
               Text((n['recit'] as String?) ?? '', style: ts(15, w: FontWeight.w600)),
             ]),
           ),
+          const SizedBox(height: 22),
+          Row(children: [
+            _info('5 questions', 'au hasard parmi 24'),
+            const SizedBox(width: 10),
+            _info('Objectif', '60 % pour 1 étoile'),
+          ]),
           const Spacer(),
           if (erreur != null) Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(erreur!, style: ts(13, color: C.coral))),
           ChunkyButton('Commencer', onPressed: busy ? null : _commencer),
